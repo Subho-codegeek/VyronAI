@@ -27,7 +27,9 @@ jobs:
 
       - name: Test
         shell: pwsh
-        run: ./scripts/test.ps1 -Configuration Release 2>&1 | Tee-Object -FilePath "$env:RUNNER_TEMP/test-output.txt"
+        run: |
+          dotnet test --project tests/Vyron.Tests/Vyron.Tests.csproj -c Release 2>&1 | Tee-Object -FilePath "$env:RUNNER_TEMP/test-output.txt"
+          exit $LASTEXITCODE
 
       - name: Report failed tests
         if: failure()

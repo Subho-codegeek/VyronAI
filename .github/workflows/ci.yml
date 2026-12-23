@@ -25,7 +25,9 @@ jobs:
       # Real-model AI tests skip automatically: no model is downloaded in CI.
       - name: Test
         shell: pwsh
-        run: ./scripts/test.ps1 -Configuration Release 2>&1 | Tee-Object -FilePath "$env:RUNNER_TEMP/test-output.txt"
+        run: |
+          dotnet test --project tests/Vyron.Tests/Vyron.Tests.csproj -c Release 2>&1 | Tee-Object -FilePath "$env:RUNNER_TEMP/test-output.txt"
+          exit $LASTEXITCODE
 
       # Logs need a GitHub sign-in to read; annotations are public, so failures stay diagnosable.
       - name: Report failed tests
@@ -37,6 +39,6 @@ jobs:
         shell: pwsh
         run: |
           foreach ($language in 'hi', 'es', 'de', 'fr', 'pt-BR', 'ja', 'zh-Hans') {
-            ./scripts/check-translation.ps1 -Language $language
+            & ./scripts/check-translation.ps1 -Language $language
             if ($LASTEXITCODE -ne 0) { throw "Translation check failed for $language." }
           }

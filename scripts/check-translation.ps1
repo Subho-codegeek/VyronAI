@@ -48,3 +48,4 @@ $extra | Select-Object -First 20 | ForEach-Object { Write-Host "  extra:       $
 $mismatch | Select-Object -First 20 | ForEach-Object { Write-Host "  placeholder: $_" }
 $empty | Select-Object -First 20 | ForEach-Object { Write-Host "  empty:       $_" }
 if ($missing.Count + $extra.Count + $mismatch.Count + $empty.Count -gt 0) { exit 1 }
+exit 0
