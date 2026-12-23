@@ -1,6 +1,6 @@
 # Development Status
 
-Version 1.0.0, with v1.0.1 changes on `main`. Last updated 2026-12-24.
+Version 1.0.1. Last updated 2026-12-24.
 
 ## Build status
 

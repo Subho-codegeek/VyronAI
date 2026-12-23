@@ -4,7 +4,7 @@
 ; The AI model is not bundled: onboarding downloads it and verifies its SHA-256.
 
 #ifndef AppVersion
-  #define AppVersion "1.0.0"
+  #define AppVersion "1.0.1"
 #endif
 #ifndef Arch
   #define Arch "x64"
