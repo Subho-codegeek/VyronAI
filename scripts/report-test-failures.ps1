@@ -20,7 +20,7 @@ if (-not (Test-Path $Path)) {
 $lines = @(Get-Content $Path)
 $reported = 0
 for ($i = 0; $i -lt $lines.Count; $i++) {
-    if ($lines[$i] -match '^\s*failed\s+(\S+)') {
+    if ($lines[$i] -match '\bfailed\s+(\S+\.\S+)\s+\(') {
         $test = $Matches[1]
         $end = [Math]::Min($i + 12, $lines.Count - 1)
         $detail = (($lines[($i + 1)..$end] | ForEach-Object { $_.Trim() }) -join ' ') -replace '\s+', ' '

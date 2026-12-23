@@ -15,15 +15,17 @@ namespace Vyron.Tests.Security;
 /// </summary>
 public sealed class ProcessTerminationSecurityTests
 {
+    private static readonly string PingPath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.System), "PING.EXE");
+
     private static Process StartDisposableChild()
     {
-        var ping = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.System), "PING.EXE");
-        var process = Process.Start(new ProcessStartInfo(ping, "-n 120 127.0.0.1") { CreateNoWindow = true, UseShellExecute = false, RedirectStandardOutput = true })!;
+        var process = Process.Start(new ProcessStartInfo(PingPath, "-n 120 127.0.0.1") { CreateNoWindow = true, UseShellExecute = false, RedirectStandardOutput = true })!;
         return process;
     }
 
+    // Process.MainModule can be null right after start (module list not loaded yet), so use the launched path.
     private static ProcessInfo Describe(Process process) => Fixtures.Process(
-        "PING.EXE", process.MainModule!.FileName, pid: process.Id, createTime: process.StartTime.ToFileTime());
+        "PING.EXE", PingPath, pid: process.Id, createTime: process.StartTime.ToFileTime());
 
     private static TerminationRequest Request(ProcessIdentity identity) => new()
     {
