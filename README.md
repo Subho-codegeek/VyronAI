@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/Subho-codegeek/VyronAI/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Subho-codegeek/VyronAI?style=flat-square&color=1E6FD9&label=release"></a>
-  <a href="https://github.com/Subho-codegeek/VyronAI/releases/latest"><img alt="Downloads" src="https://img.shields.io/github/downloads/Subho-codegeek/VyronAI/total?style=flat-square&color=7B3FE4"></a>
+  <a href="https://github.com/Subho-codegeek/VyronAI/releases/latest"><img alt="Downloads" src="https://img.shields.io/github/downloads/Subho-codegeek/VyronAI/total?style=flat-square&color=7B3FE4&label=downloads"></a>
   <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square">
   <img alt="x64 and ARM64" src="https://img.shields.io/badge/arch-x64%20%7C%20ARM64-555555?style=flat-square">
   <img alt="AI runs 100% on-device" src="https://img.shields.io/badge/AI-100%25%20on--device-22C55E?style=flat-square">
