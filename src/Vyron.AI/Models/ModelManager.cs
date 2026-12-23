@@ -159,7 +159,7 @@ public sealed class ModelManager : IModelManager
 
                 progress?.Report(new ModelDownloadProgress(descriptor.Id, ModelDownloadStage.Verifying, descriptor.SizeBytes, descriptor.SizeBytes, 0, null, "Verifying SHA-256 checksum"));
                 await SaveStateAsync(descriptor, finalPath, ModelInstallState.Verifying, null, cancellationToken).ConfigureAwait(false);
-                var hashProgress = progress is null ? null : new Progress<double>(f =>
+                var hashProgress = progress is null ? null : new InlineProgress<double>(f =>
                     progress.Report(new ModelDownloadProgress(descriptor.Id, ModelDownloadStage.Verifying, (long)(descriptor.SizeBytes * f), descriptor.SizeBytes, 0, null, "Verifying SHA-256 checksum")));
                 var hash = await _hasher.ComputeSha256Async(partialPath, hashProgress, cancellationToken).ConfigureAwait(false);
                 if (!string.Equals(hash, descriptor.Sha256, StringComparison.OrdinalIgnoreCase))

@@ -2,6 +2,7 @@ using System.Diagnostics;
 using Microsoft.Extensions.Logging;
 using Vyron.Core.Abstractions;
 using Vyron.Core.Models;
+using Vyron.Core.Utilities;
 
 namespace Vyron.Core.Services;
 
@@ -144,7 +145,7 @@ public sealed class AnalysisService : IAnalysisService
         }
 
         progress?.Report(new AnalysisProgress(AnalysisStage.AiAnalysis, $"Local AI is analyzing {groups.Count} applications", 0.5));
-        var aiProgress = new Progress<int>(done =>
+        var aiProgress = new InlineProgress<int>(done =>
             progress?.Report(new AnalysisProgress(AnalysisStage.AiAnalysis, $"Local AI analyzed {done} of {groups.Count} applications", 0.5 + 0.45 * done / groups.Count)));
 
         var representatives = groups.Select(g => g.Representative).ToList();

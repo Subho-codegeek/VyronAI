@@ -255,6 +255,8 @@ public sealed class ModelManagerTests : IDisposable
         Assert.Equal("qwen3-test", _settings.Current.ActiveModelId);
         Assert.Contains(ModelDownloadStage.Verifying, stages);
         Assert.Contains(ModelDownloadStage.HealthCheck, stages);
+        // Checksum progress must be delivered in order, before the health check, never after completion.
+        Assert.True(stages.LastIndexOf(ModelDownloadStage.Verifying) < stages.IndexOf(ModelDownloadStage.HealthCheck), string.Join(", ", stages));
         Assert.Equal(ModelDownloadStage.Completed, stages[^1]);
         Assert.Equal(1, _engine.HealthChecks);
     }
