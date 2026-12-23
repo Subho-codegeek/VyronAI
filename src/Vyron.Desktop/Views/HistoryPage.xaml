@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="Vyron.Desktop.Views.HistoryPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:vm="using:Vyron.Desktop.ViewModels"
+    xmlns:helpers="using:Vyron.Desktop.Helpers">
+
+    <ScrollViewer>
+        <StackPanel Padding="{StaticResource PagePadding}" Spacing="12" MaxWidth="1200">
+            <Grid>
+                <StackPanel>
+                    <TextBlock x:Uid="History_Title" Text="Optimization History" Style="{StaticResource PageTitleStyle}" />
+                    <TextBlock x:Uid="History_Subtitle" Text="Every action Vyron performed, with measured before-and-after values. Stored only on this device."
+                               Style="{StaticResource PageSubtitleStyle}" Margin="0" />
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Spacing="8" HorizontalAlignment="Right" VerticalAlignment="Bottom">
+                    <ProgressRing IsActive="{x:Bind ViewModel.IsBusy, Mode=OneWay}" Width="20" Height="20" />
+                    <Button x:Uid="History_RefreshButton" Command="{x:Bind ViewModel.RefreshCommand}" AutomationProperties.Name="Refresh" ToolTipService.ToolTip="Refresh"><SymbolIcon Symbol="Refresh" /></Button>
+                    <Button x:Uid="History_ClearButton" Content="Clear history" Command="{x:Bind ViewModel.ClearHistoryCommand}" />
+                </StackPanel>
+            </Grid>
+
+            <InfoBar x:Uid="History_EmptyInfo" Severity="Informational" IsOpen="True" IsClosable="False" Title="No history yet"
+                     Message="Optimizations, startup changes and scans will appear here."
+                     Visibility="{x:Bind ViewModel.IsEmpty, Mode=OneWay}" />
+            <InfoBar Severity="Error" IsOpen="True" IsClosable="False" Message="{x:Bind ViewModel.ErrorMessage, Mode=OneWay}"
+                     Visibility="{x:Bind helpers:UiFormat.VisibleIfText(ViewModel.ErrorMessage), Mode=OneWay}" />
+
+            <TextBlock x:Uid="History_ActionsHeader" Text="Actions" Style="{StaticResource SectionHeaderStyle}" />
+            <TextBlock x:Uid="History_NoReports" Text="No processes have been ended yet." Foreground="{ThemeResource TextFillColorSecondaryBrush}" Visibility="{x:Bind ViewModel.HasNoReports, Mode=OneWay}" />
+            <ItemsRepeater ItemsSource="{x:Bind ViewModel.Reports}">
+                <ItemsRepeater.Layout>
+                    <StackLayout Spacing="8" />
+                </ItemsRepeater.Layout>
+                <ItemsRepeater.ItemTemplate>
+                    <DataTemplate x:DataType="vm:ReportRowViewModel">
+                        <Expander HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch">
+                            <Expander.Header>
+                                <StackPanel Padding="0,8">
+                                    <TextBlock Text="{x:Bind Title}" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                                    <TextBlock Text="{x:Bind Subtitle}" Style="{StaticResource CardLabelStyle}" />
+                                </StackPanel>
+                            </Expander.Header>
+                            <StackPanel Spacing="8">
+                                <StackPanel Spacing="2" Visibility="{x:Bind HasMeasurements}">
+                                    <TextBlock Text="{x:Bind MemoryText}" />
+                                    <TextBlock Text="{x:Bind CpuText}" />
+                                    <TextBlock Text="{x:Bind DiskText}" Visibility="{x:Bind helpers:UiFormat.VisibleIfText(DiskText)}" />
+                                    <TextBlock Text="{x:Bind HeldText}" Style="{StaticResource CardLabelStyle}" TextWrapping="Wrap" />
+                                    <TextBlock x:Uid="History_MeasurementsNote" Text="Point-in-time measurements; other activity on the PC also affects them." Style="{StaticResource CardLabelStyle}" />
+                                </StackPanel>
+                                <ItemsRepeater ItemsSource="{x:Bind Actions}">
+                                    <ItemsRepeater.Layout>
+                                        <StackLayout Spacing="6" />
+                                    </ItemsRepeater.Layout>
+                                    <ItemsRepeater.ItemTemplate>
+                                        <DataTemplate x:DataType="vm:ActionRowViewModel">
+                                            <StackPanel>
+                                                <TextBlock TextWrapping="Wrap">
+                                                    <Run Text="{x:Bind Title}" FontWeight="SemiBold" /><Run Text=" · " /><Run Text="{x:Bind Type}" /><Run Text=" · " /><Run Text="{x:Bind Outcome}" />
+                                                </TextBlock>
+                                                <TextBlock Text="{x:Bind Message}" TextWrapping="Wrap" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                                                <TextBlock Text="{x:Bind Reversibility}" Style="{StaticResource CardLabelStyle}" TextWrapping="Wrap" />
+                                            </StackPanel>
+                                        </DataTemplate>
+                                    </ItemsRepeater.ItemTemplate>
+                                </ItemsRepeater>
+                                <TextBlock Text="{x:Bind WarningsText}" TextWrapping="Wrap" Foreground="{ThemeResource SystemFillColorCautionBrush}"
+                                           Visibility="{x:Bind helpers:UiFormat.VisibleIfText(WarningsText)}" />
+                            </StackPanel>
+                        </Expander>
+                    </DataTemplate>
+                </ItemsRepeater.ItemTemplate>
+            </ItemsRepeater>
+
+            <TextBlock x:Uid="History_StartupChangesHeader" Text="Startup changes (restorable)" Style="{StaticResource SectionHeaderStyle}" />
+            <TextBlock x:Uid="History_NoStartupChanges" Text="No startup apps have been changed yet." Foreground="{ThemeResource TextFillColorSecondaryBrush}" Visibility="{x:Bind ViewModel.HasNoStartupChanges, Mode=OneWay}" />
+            <ItemsRepeater ItemsSource="{x:Bind ViewModel.StartupChanges}">
+                <ItemsRepeater.Layout>
+                    <StackLayout Spacing="8" />
+                </ItemsRepeater.Layout>
+                <ItemsRepeater.ItemTemplate>
+                    <DataTemplate x:DataType="vm:StartupChangeViewModel">
+                        <Border Style="{StaticResource SubtleCardStyle}">
+                            <Grid>
+                                <StackPanel>
+                                    <TextBlock Text="{x:Bind Title}" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                                    <TextBlock Text="{x:Bind Detail}" Style="{StaticResource CardLabelStyle}" />
+                                    <TextBlock Text="{x:Bind RestoredText}" Style="{StaticResource CardLabelStyle}" />
+                                </StackPanel>
+                                <Button x:Uid="History_RestoreButton" Content="Restore previous state" HorizontalAlignment="Right" VerticalAlignment="Center"
+                                        Command="{x:Bind RestoreCommand}" Visibility="{x:Bind CanRestore}" />
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </ItemsRepeater.ItemTemplate>
+            </ItemsRepeater>
+
+            <TextBlock x:Uid="History_RecentScansHeader" Text="Recent scans" Style="{StaticResource SectionHeaderStyle}" />
+            <ItemsRepeater ItemsSource="{x:Bind ViewModel.Scans}">
+                <ItemsRepeater.Layout>
+                    <StackLayout Spacing="6" />
+                </ItemsRepeater.Layout>
+                <ItemsRepeater.ItemTemplate>
+                    <DataTemplate x:DataType="vm:ScanRowViewModel">
+                        <Border Style="{StaticResource SubtleCardStyle}">
+                            <StackPanel>
+                                <TextBlock Text="{x:Bind Title}" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                                <TextBlock Text="{x:Bind Detail}" Style="{StaticResource CardLabelStyle}" TextWrapping="Wrap" />
+                            </StackPanel>
+                        </Border>
+                    </DataTemplate>
+                </ItemsRepeater.ItemTemplate>
+            </ItemsRepeater>
+        </StackPanel>
+    </ScrollViewer>
+</Page>

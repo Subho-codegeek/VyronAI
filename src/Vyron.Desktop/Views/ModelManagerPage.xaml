@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="Vyron.Desktop.Views.ModelManagerPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:vm="using:Vyron.Desktop.ViewModels"
+    xmlns:helpers="using:Vyron.Desktop.Helpers">
+
+    <ScrollViewer>
+        <StackPanel Padding="{StaticResource PagePadding}" Spacing="12" MaxWidth="1100">
+            <StackPanel>
+                <TextBlock x:Uid="Models_Title" Text="AI Model Manager" Style="{StaticResource PageTitleStyle}" />
+                <TextBlock x:Uid="Models_Subtitle" Text="Vyron runs Qwen3 models entirely on this PC with llama.cpp. Models are downloaded from a pinned, trusted source, verified with SHA-256 and health-checked before use."
+                           Style="{StaticResource PageSubtitleStyle}" />
+            </StackPanel>
+
+            <Border Style="{StaticResource CardStyle}">
+                <Grid ColumnSpacing="12">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Spacing="4">
+                        <TextBlock Text="{x:Bind ViewModel.EngineStatus, Mode=OneWay}" TextWrapping="Wrap" />
+                        <TextBlock Style="{StaticResource CardLabelStyle}" TextWrapping="Wrap">
+                            <Run x:Uid="Models_FolderLabel" Text="Model folder:" /> <Run Text="{x:Bind ViewModel.ModelsDirectory}" />
+                        </TextBlock>
+                    </StackPanel>
+                    <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
+                        <Button x:Uid="Models_UnloadButton" Content="Unload now" Command="{x:Bind ViewModel.UnloadCommand}" IsEnabled="{x:Bind ViewModel.IsModelLoaded, Mode=OneWay}" />
+                        <Button x:Uid="Models_OpenFolderButton" Content="Open folder" Command="{x:Bind ViewModel.OpenModelsFolderCommand}" />
+                        <Button x:Uid="Models_RefreshButton" Command="{x:Bind ViewModel.RefreshCommand}" AutomationProperties.Name="Refresh" ToolTipService.ToolTip="Refresh"><SymbolIcon Symbol="Refresh" /></Button>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <InfoBar x:Uid="Models_ManifestInfoBar" Severity="Warning" IsOpen="True" IsClosable="False" Title="Model manifest"
+                     Message="{x:Bind ViewModel.ManifestError}"
+                     Visibility="{x:Bind helpers:UiFormat.VisibleIfText(ViewModel.ManifestError)}" />
+            <InfoBar Severity="Error" IsOpen="True" IsClosable="False" Message="{x:Bind ViewModel.ErrorMessage, Mode=OneWay}"
+                     Visibility="{x:Bind helpers:UiFormat.VisibleIfText(ViewModel.ErrorMessage), Mode=OneWay}" />
+
+            <ItemsRepeater ItemsSource="{x:Bind ViewModel.Cards}">
+                <ItemsRepeater.Layout>
+                    <StackLayout Spacing="12" />
+                </ItemsRepeater.Layout>
+                <ItemsRepeater.ItemTemplate>
+                    <DataTemplate x:DataType="vm:ModelCardViewModel">
+                        <Border Style="{StaticResource CardStyle}">
+                            <StackPanel Spacing="8">
+                                <Grid>
+                                    <StackPanel Orientation="Horizontal" Spacing="8">
+                                        <TextBlock Text="{x:Bind Name, Mode=OneWay}" Style="{StaticResource SubtitleTextBlockStyle}" />
+                                        <Border Style="{StaticResource SafeBadgeStyle}" Visibility="{x:Bind IsRecommended, Mode=OneWay}">
+                                            <TextBlock x:Uid="Models_RecommendedBadge" Text="Recommended" Style="{StaticResource BadgeTextStyle}" />
+                                        </Border>
+                                        <Border Style="{StaticResource ProtectedBadgeStyle}" Visibility="{x:Bind IsActive, Mode=OneWay}">
+                                            <TextBlock x:Uid="Models_ActiveBadge" Text="Active" Style="{StaticResource BadgeTextStyle}" />
+                                        </Border>
+                                    </StackPanel>
+                                    <TextBlock Text="{x:Bind StateText, Mode=OneWay}" HorizontalAlignment="Right" VerticalAlignment="Center"
+                                               Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                                </Grid>
+                                <TextBlock Text="{x:Bind Details, Mode=OneWay}" />
+                                <TextBlock Text="{x:Bind Description, Mode=OneWay}" TextWrapping="Wrap" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                                <TextBlock Text="{x:Bind Requirements, Mode=OneWay}" Style="{StaticResource CardLabelStyle}" />
+                                <TextBlock Text="{x:Bind CompatibilityText, Mode=OneWay}" Style="{StaticResource CardLabelStyle}" TextWrapping="Wrap" />
+                                <TextBlock Text="{x:Bind LicenseText, Mode=OneWay}" Style="{StaticResource CardLabelStyle}" TextWrapping="Wrap" />
+                                <TextBlock Text="{x:Bind ChecksumText, Mode=OneWay}" Style="{StaticResource CardLabelStyle}" IsTextSelectionEnabled="True" FontFamily="Consolas" />
+                                <TextBlock Text="{x:Bind LastError, Mode=OneWay}" TextWrapping="Wrap" Foreground="{ThemeResource SystemFillColorCautionBrush}"
+                                           Visibility="{x:Bind helpers:UiFormat.VisibleIfText(LastError), Mode=OneWay}" />
+                                <TextBlock Text="{x:Bind Error, Mode=OneWay}" TextWrapping="Wrap" Foreground="{ThemeResource SystemFillColorCriticalBrush}"
+                                           Visibility="{x:Bind helpers:UiFormat.VisibleIfText(Error), Mode=OneWay}" />
+
+                                <StackPanel Spacing="4" Visibility="{x:Bind helpers:UiFormat.VisibleIfText(ProgressText), Mode=OneWay}">
+                                    <ProgressBar Value="{x:Bind Progress, Mode=OneWay}" Maximum="100" />
+                                    <TextBlock Text="{x:Bind ProgressText, Mode=OneWay}" Style="{StaticResource CardLabelStyle}" />
+                                </StackPanel>
+
+                                <StackPanel Orientation="Horizontal" Spacing="8">
+                                    <Button Style="{StaticResource AccentButtonStyle}" Command="{x:Bind DownloadCommand}" Visibility="{x:Bind CanDownload, Mode=OneWay}"
+                                            AutomationProperties.Name="{x:Bind DownloadText, Mode=OneWay}">
+                                        <TextBlock Text="{x:Bind DownloadText, Mode=OneWay}" />
+                                    </Button>
+                                    <Button x:Uid="Models_PauseButton" Content="Pause" Command="{x:Bind PauseCommand}" Visibility="{x:Bind IsDownloading, Mode=OneWay}" />
+                                    <Button x:Uid="Models_UseButton" Content="Use this model" Command="{x:Bind ActivateCommand}" Visibility="{x:Bind CanActivate, Mode=OneWay}" />
+                                    <Button x:Uid="Models_VerifyButton" Content="Verify integrity" Command="{x:Bind VerifyCommand}" Visibility="{x:Bind CanVerify, Mode=OneWay}" />
+                                    <Button Command="{x:Bind UpdateModelCommand}" Visibility="{x:Bind UpdateAvailable, Mode=OneWay}" AutomationProperties.Name="{x:Bind UpdateText, Mode=OneWay}">
+                                        <TextBlock Text="{x:Bind UpdateText, Mode=OneWay}" />
+                                    </Button>
+                                    <Button x:Uid="Models_RemoveButton" Content="Remove" Command="{x:Bind RemoveCommand}" Visibility="{x:Bind CanRemove, Mode=OneWay}" />
+                                    <HyperlinkButton x:Uid="Models_SourceLink" Content="Source" Command="{x:Bind OpenSourceCommand}" />
+                                    <HyperlinkButton x:Uid="Models_LicenseLink" Content="License" Command="{x:Bind OpenLicenseCommand}" />
+                                </StackPanel>
+                            </StackPanel>
+                        </Border>
+                    </DataTemplate>
+                </ItemsRepeater.ItemTemplate>
+            </ItemsRepeater>
+        </StackPanel>
+    </ScrollViewer>
+</Page>

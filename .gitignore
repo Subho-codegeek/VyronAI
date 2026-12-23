@@ -1,0 +1,11 @@
+bin/
+obj/
+artifacts/
+TestResults/
+.vs/
+*.user
+*.db
+*.db-shm
+*.db-wal
+*.gguf
+*.gguf.partial

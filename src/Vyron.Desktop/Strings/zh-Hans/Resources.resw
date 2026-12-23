@@ -1,0 +1,762 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Common_Cancel" xml:space="preserve"><value>取消</value></data>
+  <data name="Common_Close" xml:space="preserve"><value>关闭</value></data>
+  <data name="Common_OK" xml:space="preserve"><value>确定</value></data>
+  <data name="Common_Retry" xml:space="preserve"><value>重试</value></data>
+  <data name="Common_On" xml:space="preserve"><value>开</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>关</value></data>
+  <data name="Settings_CheckUpdatesButton.Content" xml:space="preserve"><value>检查更新</value></data>
+  <data name="Settings_GitHubButton.Content" xml:space="preserve"><value>GitHub 上的 Vyron</value></data>
+  <data name="Settings_UpdateAvailableTitle" xml:space="preserve"><value>有可用更新</value></data>
+  <data name="Settings_UpdateAvailableMessage" xml:space="preserve"><value>Vyron {0} 已发布。你当前的版本是 {1}。要打开下载页面吗？安装更新后，你的设置、历史记录和 AI 模型都会保留。</value></data>
+  <data name="Settings_UpdateOpenReleaseButton" xml:space="preserve"><value>打开下载页面</value></data>
+  <data name="Settings_UpToDateTitle" xml:space="preserve"><value>Vyron 已是最新版本</value></data>
+  <data name="Settings_UpToDateMessage" xml:space="preserve"><value>Vyron {0} 是最新版本。</value></data>
+  <data name="Settings_UpdateCheckFailedTitle" xml:space="preserve"><value>无法检查更新</value></data>
+  <data name="Settings_UpdateCheckFailedMessage" xml:space="preserve"><value>无法连接到 GitHub。请检查你的 Internet 连接，然后重试。</value></data>
+  <data name="Language_System" xml:space="preserve"><value>使用 Windows 显示语言</value></data>
+  <data name="Tray_Tooltip" xml:space="preserve"><value>Vyron</value></data>
+  <data name="Tray_Open" xml:space="preserve"><value>打开 Vyron</value></data>
+  <data name="Tray_StopAutomation" xml:space="preserve"><value>停止自动优化</value></data>
+  <data name="Tray_Exit" xml:space="preserve"><value>退出 Vyron</value></data>
+  <data name="Tray_StillRunningTitle" xml:space="preserve"><value>Vyron 仍在运行</value></data>
+  <data name="Tray_StillRunningMessage" xml:space="preserve"><value>自动优化会在后台继续运行。单击 Vyron 图标可打开它，右键单击可退出。</value></data>
+  <data name="Tray_AutomationStoppedTitle" xml:space="preserve"><value>自动化已停止</value></data>
+  <data name="Tray_AutomationStoppedMessage" xml:space="preserve"><value>自动优化已关闭，直到你在“设置”中重新打开它。</value></data>
+  <data name="Tray_AutomationRanTitle" xml:space="preserve"><value>自动优化</value></data>
+  <data name="Tray_AutomationRanMessage" xml:space="preserve"><value>已关闭 {0} 个空闲应用。详细信息请参阅“优化历史记录”。</value></data>
+  <data name="Shell_AdminBadge.Text" xml:space="preserve"><value>管理员</value></data>
+  <data name="Shell_AutomationBadge.Text" xml:space="preserve"><value>自动优化已开启</value></data>
+  <data name="Shell_NavDashboard.Content" xml:space="preserve"><value>仪表板</value></data>
+  <data name="Shell_NavScan.Content" xml:space="preserve"><value>系统扫描</value></data>
+  <data name="Shell_NavProcesses.Content" xml:space="preserve"><value>进程</value></data>
+  <data name="Shell_NavStartup.Content" xml:space="preserve"><value>启动应用</value></data>
+  <data name="Shell_NavServices.Content" xml:space="preserve"><value>服务</value></data>
+  <data name="Shell_NavAssistant.Content" xml:space="preserve"><value>AI 助手</value></data>
+  <data name="Shell_NavHistory.Content" xml:space="preserve"><value>优化历史记录</value></data>
+  <data name="Shell_NavModels.Content" xml:space="preserve"><value>AI 模型管理器</value></data>
+  <data name="Shell_NavEmergencyStop.Content" xml:space="preserve"><value>紧急停止自动化</value></data>
+  <data name="Shell_NavEmergencyStop.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>立即停止并禁用自动优化</value></data>
+  <data name="Shell_StatusStarting" xml:space="preserve"><value>正在启动 Vyron...</value></data>
+  <data name="Shell_StatusOpeningDatabase" xml:space="preserve"><value>正在打开本地数据库...</value></data>
+  <data name="Shell_DatabaseUnavailableTitle" xml:space="preserve"><value>本地数据库不可用</value></data>
+  <data name="Shell_DatabaseUnavailableMessage" xml:space="preserve"><value>本次会话无法保存设置和历史记录：{0}</value></data>
+  <data name="Shell_DatabaseRepairedTitle" xml:space="preserve"><value>数据库已修复</value></data>
+  <data name="Shell_DatabaseRepairedMessage" xml:space="preserve"><value>本地数据库已损坏，现已重新创建。损坏的文件已保留为 {0}。</value></data>
+  <data name="Shell_StatusLoadingSettings" xml:space="preserve"><value>正在加载设置...</value></data>
+  <data name="Shell_StartupProblemTitle" xml:space="preserve"><value>启动时出现问题</value></data>
+  <data name="Shell_AutomationStoppedTitle" xml:space="preserve"><value>自动化已停止</value></data>
+  <data name="Shell_AutomationStoppedMessage" xml:space="preserve"><value>自动优化已停止，在你于“设置”中重新启用之前将保持关闭。</value></data>
+  <data name="App_UnhandledErrorTitle" xml:space="preserve"><value>出现问题</value></data>
+  <data name="Dashboard_Title.Text" xml:space="preserve"><value>仪表板</value></data>
+  <data name="Dashboard_Subtitle.Text" xml:space="preserve"><value>此电脑的实时视图。所有数值均在此设备上测量，任何数据都不会离开你的电脑。</value></data>
+  <data name="Dashboard_LoadAlert.Title" xml:space="preserve"><value>持续高负载</value></data>
+  <data name="Dashboard_LoadAlertViewProcesses.Content" xml:space="preserve"><value>查看进程</value></data>
+  <data name="Dashboard_CpuLabel.Text" xml:space="preserve"><value>CPU 使用率</value></data>
+  <data name="Dashboard_MemoryLabel.Text" xml:space="preserve"><value>已用内存</value></data>
+  <data name="Dashboard_DiskLabel.Text" xml:space="preserve"><value>磁盘活动时间</value></data>
+  <data name="Dashboard_ProcessesLabel.Text" xml:space="preserve"><value>正在运行的进程</value></data>
+  <data name="Dashboard_UptimeLabel.Text" xml:space="preserve"><value>系统正常运行时间：</value></data>
+  <data name="Dashboard_AiHealthHeader.Text" xml:space="preserve"><value>AI 健康分析</value></data>
+  <data name="Dashboard_OpportunitiesLabel.Text" xml:space="preserve"><value>优化机会</value></data>
+  <data name="Dashboard_SavingsLabel.Text" xml:space="preserve"><value>可安全处理的应用所用内存</value></data>
+  <data name="Dashboard_HighResourceLabel.Text" xml:space="preserve"><value>高资源占用进程</value></data>
+  <data name="Dashboard_SecurityLabel.Text" xml:space="preserve"><value>安全与防护</value></data>
+  <data name="Dashboard_LastAnalysisLabel.Text" xml:space="preserve"><value>上次分析：</value></data>
+  <data name="Dashboard_QuickActionsHeader.Text" xml:space="preserve"><value>快速操作</value></data>
+  <data name="Dashboard_ScanSystemButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>扫描系统</value></data>
+  <data name="Dashboard_ScanSystemText.Text" xml:space="preserve"><value>扫描系统</value></data>
+  <data name="Dashboard_AnalyzeAiButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>使用 AI 分析</value></data>
+  <data name="Dashboard_AnalyzeAiText.Text" xml:space="preserve"><value>使用 AI 分析</value></data>
+  <data name="Dashboard_OptimizeSelectedButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>优化所选项</value></data>
+  <data name="Dashboard_OptimizeSelectedText.Text" xml:space="preserve"><value>优化所选项</value></data>
+  <data name="Dashboard_ViewProcessListButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>查看进程列表</value></data>
+  <data name="Dashboard_ViewProcessListText.Text" xml:space="preserve"><value>查看进程列表</value></data>
+  <data name="Dashboard_OptimizeSelectedHint.Text" xml:space="preserve"><value>“优化所选项”会先请求确认，并且仅包含被归类为可安全处理的进程。</value></data>
+  <data name="Dashboard_PerformanceHeader.Text" xml:space="preserve"><value>一段时间内的性能</value></data>
+  <data name="Dashboard_CpuChartLabel.Text" xml:space="preserve"><value>CPU 使用率（%）</value></data>
+  <data name="Dashboard_MemoryChartLabel.Text" xml:space="preserve"><value>内存使用率（%）</value></data>
+  <data name="Dashboard_DiskChartLabel.Text" xml:space="preserve"><value>磁盘活动时间（%）</value></data>
+  <data name="Dashboard_ChartsNote.Text" xml:space="preserve"><value>图表显示此页面打开期间的最新采样。Vyron 最小化时将暂停采样。</value></data>
+  <data name="Dashboard_NoAnalysisTitle" xml:space="preserve"><value>尚未分析</value></data>
+  <data name="Dashboard_NoAnalysisDetail" xml:space="preserve"><value>运行系统扫描以获取优化评估。</value></data>
+  <data name="Dashboard_LastAnalysisNever" xml:space="preserve"><value>从未</value></data>
+  <data name="Dashboard_BackgroundCount" xml:space="preserve"><value>{0:N0} 个无可见窗口</value></data>
+  <data name="Dashboard_CpuDetail" xml:space="preserve"><value>{0} 个逻辑处理器 · {1:N0} 个线程</value></data>
+  <data name="Dashboard_MemoryValue" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Dashboard_MemoryDetail" xml:space="preserve"><value>可用 {0} · 文件缓存 {1}（可回收）</value></data>
+  <data name="Dashboard_DiskDetail" xml:space="preserve"><value>读取 {0} · 写入 {1}</value></data>
+  <data name="Dashboard_DiskNotAvailable" xml:space="preserve"><value>不可用</value></data>
+  <data name="Dashboard_DiskUnavailable" xml:space="preserve"><value>磁盘计数器不可用</value></data>
+  <data name="Dashboard_CpuChartCaption" xml:space="preserve"><value>峰值 {0} · 平均 {1}</value></data>
+  <data name="Dashboard_PeakCaption" xml:space="preserve"><value>峰值 {0}</value></data>
+  <data name="Dashboard_OpportunitiesNone" xml:space="preserve"><value>未发现</value></data>
+  <data name="Dashboard_OpportunityCount_One" xml:space="preserve"><value>{0} 个应用</value></data>
+  <data name="Dashboard_OpportunityCount_Other" xml:space="preserve"><value>{0} 个应用</value></data>
+  <data name="Dashboard_SavingsValue" xml:space="preserve"><value>它们正在使用 {0}</value></data>
+  <data name="Dashboard_HighResourceNone" xml:space="preserve"><value>没有超过阈值的进程</value></data>
+  <data name="Dashboard_HighResourceValue" xml:space="preserve"><value>{0} 个（最大：{1}，{2}）</value></data>
+  <data name="Dashboard_UnverifiedProcesses_One" xml:space="preserve"><value>{0} 个进程的身份未经验证</value></data>
+  <data name="Dashboard_UnverifiedProcesses_Other" xml:space="preserve"><value>{0} 个进程的身份未经验证</value></data>
+  <data name="Dashboard_NoWarningsRestricted" xml:space="preserve"><value>无安全警告 · {0} 个系统进程在没有管理员权限时仅显示有限的详细信息</value></data>
+  <data name="Dashboard_NoWarnings" xml:space="preserve"><value>无安全警告</value></data>
+  <data name="Dashboard_AssessSecurityTitle" xml:space="preserve"><value>查看安全警告</value></data>
+  <data name="Dashboard_AssessSecurityDetail" xml:space="preserve"><value>某些进程看起来像系统应用或已知应用，但无法验证其身份。请在“进程”页面上查看它们。</value></data>
+  <data name="Dashboard_AssessMemoryTitle" xml:space="preserve"><value>内存压力较高</value></data>
+  <data name="Dashboard_AssessMemoryDetail" xml:space="preserve"><value>已使用 {0} 的内存。关闭未使用的应用可能会有所帮助。</value></data>
+  <data name="Dashboard_AssessCpuTitle" xml:space="preserve"><value>CPU 负载较高</value></data>
+  <data name="Dashboard_AssessCpuDetail" xml:space="preserve"><value>上次扫描期间的 CPU 使用率为 {0}。</value></data>
+  <data name="Dashboard_AssessOpportunitiesTitle" xml:space="preserve"><value>发现优化机会</value></data>
+  <data name="Dashboard_AssessOpportunitiesDetail_One" xml:space="preserve"><value>{0} 个后台应用似乎处于空闲状态，可安全处理。</value></data>
+  <data name="Dashboard_AssessOpportunitiesDetail_Other" xml:space="preserve"><value>{0} 个后台应用似乎处于空闲状态，可安全处理。</value></data>
+  <data name="Dashboard_AssessHealthyTitle" xml:space="preserve"><value>系统状况良好</value></data>
+  <data name="Dashboard_AssessHealthyDetail" xml:space="preserve"><value>未发现可安全关闭的空闲后台应用。</value></data>
+  <data name="Dashboard_LastAnalysisWithAi" xml:space="preserve"><value>{0:t} · 规则 + 本地 AI</value></data>
+  <data name="Dashboard_LastAnalysisRules" xml:space="preserve"><value>{0:t} · 安全规则</value></data>
+  <data name="Dashboard_AiNotInstalled" xml:space="preserve"><value>未安装本地 AI 模型，分析将使用确定性安全规则。</value></data>
+  <data name="Dashboard_AiReadyLoaded" xml:space="preserve"><value>本地 AI 已就绪（{0}） · 已加载</value></data>
+  <data name="Dashboard_AiReadyOnDemand" xml:space="preserve"><value>本地 AI 已就绪（{0}） · 按需加载</value></data>
+  <data name="Scan_Title.Text" xml:space="preserve"><value>系统扫描</value></data>
+  <data name="Scan_Subtitle.Text" xml:space="preserve"><value>收集进程、资源使用情况、启动项和服务，然后应用安全引擎和本地 AI（可选）。扫描不会更改任何内容。</value></data>
+  <data name="Scan_UseAiToggle.Header" xml:space="preserve"><value>使用本地 AI 模型</value></data>
+  <data name="Scan_UseAiToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>使用本地 AI 模型</value></data>
+  <data name="Scan_UseAiToggle.OnContent" xml:space="preserve"><value>开</value></data>
+  <data name="Scan_UseAiToggle.OffContent" xml:space="preserve"><value>关</value></data>
+  <data name="Scan_StartButton.Content" xml:space="preserve"><value>开始扫描</value></data>
+  <data name="Scan_CancelButton.Content" xml:space="preserve"><value>取消</value></data>
+  <data name="Scan_FailedInfoBar.Title" xml:space="preserve"><value>扫描失败</value></data>
+  <data name="Scan_AiInfoBar.Title" xml:space="preserve"><value>本地 AI</value></data>
+  <data name="Scan_SafeBadge.Text" xml:space="preserve"><value>可安全处理</value></data>
+  <data name="Scan_SafeDescription.Text" xml:space="preserve"><value>你可以选择关闭的空闲非必要应用。</value></data>
+  <data name="Scan_AttentionBadge.Text" xml:space="preserve"><value>需要注意</value></data>
+  <data name="Scan_AttentionDescription.Text" xml:space="preserve"><value>未知、繁忙或可能造成中断。操作前请先查看。</value></data>
+  <data name="Scan_ProtectedBadge.Text" xml:space="preserve"><value>受保护</value></data>
+  <data name="Scan_ProtectedDescription.Text" xml:space="preserve"><value>Windows、安全软件、服务以及你正在使用的应用。永不关闭。</value></data>
+  <data name="Scan_ReviewProcessesButton.Content" xml:space="preserve"><value>查看进程</value></data>
+  <data name="Scan_ReviewStartupButton.Content" xml:space="preserve"><value>查看启动应用</value></data>
+  <data name="Scan_FindingsHeader.Text" xml:space="preserve"><value>检查结果</value></data>
+  <data name="Scan_TopMemoryHeader.Text" xml:space="preserve"><value>内存占用最高</value></data>
+  <data name="Scan_TopCpuHeader.Text" xml:space="preserve"><value>CPU 占用最高（扫描期间）</value></data>
+  <data name="Scan_StageReady" xml:space="preserve"><value>已准备好扫描</value></data>
+  <data name="Scan_AiAvailable" xml:space="preserve"><value>本地 AI 模型将解释并完善建议。在 CPU 上运行可能需要一分钟。</value></data>
+  <data name="Scan_AiUnavailable" xml:space="preserve"><value>未安装本地 AI 模型。扫描仅使用确定性安全规则。</value></data>
+  <data name="Scan_StageStartup" xml:space="preserve"><value>正在扫描启动应用</value></data>
+  <data name="Scan_StageServices" xml:space="preserve"><value>正在检查 Windows 服务</value></data>
+  <data name="Scan_StageComplete" xml:space="preserve"><value>扫描完成</value></data>
+  <data name="Scan_StageCancelled" xml:space="preserve"><value>扫描已取消</value></data>
+  <data name="Scan_ErrorMessage" xml:space="preserve"><value>无法完成扫描：{0}</value></data>
+  <data name="Scan_StageFailed" xml:space="preserve"><value>扫描失败</value></data>
+  <data name="Scan_ProcessSummary" xml:space="preserve"><value>{0:N0} 个进程 · {1:N0} 个无可见窗口</value></data>
+  <data name="Scan_ResultMetaRules" xml:space="preserve"><value>{0:t} 完成，用时 {1:0.0} 秒 · 确定性安全规则</value></data>
+  <data name="Scan_ResultMetaAi" xml:space="preserve"><value>{0:t} 完成，用时 {1:0.0} 秒 · 本地 AI 评估了 {2} 个应用</value></data>
+  <data name="Scan_ResultMetaAiRejected" xml:space="preserve"><value>{0:t} 完成，用时 {1:0.0} 秒 · 本地 AI 评估了 {2} 个应用，{3} 个 AI 回答未通过验证</value></data>
+  <data name="Scan_StartupUnreadable" xml:space="preserve"><value>无法读取启动项。</value></data>
+  <data name="Scan_StartupSummary" xml:space="preserve"><value>{0} 个已启用的启动应用（{1} 个已禁用） · {2} 个第三方计划任务在登录或启动时运行</value></data>
+  <data name="Scan_ServicesUnreadable" xml:space="preserve"><value>无法读取服务。</value></data>
+  <data name="Scan_ServiceSummary" xml:space="preserve"><value>{0} 个正在运行的服务 · {1} 个第三方服务自动启动</value></data>
+  <data name="Scan_FindingSafeTitle" xml:space="preserve"><value>{0} 可安全处理（{1}）</value></data>
+  <data name="Scan_FindingUnverifiedTitle" xml:space="preserve"><value>无法验证 {0}</value></data>
+  <data name="Scan_FindingHeavyTitle" xml:space="preserve"><value>{0} 占用 {1} 内存和 {2} CPU</value></data>
+  <data name="Scan_FindingLimitedTitle" xml:space="preserve"><value>部分系统进程的详细信息有限</value></data>
+  <data name="Scan_FindingLimitedDetail" xml:space="preserve"><value>{0} 个进程以更高权限运行。它们会自动受到保护；以管理员身份重新启动 Vyron 可查看完整详细信息。</value></data>
+  <data name="Scan_FindingNoneTitle" xml:space="preserve"><value>没有优化机会</value></data>
+  <data name="Scan_FindingNoneDetail" xml:space="preserve"><value>后台没有既处于空闲状态又可安全关闭的程序。</value></data>
+  <data name="Processes_Title.Text" xml:space="preserve"><value>进程</value></data>
+  <data name="Processes_SearchBox.PlaceholderText" xml:space="preserve"><value>搜索名称、发布者、描述或 PID</value></data>
+  <data name="Processes_FilterBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>筛选进程</value></data>
+  <data name="Processes_FilterAll.Content" xml:space="preserve"><value>所有分类</value></data>
+  <data name="Processes_FilterSafe.Content" xml:space="preserve"><value>可安全处理</value></data>
+  <data name="Processes_FilterAttention.Content" xml:space="preserve"><value>需要注意</value></data>
+  <data name="Processes_FilterProtected.Content" xml:space="preserve"><value>受保护</value></data>
+  <data name="Processes_BackgroundOnly.Content" xml:space="preserve"><value>仅后台进程</value></data>
+  <data name="Processes_RefreshButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>重新扫描进程</value></data>
+  <data name="Processes_RefreshButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>刷新</value></data>
+  <data name="Processes_SelectRecommendedButton.Content" xml:space="preserve"><value>选择推荐项</value></data>
+  <data name="Processes_SelectRecommendedButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>勾选所有归类为可安全处理的进程（在辅助模式下仅限低风险进程）</value></data>
+  <data name="Processes_ClearButton.Content" xml:space="preserve"><value>清除</value></data>
+  <data name="Processes_OptimizeSelectedButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>优化所选项</value></data>
+  <data name="Processes_OptimizeSelectedCount" xml:space="preserve"><value>优化所选项（{0}）</value></data>
+  <data name="Processes_ColumnName.Content" xml:space="preserve"><value>名称</value></data>
+  <data name="Processes_ColumnPid.Content" xml:space="preserve"><value>PID</value></data>
+  <data name="Processes_ColumnCpu.Content" xml:space="preserve"><value>CPU</value></data>
+  <data name="Processes_ColumnMemory.Content" xml:space="preserve"><value>内存</value></data>
+  <data name="Processes_ColumnPublisher.Content" xml:space="preserve"><value>发布者</value></data>
+  <data name="Processes_ColumnType.Content" xml:space="preserve"><value>类型</value></data>
+  <data name="Processes_ColumnClassification.Content" xml:space="preserve"><value>AI 分类</value></data>
+  <data name="Processes_ColumnRisk.Content" xml:space="preserve"><value>风险</value></data>
+  <data name="Processes_ColumnAction.Content" xml:space="preserve"><value>操作</value></data>
+  <data name="Processes_BadgeSafe.Text" xml:space="preserve"><value>可安全处理</value></data>
+  <data name="Processes_BadgeAttention.Text" xml:space="preserve"><value>需要注意</value></data>
+  <data name="Processes_BadgeProtected.Text" xml:space="preserve"><value>受保护</value></data>
+  <data name="Processes_NoSelection.Text" xml:space="preserve"><value>选择一个进程以查看其详细信息、安全评估和 AI 解释。</value></data>
+  <data name="Processes_AssessmentHeading.Text" xml:space="preserve"><value>评估</value></data>
+  <data name="Processes_RiskLabel.Text" xml:space="preserve"><value>风险：</value></data>
+  <data name="Processes_PurposeLabel.Text" xml:space="preserve"><value>用途：</value></data>
+  <data name="Processes_AiHeading.Text" xml:space="preserve"><value>AI 解释</value></data>
+  <data name="Processes_ExplainButton.Content" xml:space="preserve"><value>使用本地 AI 解释</value></data>
+  <data name="Processes_CancelExplainButton.Content" xml:space="preserve"><value>取消</value></data>
+  <data name="Processes_AiDisclaimer.Text" xml:space="preserve"><value>AI 建议仅供参考，并会经过安全引擎验证。AI 永远无法关闭进程。</value></data>
+  <data name="Processes_DetailsHeading.Text" xml:space="preserve"><value>详细信息</value></data>
+  <data name="Processes_PidLabel.Text" xml:space="preserve"><value>PID：</value></data>
+  <data name="Processes_PathLabel.Text" xml:space="preserve"><value>路径：</value></data>
+  <data name="Processes_PublisherLabel.Text" xml:space="preserve"><value>发布者：</value></data>
+  <data name="Processes_SignatureLabel.Text" xml:space="preserve"><value>签名：</value></data>
+  <data name="Processes_ResourcesLabel.Text" xml:space="preserve"><value>资源：</value></data>
+  <data name="Processes_WindowLabel.Text" xml:space="preserve"><value>窗口：</value></data>
+  <data name="Processes_StartedLabel.Text" xml:space="preserve"><value>启动时间：</value></data>
+  <data name="Processes_ParentLabel.Text" xml:space="preserve"><value>父进程：</value></data>
+  <data name="Processes_ServicesLabel.Text" xml:space="preserve"><value>服务：</value></data>
+  <data name="Processes_SessionLabel.Text" xml:space="preserve"><value>会话：</value></data>
+  <data name="Processes_EndProcessButton.Content" xml:space="preserve"><value>结束进程...</value></data>
+  <data name="Processes_ProtectButton.Content" xml:space="preserve"><value>始终保护</value></data>
+  <data name="Processes_ExcludeButton.Content" xml:space="preserve"><value>排除</value></data>
+  <data name="Processes_ExcludeButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>从建议和自动优化中排除</value></data>
+  <data name="Processes_OpenLocationButton.Content" xml:space="preserve"><value>打开文件所在的位置</value></data>
+  <data name="Processes_StatusScanning" xml:space="preserve"><value>正在扫描进程...</value></data>
+  <data name="Processes_StatusRefreshFailed" xml:space="preserve"><value>刷新失败：{0}</value></data>
+  <data name="Processes_NothingSelectedTitle" xml:space="preserve"><value>未选择任何内容</value></data>
+  <data name="Processes_NothingSelectedMessage" xml:space="preserve"><value>勾选要关闭的进程，或使用“选择推荐项”。</value></data>
+  <data name="Processes_AiNotInstalledTitle" xml:space="preserve"><value>未安装本地 AI</value></data>
+  <data name="Processes_AiNotInstalledMessage" xml:space="preserve"><value>在“AI 模型管理器”中下载模型以获取 AI 解释。在此期间将显示基于规则的结果。</value></data>
+  <data name="Processes_NoAiExplanationTitle" xml:space="preserve"><value>无 AI 解释</value></data>
+  <data name="Processes_NoAiExplanationMessage" xml:space="preserve"><value>AI 响应未通过验证，因此已被丢弃。</value></data>
+  <data name="Processes_AiFailedTitle" xml:space="preserve"><value>AI 解释失败</value></data>
+  <data name="Processes_RuleNotAddedTitle" xml:space="preserve"><value>未添加规则</value></data>
+  <data name="Processes_RuleNotAddedMessage" xml:space="preserve"><value>无法添加此应用。</value></data>
+  <data name="Processes_AppProtectedTitle" xml:space="preserve"><value>应用已受保护</value></data>
+  <data name="Processes_AppProtectedMessage" xml:space="preserve"><value>{0} 将受到保护，不会被关闭。可在“设置”中管理此项。</value></data>
+  <data name="Processes_AppExcludedTitle" xml:space="preserve"><value>应用已排除</value></data>
+  <data name="Processes_AppExcludedMessage" xml:space="preserve"><value>{0} 将从建议中排除。可在“设置”中管理此项。</value></data>
+  <data name="Processes_Summary" xml:space="preserve"><value>{0:N0} 个进程 · {1} 个可安全处理 · {2} 个需要注意 · {3} 个受保护 · 更新于 {4:T}</value></data>
+  <data name="Processes_PublisherUnknown" xml:space="preserve"><value>未知</value></data>
+  <data name="Processes_SourceWithConfidence" xml:space="preserve"><value>{0} · 置信度 {1:P0}</value></data>
+  <data name="Processes_EligibleText" xml:space="preserve"><value>可在你确认后关闭。</value></data>
+  <data name="Processes_NotEligibleText" xml:space="preserve"><value>Vyron 不会关闭此进程。</value></data>
+  <data name="Processes_AiSummary" xml:space="preserve"><value>{0}（置信度 {1:P0}，{2}风险）。用途：{3}。{4}</value></data>
+  <data name="Processes_PathUnavailable" xml:space="preserve"><value>不可用</value></data>
+  <data name="Processes_NoDescription" xml:space="preserve"><value>无描述</value></data>
+  <data name="Processes_StartedAgo" xml:space="preserve"><value>{0:g}（{1}前）</value></data>
+  <data name="Processes_StartedUnknown" xml:space="preserve"><value>未知</value></data>
+  <data name="Processes_ServicesNone" xml:space="preserve"><value>无</value></data>
+  <data name="Processes_ParentWithPid" xml:space="preserve"><value>{0}（PID {1}）</value></data>
+  <data name="Processes_ParentNotRunning" xml:space="preserve"><value>未运行</value></data>
+  <data name="Processes_WindowVisibleForeground" xml:space="preserve"><value>可见（正在使用）</value></data>
+  <data name="Processes_WindowVisible" xml:space="preserve"><value>可见</value></data>
+  <data name="Processes_WindowPartOf" xml:space="preserve"><value>无窗口 · 属于 {0}</value></data>
+  <data name="Processes_WindowNone" xml:space="preserve"><value>无可见窗口</value></data>
+  <data name="Processes_ResourceDetail" xml:space="preserve"><value>工作集 {0} · 专用 {1} · I/O {2} · {3} 个线程</value></data>
+  <data name="Processes_Responding" xml:space="preserve"><value>正在响应</value></data>
+  <data name="Processes_NotResponding" xml:space="preserve"><value>未响应</value></data>
+  <data name="Processes_SessionServices" xml:space="preserve"><value>服务会话（0）</value></data>
+  <data name="Processes_SessionNumber" xml:space="preserve"><value>会话 {0}</value></data>
+  <data name="Processes_RowAccessibleName" xml:space="preserve"><value>{0}（PID {1}），{2}</value></data>
+  <data name="Optimize_NothingTitle" xml:space="preserve"><value>没有可优化的内容</value></data>
+  <data name="Optimize_NothingMessage" xml:space="preserve"><value>所选进程均无法安全关闭。Vyron 绝不会关闭受保护的进程、服务以及你正在使用的应用。</value></data>
+  <data name="Optimize_ConfirmTitle_One" xml:space="preserve"><value>关闭 {0} 个应用进程？</value></data>
+  <data name="Optimize_ConfirmTitle_Other" xml:space="preserve"><value>关闭 {0} 个应用进程？</value></data>
+  <data name="Optimize_ConfirmButton" xml:space="preserve"><value>关闭 {0} 个</value></data>
+  <data name="Optimize_RunningTitle" xml:space="preserve"><value>正在优化</value></data>
+  <data name="Optimize_RunningMessage" xml:space="preserve"><value>正在重新验证并关闭所选进程...</value></data>
+  <data name="Optimize_CompleteTitle" xml:space="preserve"><value>优化完成</value></data>
+  <data name="Optimize_CompleteMessage" xml:space="preserve"><value>已关闭 {0} 个，失败 {1} 个，{2} 个被安全检查阻止。</value></data>
+  <data name="Optimize_ReportTitle" xml:space="preserve"><value>优化报告</value></data>
+  <data name="Optimize_FailedTitle" xml:space="preserve"><value>优化失败</value></data>
+  <data name="Optimize_ConfirmIntro" xml:space="preserve"><value>Vyron 会在关闭每个进程前立即重新检查。这些进程中未保存的数据可能会丢失。结束进程后无法撤消，但你可以随时重新启动该应用。</value></data>
+  <data name="Optimize_ConfirmItem" xml:space="preserve"><value>{0}（PID {1}） · {2} · {3} · {4}风险</value></data>
+  <data name="Optimize_ActiveWorkSignal" xml:space="preserve"><value>当前：{0}</value></data>
+  <data name="Optimize_NotSigned" xml:space="preserve"><value>没有有效签名。</value></data>
+  <data name="Optimize_ConfirmMore" xml:space="preserve"><value>...以及其他 {0} 个。</value></data>
+  <data name="Optimize_ConfirmBlocked_One" xml:space="preserve"><value>{0} 个所选项受保护或不符合条件，不会对其进行任何操作。</value></data>
+  <data name="Optimize_ConfirmBlocked_Other" xml:space="preserve"><value>{0} 个所选项受保护或不符合条件，不会对其进行任何操作。</value></data>
+  <data name="Optimize_ReportMeasured" xml:space="preserve"><value>测量项</value></data>
+  <data name="Optimize_ReportBefore" xml:space="preserve"><value>之前</value></data>
+  <data name="Optimize_ReportAfter" xml:space="preserve"><value>之后</value></data>
+  <data name="Optimize_ReportMemory" xml:space="preserve"><value>已用内存</value></data>
+  <data name="Optimize_ReportCpu" xml:space="preserve"><value>CPU</value></data>
+  <data name="Optimize_ReportDisk" xml:space="preserve"><value>磁盘活动时间</value></data>
+  <data name="Optimize_NotAvailable" xml:space="preserve"><value>不可用</value></data>
+  <data name="Optimize_ReportSummary" xml:space="preserve"><value>操作：{0} · 已关闭 {1} · 失败 {2} · 已阻止 {3}。</value></data>
+  <data name="Optimize_ReportMemoryHeld" xml:space="preserve"><value>已关闭的进程在关闭时占用了 {0} 专用内存。</value></data>
+  <data name="Optimize_ReportDisclaimer" xml:space="preserve"><value>前后数值均为特定时间点的测量值；电脑上的其他活动也会影响这些数值。</value></data>
+  <data name="Optimize_ReportAction" xml:space="preserve"><value>{0}：{1} — {2}</value></data>
+  <data name="Format_DurationUnderSecond" xml:space="preserve"><value>&lt;1 秒</value></data>
+  <data name="Format_DurationSeconds" xml:space="preserve"><value>{0} 秒</value></data>
+  <data name="Format_DurationMinutes" xml:space="preserve"><value>{0} 分 {1} 秒</value></data>
+  <data name="Format_DurationHours" xml:space="preserve"><value>{0} 小时 {1} 分</value></data>
+  <data name="Format_DurationDays" xml:space="preserve"><value>{0} 天 {1} 小时</value></data>
+  <data name="Format_ClassSafeToReview" xml:space="preserve"><value>可安全处理</value></data>
+  <data name="Format_ClassRequiresAttention" xml:space="preserve"><value>需要注意</value></data>
+  <data name="Format_ClassProtected" xml:space="preserve"><value>受保护</value></data>
+  <data name="Format_RiskLow" xml:space="preserve"><value>低</value></data>
+  <data name="Format_RiskMedium" xml:space="preserve"><value>中</value></data>
+  <data name="Format_RiskHigh" xml:space="preserve"><value>高</value></data>
+  <data name="Format_RiskCritical" xml:space="preserve"><value>严重</value></data>
+  <data name="Format_ActionReviewClosing" xml:space="preserve"><value>考虑关闭</value></data>
+  <data name="Format_ActionMonitor" xml:space="preserve"><value>监视</value></data>
+  <data name="Format_ActionInvestigate" xml:space="preserve"><value>调查</value></data>
+  <data name="Format_ActionKeepRunning" xml:space="preserve"><value>保持运行</value></data>
+  <data name="Format_KindWindowsCore" xml:space="preserve"><value>Windows 核心</value></data>
+  <data name="Format_KindWindowsComponent" xml:space="preserve"><value>Windows 组件</value></data>
+  <data name="Format_KindSecurity" xml:space="preserve"><value>安全软件</value></data>
+  <data name="Format_KindService" xml:space="preserve"><value>服务</value></data>
+  <data name="Format_KindOpenApp" xml:space="preserve"><value>已打开的应用</value></data>
+  <data name="Format_KindBackgroundApp" xml:space="preserve"><value>后台应用</value></data>
+  <data name="Format_KindUpdater" xml:space="preserve"><value>更新程序</value></data>
+  <data name="Format_KindGameLauncher" xml:space="preserve"><value>游戏启动器</value></data>
+  <data name="Format_KindCloudSync" xml:space="preserve"><value>云同步</value></data>
+  <data name="Format_KindCommunication" xml:space="preserve"><value>通信</value></data>
+  <data name="Format_KindHardwareUtility" xml:space="preserve"><value>硬件工具</value></data>
+  <data name="Format_KindMedia" xml:space="preserve"><value>媒体</value></data>
+  <data name="Format_KindDeveloperTool" xml:space="preserve"><value>开发人员工具</value></data>
+  <data name="Format_KindUnknown" xml:space="preserve"><value>未知</value></data>
+  <data name="Format_SourceSafetyRules" xml:space="preserve"><value>安全规则</value></data>
+  <data name="Format_SourceKnowledgeBase" xml:space="preserve"><value>已知应用</value></data>
+  <data name="Format_SourceLocalAi" xml:space="preserve"><value>本地 AI（已验证）</value></data>
+  <data name="Format_SourceHeuristics" xml:space="preserve"><value>启发式规则</value></data>
+  <data name="Format_SignedCatalogBy" xml:space="preserve"><value>由 {0} 签名（目录）</value></data>
+  <data name="Format_SignedBy" xml:space="preserve"><value>由 {0} 签名</value></data>
+  <data name="Format_SignatureNotSigned" xml:space="preserve"><value>未签名</value></data>
+  <data name="Format_SignatureInvalid" xml:space="preserve"><value>签名无效</value></data>
+  <data name="Format_SignatureUnavailable" xml:space="preserve"><value>无法检查</value></data>
+  <data name="Format_SignatureNotChecked" xml:space="preserve"><value>未检查</value></data>
+  <data name="Format_OutcomeSucceeded" xml:space="preserve"><value>成功</value></data>
+  <data name="Format_OutcomeFailed" xml:space="preserve"><value>失败</value></data>
+  <data name="Format_OutcomeRejected" xml:space="preserve"><value>被安全检查阻止</value></data>
+  <data name="Format_OutcomeSkipped" xml:space="preserve"><value>已跳过</value></data>
+  <data name="Format_OutcomeCancelled" xml:space="preserve"><value>已取消</value></data>
+  <data name="Startup_EntryToggle.OnContent" xml:space="preserve"><value>开</value></data>
+  <data name="Startup_EntryToggle.OffContent" xml:space="preserve"><value>关</value></data>
+  <data name="Startup_Title.Text" xml:space="preserve"><value>启动应用</value></data>
+  <data name="Startup_Subtitle.Text" xml:space="preserve"><value>登录时自动启动的应用。Vyron 绝不会自动更改启动项。关闭启动项使用的机制与 Windows 设置相同，并且随时可以撤消。</value></data>
+  <data name="Startup_HideWindowsEntries.Content" xml:space="preserve"><value>隐藏 Windows 启动项</value></data>
+  <data name="Startup_RefreshButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>重新扫描启动项</value></data>
+  <data name="Startup_RefreshButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>刷新</value></data>
+  <data name="Startup_MachineWideInfo.Title" xml:space="preserve"><value>计算机范围的启动项</value></data>
+  <data name="Startup_MachineWideInfo.Message" xml:space="preserve"><value>更改适用于所有用户的启动项需要管理员权限。默认情况下，Vyron 不以管理员权限运行。</value></data>
+  <data name="Startup_RestartAsAdmin.Content" xml:space="preserve"><value>以管理员身份重新启动</value></data>
+  <data name="Startup_AppsHeader.Text" xml:space="preserve"><value>启动应用</value></data>
+  <data name="Startup_TasksHeader.Text" xml:space="preserve"><value>在登录或启动时运行的计划任务</value></data>
+  <data name="Startup_OpenTaskScheduler.Content" xml:space="preserve"><value>打开任务计划程序</value></data>
+  <data name="Startup_TasksNote.Text" xml:space="preserve"><value>仅供查看。计划任务在任务计划程序中管理。</value></data>
+  <data name="Startup_RecentChangesHeader.Text" xml:space="preserve"><value>最近的更改</value></data>
+  <data name="Startup_RestoreButton.Content" xml:space="preserve"><value>恢复之前的状态</value></data>
+  <data name="Startup_UnknownPublisher" xml:space="preserve"><value>未知发布者</value></data>
+  <data name="Startup_ExecutableNotFound" xml:space="preserve"><value>未找到可执行文件</value></data>
+  <data name="Startup_ExecutableMissing" xml:space="preserve"><value>{0}（缺失）</value></data>
+  <data name="Startup_Kind_RegistryUser" xml:space="preserve"><value>注册表（当前用户）</value></data>
+  <data name="Startup_Kind_RegistryAllUsers" xml:space="preserve"><value>注册表（所有用户）</value></data>
+  <data name="Startup_Kind_RunOnce" xml:space="preserve"><value>运行一次</value></data>
+  <data name="Startup_Kind_StartupFolderUser" xml:space="preserve"><value>启动文件夹（当前用户）</value></data>
+  <data name="Startup_Kind_StartupFolderAllUsers" xml:space="preserve"><value>启动文件夹（所有用户）</value></data>
+  <data name="Startup_Kind_ScheduledTask" xml:space="preserve"><value>计划任务</value></data>
+  <data name="Startup_Status_Enabled" xml:space="preserve"><value>已启用</value></data>
+  <data name="Startup_Status_Disabled" xml:space="preserve"><value>已禁用</value></data>
+  <data name="Startup_Status_DisabledSince" xml:space="preserve"><value>自 {0:d} 起已禁用</value></data>
+  <data name="Startup_Impact_Running" xml:space="preserve"><value>正在运行 · 内存 {0}</value></data>
+  <data name="Startup_Impact_NotRunning" xml:space="preserve"><value>当前未运行</value></data>
+  <data name="Startup_ModifyHint" xml:space="preserve"><value>禁用后会保留该启动项，以便随时重新启用。</value></data>
+  <data name="Startup_Change_Disabled" xml:space="preserve"><value>已禁用 {0}</value></data>
+  <data name="Startup_Change_Enabled" xml:space="preserve"><value>已启用 {0}</value></data>
+  <data name="Startup_Change_Restored" xml:space="preserve"><value>已于 {0:g} 恢复</value></data>
+  <data name="Startup_ScanFailed" xml:space="preserve"><value>无法读取启动项：{0}</value></data>
+  <data name="Startup_NotRestarted_Title" xml:space="preserve"><value>未重新启动</value></data>
+  <data name="Startup_NotRestarted_Message" xml:space="preserve"><value>Vyron 仍在没有管理员权限的情况下运行。</value></data>
+  <data name="Startup_Restored_Title" xml:space="preserve"><value>启动项已恢复</value></data>
+  <data name="Startup_RestoreFailed_Title" xml:space="preserve"><value>恢复失败</value></data>
+  <data name="Startup_Summary" xml:space="preserve"><value>{0} 个已启用 · {1} 个已禁用 · {2} 个计划任务在登录或启动时运行</value></data>
+  <data name="Services_Title.Text" xml:space="preserve"><value>服务</value></data>
+  <data name="Services_Subtitle.Text" xml:space="preserve"><value>Windows 服务及其作用。Vyron 会以保守的方式对服务进行分类，绝不会停止、启动或重新配置服务。</value></data>
+  <data name="Services_Search.PlaceholderText" xml:space="preserve"><value>搜索服务</value></data>
+  <data name="Services_Filter.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>筛选服务</value></data>
+  <data name="Services_Filter_All.Content" xml:space="preserve"><value>所有服务</value></data>
+  <data name="Services_Filter_Running.Content" xml:space="preserve"><value>正在运行</value></data>
+  <data name="Services_Filter_ThirdParty.Content" xml:space="preserve"><value>第三方</value></data>
+  <data name="Services_Filter_ThirdPartyAuto.Content" xml:space="preserve"><value>第三方，自动启动</value></data>
+  <data name="Services_Filter_Critical.Content" xml:space="preserve"><value>关键和安全</value></data>
+  <data name="Services_RefreshButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>刷新</value></data>
+  <data name="Services_RefreshButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>刷新</value></data>
+  <data name="Services_OpenConsole.Content" xml:space="preserve"><value>打开“服务”控制台</value></data>
+  <data name="Services_SelectPrompt.Text" xml:space="preserve"><value>选择一个服务以查看其描述和 Vyron 的指导。</value></data>
+  <data name="Services_GuidanceHeader.Text" xml:space="preserve"><value>指导</value></data>
+  <data name="Services_Detail_NameLabel.Text" xml:space="preserve"><value>服务名称：</value></data>
+  <data name="Services_Detail_CategoryLabel.Text" xml:space="preserve"><value>类别：</value></data>
+  <data name="Services_Detail_StatusLabel.Text" xml:space="preserve"><value>状态：</value></data>
+  <data name="Services_Detail_StartupTypeLabel.Text" xml:space="preserve"><value>启动类型：</value></data>
+  <data name="Services_Detail_AccountLabel.Text" xml:space="preserve"><value>帐户：</value></data>
+  <data name="Services_Detail_PublisherLabel.Text" xml:space="preserve"><value>发布者：</value></data>
+  <data name="Services_Detail_BinaryLabel.Text" xml:space="preserve"><value>可执行文件：</value></data>
+  <data name="Services_State_Running" xml:space="preserve"><value>正在运行</value></data>
+  <data name="Services_State_Stopped" xml:space="preserve"><value>已停止</value></data>
+  <data name="Services_State_Paused" xml:space="preserve"><value>已暂停</value></data>
+  <data name="Services_State_Starting" xml:space="preserve"><value>正在启动</value></data>
+  <data name="Services_State_Stopping" xml:space="preserve"><value>正在停止</value></data>
+  <data name="Services_StartMode_AutomaticDelayed" xml:space="preserve"><value>自动（延迟启动）</value></data>
+  <data name="Services_StartMode_Automatic" xml:space="preserve"><value>自动</value></data>
+  <data name="Services_StartMode_Manual" xml:space="preserve"><value>手动</value></data>
+  <data name="Services_StartMode_Disabled" xml:space="preserve"><value>禁用</value></data>
+  <data name="Services_StartMode_Boot" xml:space="preserve"><value>引导</value></data>
+  <data name="Services_StartMode_System" xml:space="preserve"><value>系统</value></data>
+  <data name="Services_StartMode_Unknown" xml:space="preserve"><value>未知</value></data>
+  <data name="Services_Category_Critical" xml:space="preserve"><value>关键 Windows 服务</value></data>
+  <data name="Services_Category_Security" xml:space="preserve"><value>安全</value></data>
+  <data name="Services_Category_Windows" xml:space="preserve"><value>Windows</value></data>
+  <data name="Services_Category_ThirdParty" xml:space="preserve"><value>第三方</value></data>
+  <data name="Services_Category_Unknown" xml:space="preserve"><value>未知</value></data>
+  <data name="Services_Company_Unknown" xml:space="preserve"><value>未知</value></data>
+  <data name="Services_NoDescription" xml:space="preserve"><value>没有可用的描述。</value></data>
+  <data name="Services_BinaryNotAccessible" xml:space="preserve"><value>无法访问</value></data>
+  <data name="Services_Account_Unknown" xml:space="preserve"><value>未知</value></data>
+  <data name="Services_Process_Pid" xml:space="preserve"><value>PID {0}</value></data>
+  <data name="Services_Process_PidShared" xml:space="preserve"><value>PID {0}（共享主机）</value></data>
+  <data name="Services_Process_NotRunning" xml:space="preserve"><value>未运行</value></data>
+  <data name="Services_Row_AutomationName" xml:space="preserve"><value>{0}，{1}，{2}</value></data>
+  <data name="Services_Summary" xml:space="preserve"><value>{0} 个服务 · {1} 个正在运行 · {2} 个第三方服务正在运行</value></data>
+  <data name="Services_ScanFailed" xml:space="preserve"><value>无法读取服务：{0}</value></data>
+  <data name="History_Title.Text" xml:space="preserve"><value>优化历史记录</value></data>
+  <data name="History_Subtitle.Text" xml:space="preserve"><value>Vyron 执行的每项操作，以及测量所得的前后数值。仅存储在此设备上。</value></data>
+  <data name="History_RefreshButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>刷新</value></data>
+  <data name="History_RefreshButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>刷新</value></data>
+  <data name="History_ClearButton.Content" xml:space="preserve"><value>清除历史记录</value></data>
+  <data name="History_EmptyInfo.Title" xml:space="preserve"><value>暂无历史记录</value></data>
+  <data name="History_EmptyInfo.Message" xml:space="preserve"><value>优化、启动项更改和扫描将显示在此处。</value></data>
+  <data name="History_ActionsHeader.Text" xml:space="preserve"><value>操作</value></data>
+  <data name="History_NoReports.Text" xml:space="preserve"><value>尚未结束任何进程。</value></data>
+  <data name="History_MeasurementsNote.Text" xml:space="preserve"><value>均为特定时间点的测量值；电脑上的其他活动也会影响这些数值。</value></data>
+  <data name="History_StartupChangesHeader.Text" xml:space="preserve"><value>启动项更改（可恢复）</value></data>
+  <data name="History_NoStartupChanges.Text" xml:space="preserve"><value>尚未更改任何启动应用。</value></data>
+  <data name="History_RestoreButton.Content" xml:space="preserve"><value>恢复之前的状态</value></data>
+  <data name="History_RecentScansHeader.Text" xml:space="preserve"><value>最近的扫描</value></data>
+  <data name="History_Action_TitleWithPid" xml:space="preserve"><value>{0}（PID {1}）</value></data>
+  <data name="History_ActionType_ClosedProcess" xml:space="preserve"><value>已关闭进程</value></data>
+  <data name="History_ActionType_DisabledStartup" xml:space="preserve"><value>已禁用启动项</value></data>
+  <data name="History_ActionType_EnabledStartup" xml:space="preserve"><value>已启用启动项</value></data>
+  <data name="History_ActionType_RestoredStartup" xml:space="preserve"><value>已恢复启动项</value></data>
+  <data name="History_Reversible" xml:space="preserve"><value>可撤消</value></data>
+  <data name="History_NotReversible" xml:space="preserve"><value>不可撤消</value></data>
+  <data name="History_Report_SingleActionTitle" xml:space="preserve"><value>{0}：{1}</value></data>
+  <data name="History_Report_ProcessesClosed_One" xml:space="preserve"><value>{0} 个进程中已关闭 {1} 个</value></data>
+  <data name="History_Report_ProcessesClosed_Other" xml:space="preserve"><value>{0} 个进程中已关闭 {1} 个</value></data>
+  <data name="History_Report_Failed" xml:space="preserve"><value>{0} 个失败</value></data>
+  <data name="History_Report_Blocked" xml:space="preserve"><value>{0} 个已阻止</value></data>
+  <data name="History_Origin_Automatic" xml:space="preserve"><value>自动</value></data>
+  <data name="History_Origin_Assisted" xml:space="preserve"><value>辅助</value></data>
+  <data name="History_Origin_Manual" xml:space="preserve"><value>手动</value></data>
+  <data name="History_Report_Memory" xml:space="preserve"><value>已用内存：{0} → {1}（{2}）</value></data>
+  <data name="History_Report_Cpu" xml:space="preserve"><value>CPU：{0} → {1}</value></data>
+  <data name="History_Report_Disk" xml:space="preserve"><value>磁盘活动时间：{0} → {1}</value></data>
+  <data name="History_Report_Held" xml:space="preserve"><value>已关闭的进程在关闭时占用了 {0} 专用内存。</value></data>
+  <data name="History_Scan_Title" xml:space="preserve"><value>{0:g} · {1} 个进程</value></data>
+  <data name="History_Scan_Detail" xml:space="preserve"><value>{0} 个可安全处理 · {1} 个需要注意 · {2} 个受保护 · CPU {3} · 内存 {4} / {5}</value></data>
+  <data name="History_Scan_DetailWithAi" xml:space="preserve"><value>{0} 个可安全处理 · {1} 个需要注意 · {2} 个受保护 · CPU {3} · 内存 {4} / {5} · 本地 AI</value></data>
+  <data name="History_LoadFailed" xml:space="preserve"><value>无法加载历史记录：{0}</value></data>
+  <data name="History_ClearConfirm_Title" xml:space="preserve"><value>清除历史记录？</value></data>
+  <data name="History_ClearConfirm_Message" xml:space="preserve"><value>这将删除优化报告、扫描历史记录和性能快照。尚未恢复的启动项更改会被保留，以便你仍可撤消它们。</value></data>
+  <data name="History_ClearConfirm_Button" xml:space="preserve"><value>清除</value></data>
+  <data name="History_Cleared_Title" xml:space="preserve"><value>历史记录已清除</value></data>
+  <data name="History_Cleared_Message" xml:space="preserve"><value>已从此设备中删除优化和扫描历史记录。</value></data>
+  <data name="Assistant_Title.Text" xml:space="preserve"><value>AI 助手</value></data>
+  <data name="Assistant_InstallModelButton.Content" xml:space="preserve"><value>安装模型</value></data>
+  <data name="Assistant_NewConversationButton.Content" xml:space="preserve"><value>新建对话</value></data>
+  <data name="Assistant_InputBox.PlaceholderText" xml:space="preserve"><value>询问有关此电脑的问题，例如“可以安全关闭 OneDrive 吗？”</value></data>
+  <data name="Assistant_InputBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>发送给助手的消息</value></data>
+  <data name="Assistant_SendButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>发送</value></data>
+  <data name="Assistant_SendButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>发送</value></data>
+  <data name="Assistant_StopButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>停止</value></data>
+  <data name="Assistant_StopButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>停止</value></data>
+  <data name="Assistant_AuthorYou" xml:space="preserve"><value>你</value></data>
+  <data name="Assistant_Suggestion_Ram" xml:space="preserve"><value>为什么我的电脑占用了这么多 RAM？</value></data>
+  <data name="Assistant_Suggestion_UnnecessaryApps" xml:space="preserve"><value>哪些应用在不必要地运行？</value></data>
+  <data name="Assistant_Suggestion_Cpu" xml:space="preserve"><value>什么占用的 CPU 最多？</value></data>
+  <data name="Assistant_Suggestion_Optimize" xml:space="preserve"><value>我现在可以优化什么？</value></data>
+  <data name="Assistant_Suggestion_Slower" xml:space="preserve"><value>为什么我的电脑越来越慢？</value></data>
+  <data name="Assistant_GreetingAi" xml:space="preserve"><value>你好！我是你的设备端助手。我会根据此电脑的实时数据回答问题，所有内容都保留在你的设备上。你可以问我有关内存、CPU、后台应用或特定进程的问题。</value></data>
+  <data name="Assistant_GreetingRuleBased" xml:space="preserve"><value>你好！尚未安装本地 AI 模型，因此我会基于规则分析你的实时系统数据来回答常见问题。在“AI 模型管理器”中安装模型即可获得对话式回答。</value></data>
+  <data name="Assistant_Stopped" xml:space="preserve"><value>（已停止）</value></data>
+  <data name="Assistant_AnswerFailed" xml:space="preserve"><value>抱歉，我无法回答这个问题：{0}</value></data>
+  <data name="Assistant_NoAnswer" xml:space="preserve"><value>根据现有的系统数据，我无法给出答案。</value></data>
+  <data name="Assistant_EngineLoading" xml:space="preserve"><value>正在加载本地模型...</value></data>
+  <data name="Assistant_EngineGenerating" xml:space="preserve"><value>正在生成...</value></data>
+  <data name="Assistant_EngineLoaded" xml:space="preserve"><value>模型已加载（{0}）</value></data>
+  <data name="Assistant_EngineError" xml:space="preserve"><value>模型错误：{0}</value></data>
+  <data name="Assistant_EngineIdle" xml:space="preserve"><value>模型会在首次提问时加载，并在空闲时卸载</value></data>
+  <data name="Assistant_EngineRuleBased" xml:space="preserve"><value>基于规则的模式（未安装模型）</value></data>
+  <data name="Models_Title.Text" xml:space="preserve"><value>AI 模型管理器</value></data>
+  <data name="Models_Subtitle.Text" xml:space="preserve"><value>Vyron 使用 llama.cpp 完全在此电脑上运行 Qwen3 模型。模型从固定的可信来源下载，并在使用前经过 SHA-256 验证和运行状况检查。</value></data>
+  <data name="Models_FolderLabel.Text" xml:space="preserve"><value>模型文件夹：</value></data>
+  <data name="Models_UnloadButton.Content" xml:space="preserve"><value>立即卸载</value></data>
+  <data name="Models_OpenFolderButton.Content" xml:space="preserve"><value>打开文件夹</value></data>
+  <data name="Models_RefreshButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>刷新</value></data>
+  <data name="Models_RefreshButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>刷新</value></data>
+  <data name="Models_ManifestInfoBar.Title" xml:space="preserve"><value>模型清单</value></data>
+  <data name="Models_RecommendedBadge.Text" xml:space="preserve"><value>推荐</value></data>
+  <data name="Models_ActiveBadge.Text" xml:space="preserve"><value>使用中</value></data>
+  <data name="Models_PauseButton.Content" xml:space="preserve"><value>暂停</value></data>
+  <data name="Models_UseButton.Content" xml:space="preserve"><value>使用此模型</value></data>
+  <data name="Models_VerifyButton.Content" xml:space="preserve"><value>验证完整性</value></data>
+  <data name="Models_RemoveButton.Content" xml:space="preserve"><value>删除</value></data>
+  <data name="Models_SourceLink.Content" xml:space="preserve"><value>来源</value></data>
+  <data name="Models_LicenseLink.Content" xml:space="preserve"><value>许可证</value></data>
+  <data name="Models_Details" xml:space="preserve"><value>{0} · {1} · 下载大小 {2}</value></data>
+  <data name="Models_DetailsWithParameters" xml:space="preserve"><value>{0} 参数 · {1} · {2} · 下载大小 {3}</value></data>
+  <data name="Models_Requirements" xml:space="preserve"><value>需要 {0} RAM（建议 {1}）</value></data>
+  <data name="Models_LicenseText" xml:space="preserve"><value>许可证：{0} · 来源：{1}</value></data>
+  <data name="Models_State_Active" xml:space="preserve"><value>使用中</value></data>
+  <data name="Models_State_Ready" xml:space="preserve"><value>已安装并验证</value></data>
+  <data name="Models_State_Installed" xml:space="preserve"><value>已安装（等待运行状况检查）</value></data>
+  <data name="Models_State_DownloadInterrupted" xml:space="preserve"><value>下载已中断</value></data>
+  <data name="Models_State_Paused" xml:space="preserve"><value>下载已暂停</value></data>
+  <data name="Models_State_VerificationInterrupted" xml:space="preserve"><value>验证已中断</value></data>
+  <data name="Models_State_Failed" xml:space="preserve"><value>失败</value></data>
+  <data name="Models_State_Corrupt" xml:space="preserve"><value>需要注意</value></data>
+  <data name="Models_State_NotInstalled" xml:space="preserve"><value>未安装</value></data>
+  <data name="Models_ResumeDownload" xml:space="preserve"><value>继续下载</value></data>
+  <data name="Models_RetryDownload" xml:space="preserve"><value>重试下载</value></data>
+  <data name="Models_Download" xml:space="preserve"><value>下载</value></data>
+  <data name="Models_UpdateAvailable" xml:space="preserve"><value>有可用更新：版本 {0}</value></data>
+  <data name="Models_Progress_Downloaded" xml:space="preserve"><value>{0} / {1}（{2:P0}）</value></data>
+  <data name="Models_Progress_TimeLeft" xml:space="preserve"><value>剩余 {0}</value></data>
+  <data name="Models_Progress_Verifying" xml:space="preserve"><value>正在验证 SHA-256 校验和（{0:P0}）</value></data>
+  <data name="Models_Progress_HealthCheck" xml:space="preserve"><value>正在初始化本地 AI 引擎并进行运行状况检查</value></data>
+  <data name="Models_Progress_Ready" xml:space="preserve"><value>已就绪</value></data>
+  <data name="Models_Progress_Paused" xml:space="preserve"><value>已暂停。下载将从中断处继续。</value></data>
+  <data name="Models_CardAccessibleName" xml:space="preserve"><value>{0}，{1}</value></data>
+  <data name="Models_LoadError" xml:space="preserve"><value>无法加载模型信息：{0}</value></data>
+  <data name="Models_DownloadAnywayTitle" xml:space="preserve"><value>仍要下载？</value></data>
+  <data name="Models_DownloadAnywayMessage" xml:space="preserve"><value>{0} 该模型可能运行缓慢或无法加载。</value></data>
+  <data name="Models_ReadyTitle" xml:space="preserve"><value>模型已就绪</value></data>
+  <data name="Models_ReadyMessage" xml:space="preserve"><value>{0} 已下载并验证，且已通过运行状况检查。</value></data>
+  <data name="Models_ActivatedTitle" xml:space="preserve"><value>模型已激活</value></data>
+  <data name="Models_ActivatedMessage" xml:space="preserve"><value>{0} 将用于分析和助手。</value></data>
+  <data name="Models_ActivateFailedTitle" xml:space="preserve"><value>无法激活模型</value></data>
+  <data name="Models_VerifiedTitle" xml:space="preserve"><value>模型已验证</value></data>
+  <data name="Models_VerifiedMessage" xml:space="preserve"><value>{0} 与其发布的 SHA-256 校验和一致。</value></data>
+  <data name="Models_VerifyFailedTitle" xml:space="preserve"><value>验证失败</value></data>
+  <data name="Models_VerifyMismatchMessage" xml:space="preserve"><value>{0} 与其校验和不一致。请将其删除并重新下载。</value></data>
+  <data name="Models_RemoveConfirmTitle" xml:space="preserve"><value>删除 {0}？</value></data>
+  <data name="Models_RemoveConfirmMessage" xml:space="preserve"><value>这将从此电脑中删除模型文件（{0}）。你可以稍后重新下载。</value></data>
+  <data name="Models_ConfirmRemove" xml:space="preserve"><value>删除</value></data>
+  <data name="Models_RemovedTitle" xml:space="preserve"><value>模型已删除</value></data>
+  <data name="Models_RemovedMessage" xml:space="preserve"><value>已删除 {0}。</value></data>
+  <data name="Models_RemoveFailedTitle" xml:space="preserve"><value>无法删除模型</value></data>
+  <data name="Models_RemoveOldTitle" xml:space="preserve"><value>删除之前的版本？</value></data>
+  <data name="Models_RemoveOldMessage" xml:space="preserve"><value>{0} {1} 现已启用。是否删除旧版本以释放磁盘空间？</value></data>
+  <data name="Models_UnloadedTitle" xml:space="preserve"><value>模型已卸载</value></data>
+  <data name="Models_UnloadedMessage" xml:space="preserve"><value>已释放模型占用的内存。需要时将重新加载。</value></data>
+  <data name="Models_DeviceGpu" xml:space="preserve"><value>可用时使用 GPU（Vulkan），否则使用 CPU</value></data>
+  <data name="Models_DeviceCpu" xml:space="preserve"><value>CPU</value></data>
+  <data name="Models_EngineLoaded" xml:space="preserve"><value>引擎：已加载 {0} · {1}</value></data>
+  <data name="Models_EngineGenerating" xml:space="preserve"><value>引擎：正在使用 {0} 生成</value></data>
+  <data name="Models_EngineLoading" xml:space="preserve"><value>引擎：正在加载模型...</value></data>
+  <data name="Models_EngineError" xml:space="preserve"><value>引擎错误：{0}</value></data>
+  <data name="Models_EngineIdle" xml:space="preserve"><value>引擎：空闲（模型按需加载，空闲 {0} 分钟后卸载） · {1}</value></data>
+  <data name="Onboarding_WelcomeTitle.Text" xml:space="preserve"><value>欢迎使用 Vyron</value></data>
+  <data name="Onboarding_WelcomeIntro.Text" xml:space="preserve"><value>一款注重隐私的智能优化工具，能够了解你的电脑上正在运行的内容，并帮助你安全地回收资源。</value></data>
+  <data name="Onboarding_WelcomeFeature1.Text" xml:space="preserve"><value>使用真实的系统数据解释每个后台进程。</value></data>
+  <data name="Onboarding_WelcomeFeature2.Text" xml:space="preserve"><value>严格的安全引擎可保护 Windows、安全软件以及你正在使用的应用。</value></data>
+  <data name="Onboarding_WelcomeFeature3.Text" xml:space="preserve"><value>未经你确认，不会关闭任何内容；任何数据都不会离开你的电脑。</value></data>
+  <data name="Onboarding_GetStartedButton.Content" xml:space="preserve"><value>开始使用</value></data>
+  <data name="Onboarding_PrivacyTitle.Text" xml:space="preserve"><value>你的 AI 在此电脑上运行</value></data>
+  <data name="Onboarding_PrivacyIntro.Text" xml:space="preserve"><value>Vyron 使用通过 llama.cpp 运行的设备端语言模型（Qwen3，采用 Apache-2.0 许可证）。只需下载一次，之后即可完全离线工作。</value></data>
+  <data name="Onboarding_PrivacyPoint1.Text" xml:space="preserve"><value>• 你的进程列表、分析结果和问题绝不会离开你的设备。</value></data>
+  <data name="Onboarding_PrivacyPoint2.Text" xml:space="preserve"><value>• 模型仅在需要时加载，并在空闲时卸载以节省内存。</value></data>
+  <data name="Onboarding_PrivacyPoint3.Text" xml:space="preserve"><value>• 下载内容来自固定来源，并在使用前经过 SHA-256 验证。</value></data>
+  <data name="Onboarding_PrivacyPoint4.Text" xml:space="preserve"><value>• AI 仅提供建议，永远不能自行关闭进程或更改设置。</value></data>
+  <data name="Onboarding_PrivacyPoint5.Text" xml:space="preserve"><value>• 即使没有模型，Vyron 仍会监视你的电脑并提供基于规则的建议。</value></data>
+  <data name="Onboarding_PrivacyBackButton.Content" xml:space="preserve"><value>上一步</value></data>
+  <data name="Onboarding_ChooseModelButton.Content" xml:space="preserve"><value>选择模型</value></data>
+  <data name="Onboarding_ModelTitle.Text" xml:space="preserve"><value>选择 AI 模型</value></data>
+  <data name="Onboarding_ModelSubtitle.Text" xml:space="preserve"><value>你稍后可以在“AI 模型管理器”中更改或添加模型。</value></data>
+  <data name="Onboarding_RecommendedBadge.Text" xml:space="preserve"><value>推荐</value></data>
+  <data name="Onboarding_InstalledBadge.Text" xml:space="preserve"><value>已安装</value></data>
+  <data name="Onboarding_ModelBackButton.Content" xml:space="preserve"><value>上一步</value></data>
+  <data name="Onboarding_DownloadButton.Content" xml:space="preserve"><value>下载并继续</value></data>
+  <data name="Onboarding_SkipButton.Content" xml:space="preserve"><value>暂时跳过</value></data>
+  <data name="Onboarding_DownloadTitle.Text" xml:space="preserve"><value>正在设置本地 AI</value></data>
+  <data name="Onboarding_DownloadErrorInfoBar.Title" xml:space="preserve"><value>下载未完成</value></data>
+  <data name="Onboarding_PauseButton.Content" xml:space="preserve"><value>暂停</value></data>
+  <data name="Onboarding_RetryButton.Content" xml:space="preserve"><value>继续 / 重试</value></data>
+  <data name="Onboarding_DownloadBackButton.Content" xml:space="preserve"><value>上一步</value></data>
+  <data name="Onboarding_ContinueWithoutAiButton.Content" xml:space="preserve"><value>不使用 AI 继续</value></data>
+  <data name="Onboarding_DownloadNote.Text" xml:space="preserve"><value>等待期间你可以继续使用 Vyron；如果选择不使用 AI 继续，之后可以在“AI 模型管理器”中继续下载。</value></data>
+  <data name="Onboarding_DoneTitle.Text" xml:space="preserve"><value>一切就绪</value></data>
+  <data name="Onboarding_DoneMessage.Text" xml:space="preserve"><value>你的本地 AI 模型已通过验证并准备就绪。先运行一次系统扫描，看看哪些内容正在运行，哪些可以安全优化。</value></data>
+  <data name="Onboarding_OpenDashboardButton.Content" xml:space="preserve"><value>打开仪表板</value></data>
+  <data name="Onboarding_DownloadPaused" xml:space="preserve"><value>下载已暂停。你可以立即继续，也可以稍后在“AI 模型管理器”中继续。</value></data>
+  <data name="Rules_RemoveButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>移除</value></data>
+  <data name="Settings_Title.Text" xml:space="preserve"><value>设置</value></data>
+  <data name="Settings_Subtitle.Text" xml:space="preserve"><value>更改会自动保存。</value></data>
+  <data name="Settings_AppearanceHeader.Text" xml:space="preserve"><value>外观</value></data>
+  <data name="Settings_ThemeLabel.Text" xml:space="preserve"><value>主题</value></data>
+  <data name="Settings_ThemeDescription.Text" xml:space="preserve"><value>跟随 Windows，或选择浅色或深色。</value></data>
+  <data name="Settings_ThemeComboBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>主题</value></data>
+  <data name="Settings_ThemeSystem.Content" xml:space="preserve"><value>使用系统设置</value></data>
+  <data name="Settings_ThemeLight.Content" xml:space="preserve"><value>浅色</value></data>
+  <data name="Settings_ThemeDark.Content" xml:space="preserve"><value>深色</value></data>
+  <data name="Settings_LanguageLabel.Text" xml:space="preserve"><value>语言</value></data>
+  <data name="Settings_LanguageDescription.Text" xml:space="preserve"><value>安全引擎给出的解释以及本地 AI 的进程分析仍为英语。</value></data>
+  <data name="Settings_LanguageComboBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>语言</value></data>
+  <data name="Settings_LanguageRestartInfoBar.Message" xml:space="preserve"><value>重新启动 Vyron 以使用新语言。</value></data>
+  <data name="Settings_LanguageRestartButton.Content" xml:space="preserve"><value>立即重新启动</value></data>
+  <data name="Settings_LocalAiHeader.Text" xml:space="preserve"><value>本地 AI</value></data>
+  <data name="Settings_ActiveModelLabel.Text" xml:space="preserve"><value>当前模型</value></data>
+  <data name="Settings_ActiveModelDescription.Text" xml:space="preserve"><value>仅列出已安装并验证的模型。可在“AI 模型管理器”中管理模型。</value></data>
+  <data name="Settings_ActiveModelComboBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>当前模型</value></data>
+  <data name="Settings_ActiveModelComboBox.PlaceholderText" xml:space="preserve"><value>未安装模型</value></data>
+  <data name="Settings_UseAiLabel.Text" xml:space="preserve"><value>扫描时使用 AI</value></data>
+  <data name="Settings_UseAiDescription.Text" xml:space="preserve"><value>关闭后，扫描仅使用确定性安全规则。</value></data>
+  <data name="Settings_UseAiToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>扫描时使用 AI</value></data>
+  <data name="Settings_AiMaxProcessesLabel.Text" xml:space="preserve"><value>每次扫描由 AI 分析的应用数</value></data>
+  <data name="Settings_AiMaxProcessesDescription.Text" xml:space="preserve"><value>数值越高，AI 解释越多，但在 CPU 上耗时更长。</value></data>
+  <data name="Settings_AiMaxProcessesNumberBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>每次扫描由 AI 分析的应用数</value></data>
+  <data name="Settings_UnloadTimeoutLabel.Text" xml:space="preserve"><value>闲置多久后卸载模型（分钟）</value></data>
+  <data name="Settings_UnloadTimeoutDescription.Text" xml:space="preserve"><value>模型仅在需要时占用内存。</value></data>
+  <data name="Settings_UnloadTimeoutNumberBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>闲置多久后卸载模型（分钟）</value></data>
+  <data name="Settings_InferenceDeviceLabel.Text" xml:space="preserve"><value>推理设备</value></data>
+  <data name="Settings_InferenceDeviceDescription.Text" xml:space="preserve"><value>GPU 加速在可用时使用 Vulkan，否则回退到 CPU。重新启动后生效。</value></data>
+  <data name="Settings_InferenceDeviceComboBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>推理设备</value></data>
+  <data name="Settings_InferenceDeviceCpu.Content" xml:space="preserve"><value>仅 CPU</value></data>
+  <data name="Settings_InferenceDeviceGpu.Content" xml:space="preserve"><value>可用时使用 GPU</value></data>
+  <data name="Settings_GpuLayersLabel.Text" xml:space="preserve"><value>GPU 层数</value></data>
+  <data name="Settings_GpuLayersDescription.Text" xml:space="preserve"><value>交由 GPU 处理的模型层数（99 = 全部）。</value></data>
+  <data name="Settings_GpuLayersNumberBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>GPU 层数</value></data>
+  <data name="Settings_CpuThreadsLabel.Text" xml:space="preserve"><value>CPU 线程数</value></data>
+  <data name="Settings_CpuThreadsDescription.Text" xml:space="preserve"><value>0 = 自动（逻辑处理器数量的一半，最多 8 个）。</value></data>
+  <data name="Settings_CpuThreadsNumberBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>CPU 线程数</value></data>
+  <data name="Settings_MonitoringHeader.Text" xml:space="preserve"><value>监视</value></data>
+  <data name="Settings_LiveIntervalLabel.Text" xml:space="preserve"><value>仪表板刷新间隔（秒）</value></data>
+  <data name="Settings_LiveIntervalDescription.Text" xml:space="preserve"><value>仅在仪表板可见时进行实时采样。</value></data>
+  <data name="Settings_LiveIntervalNumberBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>仪表板刷新间隔（秒）</value></data>
+  <data name="Settings_PeriodicScanLabel.Text" xml:space="preserve"><value>后台扫描频率</value></data>
+  <data name="Settings_PeriodicScanDescription.Text" xml:space="preserve"><value>Vyron 打开时定期执行基于规则的扫描。</value></data>
+  <data name="Settings_PeriodicScanComboBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>后台扫描频率</value></data>
+  <data name="Settings_PeriodicScanOff.Content" xml:space="preserve"><value>关</value></data>
+  <data name="Settings_PeriodicScan15Minutes.Content" xml:space="preserve"><value>每 15 分钟</value></data>
+  <data name="Settings_PeriodicScan30Minutes.Content" xml:space="preserve"><value>每 30 分钟</value></data>
+  <data name="Settings_PeriodicScanHourly.Content" xml:space="preserve"><value>每小时</value></data>
+  <data name="Settings_PeriodicScan4Hours.Content" xml:space="preserve"><value>每 4 小时</value></data>
+  <data name="Settings_ThresholdsLabel.Text" xml:space="preserve"><value>高资源占用阈值</value></data>
+  <data name="Settings_ThresholdsDescription.Text" xml:space="preserve"><value>进程的 CPU 百分比和内存（MB）超过这些值时将被标记。</value></data>
+  <data name="Settings_CpuThresholdNumberBox.Header" xml:space="preserve"><value>CPU %</value></data>
+  <data name="Settings_MemoryThresholdNumberBox.Header" xml:space="preserve"><value>内存 MB</value></data>
+  <data name="Settings_OptimizationHeader.Text" xml:space="preserve"><value>优化模式</value></data>
+  <data name="Settings_ModeManual.Content" xml:space="preserve"><value>手动：你查看每条建议并选择每项操作（推荐）</value></data>
+  <data name="Settings_ModeAssisted.Content" xml:space="preserve"><value>辅助：Vyron 将低风险候选项分为一组，由你批准该组</value></data>
+  <data name="Settings_ModeAutomatic.Content" xml:space="preserve"><value>自动：按计划关闭允许关闭的空闲低风险应用</value></data>
+  <data name="Settings_EmergencyStopInfoBar.Title" xml:space="preserve"><value>紧急停止已激活</value></data>
+  <data name="Settings_EmergencyStopInfoBar.Message" xml:space="preserve"><value>在你解除紧急停止之前，自动优化将被阻止。</value></data>
+  <data name="Settings_ClearEmergencyStopButton.Content" xml:space="preserve"><value>解除紧急停止</value></data>
+  <data name="Settings_EnableAutomationLabel.Text" xml:space="preserve"><value>启用自动优化</value></data>
+  <data name="Settings_EnableAutomationDescription.Text" xml:space="preserve"><value>默认关闭。未知、受保护和活动的进程绝不会被自动关闭。</value></data>
+  <data name="Settings_EnableAutomationToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>启用自动优化</value></data>
+  <data name="Settings_AutomationCategoriesLabel.Text" xml:space="preserve"><value>允许自动关闭的类别</value></data>
+  <data name="Settings_AllowGameLaunchers.Content" xml:space="preserve"><value>空闲的游戏启动器（Steam、Epic、Battle.net 等）</value></data>
+  <data name="Settings_AllowUpdaters.Content" xml:space="preserve"><value>空闲的应用更新程序</value></data>
+  <data name="Settings_AllowBackgroundApps.Content" xml:space="preserve"><value>标记为可安全自动处理的空闲非必要后台帮助程序</value></data>
+  <data name="Settings_RequireSigned.Content" xml:space="preserve"><value>要求有效的数字签名</value></data>
+  <data name="Settings_AutomationIntervalNumberBox.Header" xml:space="preserve"><value>运行间隔（分钟）</value></data>
+  <data name="Settings_AutomationIdleNumberBox.Header" xml:space="preserve"><value>最短空闲时间（分钟）</value></data>
+  <data name="Settings_AutomationMaxActionsNumberBox.Header" xml:space="preserve"><value>每次运行的最大操作数</value></data>
+  <data name="Rules_SectionHeader.Text" xml:space="preserve"><value>受保护和已排除的应用</value></data>
+  <data name="Rules_ProtectedTitle.Text" xml:space="preserve"><value>受保护</value></data>
+  <data name="Rules_ProtectedDescription.Text" xml:space="preserve"><value>Vyron 绝不会手动或自动关闭这些应用。</value></data>
+  <data name="Rules_NewProtectedTextBox.PlaceholderText" xml:space="preserve"><value>app.exe 或 C:\Path\app.exe</value></data>
+  <data name="Rules_NewProtectedTextBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>新的受保护应用</value></data>
+  <data name="Rules_AddProtectedButton.Content" xml:space="preserve"><value>添加</value></data>
+  <data name="Rules_ExcludedTitle.Text" xml:space="preserve"><value>已排除</value></data>
+  <data name="Rules_ExcludedDescription.Text" xml:space="preserve"><value>不参与建议、AI 分析和自动化。</value></data>
+  <data name="Rules_NewExcludedTextBox.PlaceholderText" xml:space="preserve"><value>app.exe 或 C:\Path\app.exe</value></data>
+  <data name="Rules_NewExcludedTextBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>新的已排除应用</value></data>
+  <data name="Rules_AddExcludedButton.Content" xml:space="preserve"><value>添加</value></data>
+  <data name="Settings_StartupHeader.Text" xml:space="preserve"><value>启动</value></data>
+  <data name="Settings_LaunchAtSignInLabel.Text" xml:space="preserve"><value>登录时启动 Vyron</value></data>
+  <data name="Settings_LaunchAtSignInDescription.Text" xml:space="preserve"><value>仅在使用自动优化时需要。默认关闭。</value></data>
+  <data name="Settings_LaunchAtSignInToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>登录时启动 Vyron</value></data>
+  <data name="Settings_StartMinimizedLabel.Text" xml:space="preserve"><value>启动时最小化</value></data>
+  <data name="Settings_StartMinimizedToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>启动时最小化</value></data>
+  <data name="Settings_KeepRunningInTrayLabel.Text" xml:space="preserve"><value>关闭窗口后在通知区域中继续运行</value></data>
+  <data name="Settings_KeepRunningInTrayDescription.Text" xml:space="preserve"><value>自动优化需要此选项才能继续运行。可从通知区域图标菜单中退出。</value></data>
+  <data name="Settings_KeepRunningInTrayToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>在通知区域中继续运行</value></data>
+  <data name="Settings_PrivacyHeader.Text" xml:space="preserve"><value>隐私</value></data>
+  <data name="Settings_PrivacyStatement.Text" xml:space="preserve"><value>Vyron 坚持本地优先：进程清单、分析和 AI 推理都保留在此电脑上。没有遥测，没有分析统计，也不需要帐户。唯一的网络访问是下载你选择的模型。绝不会读取文件内容。</value></data>
+  <data name="Settings_StoreScanHistoryLabel.Text" xml:space="preserve"><value>保留扫描历史记录</value></data>
+  <data name="Settings_StoreScanHistoryToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>保留扫描历史记录</value></data>
+  <data name="Settings_StoreSnapshotsLabel.Text" xml:space="preserve"><value>保留性能快照（仪表板打开时每分钟一次）</value></data>
+  <data name="Settings_StoreSnapshotsToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>保留性能快照</value></data>
+  <data name="Settings_RetentionDaysLabel.Text" xml:space="preserve"><value>历史记录保留时间（天）</value></data>
+  <data name="Settings_RetentionDaysNumberBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>历史记录保留时间（天）</value></data>
+  <data name="Settings_ClearHistoryButton.Content" xml:space="preserve"><value>立即清除历史记录</value></data>
+  <data name="Settings_LoggingHeader.Text" xml:space="preserve"><value>日志记录</value></data>
+  <data name="Settings_LogLevelLabel.Text" xml:space="preserve"><value>日志级别</value></data>
+  <data name="Settings_LogLevelComboBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>日志级别</value></data>
+  <data name="Settings_LogLevelDebug.Content" xml:space="preserve"><value>调试</value></data>
+  <data name="Settings_LogLevelInformation.Content" xml:space="preserve"><value>信息</value></data>
+  <data name="Settings_LogLevelWarning.Content" xml:space="preserve"><value>警告</value></data>
+  <data name="Settings_LogLevelError.Content" xml:space="preserve"><value>错误</value></data>
+  <data name="Settings_LogRetentionLabel.Text" xml:space="preserve"><value>日志文件保留时间（天）</value></data>
+  <data name="Settings_LogRetentionNumberBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>日志文件保留时间（天）</value></data>
+  <data name="Settings_OpenLogsFolderButton.Content" xml:space="preserve"><value>打开日志文件夹</value></data>
+  <data name="Settings_AboutHeader.Text" xml:space="preserve"><value>关于</value></data>
+  <data name="Settings_DataFolderRun.Text" xml:space="preserve"><value>数据文件夹：</value></data>
+  <data name="Settings_OpenDataFolderButton.Content" xml:space="preserve"><value>打开数据文件夹</value></data>
+  <data name="Settings_RestartAsAdminButton.Content" xml:space="preserve"><value>以管理员身份重新启动</value></data>
+  <data name="Settings_ShowWelcomeButton.Content" xml:space="preserve"><value>显示欢迎屏幕</value></data>
+  <data name="Settings_RestoreDefaultsButton.Content" xml:space="preserve"><value>还原默认设置</value></data>
+  <data name="Rules_DetailPath" xml:space="preserve"><value>匹配此确切的可执行文件路径</value></data>
+  <data name="Rules_DetailFileName" xml:space="preserve"><value>匹配具有此文件名的任何进程</value></data>
+  <data name="Settings_Version" xml:space="preserve"><value>版本 {0} · .NET {1} · {2}</value></data>
+  <data name="Settings_AutomationConfirmTitle" xml:space="preserve"><value>打开自动优化？</value></data>
+  <data name="Settings_AutomationConfirmMessage" xml:space="preserve"><value>Vyron 运行时，只会自动关闭你在下方允许的类别中的应用，并且仅当这些应用是经过验证的已知应用、具有数字签名、空闲时间达到你设置的时长、风险低且未被打开的窗口使用时才会关闭。未知进程、服务、安全软件和受保护的应用绝不会被关闭。每项操作都会记录在“优化历史记录”中，你可以随时通过紧急停止立即停止自动化。关闭窗口后，Vyron 将在通知区域中继续运行，以便自动化能够继续。</value></data>
+  <data name="Settings_AutomationConfirmButton" xml:space="preserve"><value>打开</value></data>
+  <data name="Settings_EmergencyStopClearedTitle" xml:space="preserve"><value>紧急停止已解除</value></data>
+  <data name="Settings_EmergencyStopClearedMessage" xml:space="preserve"><value>如果已启用自动优化，它可以再次运行。</value></data>
+  <data name="Settings_ClearHistoryConfirmTitle" xml:space="preserve"><value>清除历史记录？</value></data>
+  <data name="Settings_ClearHistoryConfirmMessage" xml:space="preserve"><value>优化报告、扫描历史记录和性能快照将被删除。尚未恢复的启动项更改会被保留，以便仍可撤消。</value></data>
+  <data name="Settings_ClearHistoryConfirmButton" xml:space="preserve"><value>清除</value></data>
+  <data name="Settings_HistoryClearedTitle" xml:space="preserve"><value>历史记录已清除</value></data>
+  <data name="Settings_HistoryClearedMessage" xml:space="preserve"><value>已删除本地历史记录。</value></data>
+  <data name="Settings_NotRestartedTitle" xml:space="preserve"><value>未重新启动</value></data>
+  <data name="Settings_NotRestartedMessage" xml:space="preserve"><value>Vyron 仍在没有管理员权限的情况下运行。</value></data>
+  <data name="Settings_RestoreDefaultsConfirmTitle" xml:space="preserve"><value>还原默认设置？</value></data>
+  <data name="Settings_RestoreDefaultsConfirmMessage" xml:space="preserve"><value>所有首选项都将恢复为默认值，包括“手动”模式和关闭自动化。你的当前模型、应用规则和历史记录将被保留。</value></data>
+  <data name="Settings_RestoreDefaultsConfirmButton" xml:space="preserve"><value>还原默认值</value></data>
+  <data name="Settings_DefaultsRestoredTitle" xml:space="preserve"><value>已还原默认设置</value></data>
+  <data name="Settings_DefaultsRestoredRestartMessage" xml:space="preserve"><value>推理设备的更改将在下次启动 Vyron 时生效。</value></data>
+  <data name="Settings_DefaultsRestoredMessage" xml:space="preserve"><value>设置已重置为默认值。</value></data>
+  <data name="Rules_InvalidEntryTitle" xml:space="preserve"><value>无效条目</value></data>
+  <data name="Rules_InvalidEntryMessage" xml:space="preserve"><value>输入可执行文件名或完整路径。</value></data>
+  <data name="Settings_RestartRequiredTitle" xml:space="preserve"><value>需要重新启动</value></data>
+  <data name="Settings_RestartRequiredMessage" xml:space="preserve"><value>CPU/GPU 推理首选项将在下次启动 Vyron 时生效。</value></data>
+  <data name="Settings_SaveFailedTitle" xml:space="preserve"><value>设置未保存</value></data>
+</root>

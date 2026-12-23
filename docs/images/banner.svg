@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="Vyron: make Windows faster with AI that stays on your PC">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0F24"/>
+      <stop offset="0.55" stop-color="#141A3C"/>
+      <stop offset="1" stop-color="#2B1452"/>
+    </linearGradient>
+    <radialGradient id="glowRight" cx="0.86" cy="0.18" r="0.55">
+      <stop offset="0" stop-color="#7B3FE4" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7B3FE4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowLeft" cx="0.08" cy="0.95" r="0.5">
+      <stop offset="0" stop-color="#1E6FD9" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#1E6FD9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="logo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E6FD9"/>
+      <stop offset="1" stop-color="#7B3FE4"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#CBB8FF"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF6B6B" stop-opacity="0.0"/>
+      <stop offset="0.3" stop-color="#FF8A65" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#4ADE80" stop-opacity="0.75"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="400" rx="28" fill="url(#bg)"/>
+  <rect width="1280" height="400" rx="28" fill="url(#glowRight)"/>
+  <rect width="1280" height="400" rx="28" fill="url(#glowLeft)"/>
+
+  <!-- A load curve dropping after optimization -->
+  <polyline points="860,120 905,96 950,132 990,88 1030,118 1070,170 1110,214 1150,236 1190,246 1230,250"
+            fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1230" cy="250" r="7" fill="#4ADE80"/>
+
+  <g transform="translate(108 108)">
+    <rect width="184" height="184" rx="42" fill="url(#logo)"/>
+    <polyline points="52,53 92,134 132,53" fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica Neue, Arial, sans-serif">
+    <text x="336" y="186" font-size="100" font-weight="700" fill="url(#title)" letter-spacing="-1">Vyron</text>
+    <text x="340" y="244" font-size="31" fill="#E4E8F7">Make Windows faster with AI that stays on your PC.</text>
+
+    <g font-size="19" font-weight="600" fill="#D7DEFF">
+      <rect x="340" y="276" width="168" height="40" rx="20" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18"/>
+      <text x="424" y="302" text-anchor="middle">On-device AI</text>
+      <rect x="520" y="276" width="160" height="40" rx="20" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18"/>
+      <text x="600" y="302" text-anchor="middle">Safety-first</text>
+      <rect x="692" y="276" width="160" height="40" rx="20" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18"/>
+      <text x="772" y="302" text-anchor="middle">100% private</text>
+      <rect x="864" y="276" width="206" height="40" rx="20" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18"/>
+      <text x="967" y="302" text-anchor="middle">Free &amp; open source</text>
+    </g>
+  </g>
+</svg>

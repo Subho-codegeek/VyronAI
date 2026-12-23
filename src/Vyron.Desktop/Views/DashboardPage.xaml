@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="Vyron.Desktop.Views.DashboardPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:controls="using:Vyron.Desktop.Controls"
+    xmlns:helpers="using:Vyron.Desktop.Helpers">
+
+    <ScrollViewer>
+        <StackPanel Padding="{StaticResource PagePadding}" Spacing="16" MaxWidth="1400">
+            <StackPanel>
+                <TextBlock x:Uid="Dashboard_Title" Text="Dashboard" Style="{StaticResource PageTitleStyle}" />
+                <TextBlock x:Uid="Dashboard_Subtitle" Text="Live view of this PC. Every value is measured on this device; nothing leaves your computer."
+                           Style="{StaticResource PageSubtitleStyle}" Margin="0" />
+            </StackPanel>
+
+            <InfoBar x:Uid="Dashboard_LoadAlert" Title="Sustained high load" Severity="Warning" IsClosable="False"
+                     IsOpen="{x:Bind ViewModel.HasLoadAlert, Mode=OneWay}" Message="{x:Bind ViewModel.LoadAlertText, Mode=OneWay}">
+                <InfoBar.ActionButton>
+                    <Button x:Uid="Dashboard_LoadAlertViewProcesses" Content="View processes" Command="{x:Bind ViewModel.ViewProcessesCommand}" />
+                </InfoBar.ActionButton>
+            </InfoBar>
+
+            <!-- System overview -->
+            <Grid ColumnSpacing="16">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <Border Style="{StaticResource CardStyle}">
+                    <StackPanel Spacing="4">
+                        <TextBlock x:Uid="Dashboard_CpuLabel" Text="CPU usage" Style="{StaticResource CardLabelStyle}" />
+                        <TextBlock Text="{x:Bind ViewModel.CpuText, Mode=OneWay}" Style="{StaticResource MetricValueStyle}" />
+                        <ProgressBar Value="{x:Bind ViewModel.CpuPercent, Mode=OneWay}" Maximum="100" />
+                        <TextBlock Text="{x:Bind ViewModel.CpuDetail, Mode=OneWay}" Style="{StaticResource CardLabelStyle}" TextWrapping="Wrap" />
+                    </StackPanel>
+                </Border>
+
+                <Border Grid.Column="1" Style="{StaticResource CardStyle}">
+                    <StackPanel Spacing="4">
+                        <TextBlock x:Uid="Dashboard_MemoryLabel" Text="Memory in use" Style="{StaticResource CardLabelStyle}" />
+                        <TextBlock Text="{x:Bind ViewModel.MemoryText, Mode=OneWay}" Style="{StaticResource MetricValueStyle}" FontSize="22" />
+                        <ProgressBar Value="{x:Bind ViewModel.MemoryPercent, Mode=OneWay}" Maximum="100" />
+                        <TextBlock Text="{x:Bind ViewModel.MemoryDetail, Mode=OneWay}" Style="{StaticResource CardLabelStyle}" TextWrapping="Wrap" />
+                    </StackPanel>
+                </Border>
+
+                <Border Grid.Column="2" Style="{StaticResource CardStyle}">
+                    <StackPanel Spacing="4">
+                        <TextBlock x:Uid="Dashboard_DiskLabel" Text="Disk active time" Style="{StaticResource CardLabelStyle}" />
+                        <TextBlock Text="{x:Bind ViewModel.DiskText, Mode=OneWay}" Style="{StaticResource MetricValueStyle}" />
+                        <ProgressBar Value="{x:Bind ViewModel.DiskPercent, Mode=OneWay}" Maximum="100" />
+                        <TextBlock Text="{x:Bind ViewModel.DiskDetail, Mode=OneWay}" Style="{StaticResource CardLabelStyle}" TextWrapping="Wrap" />
+                    </StackPanel>
+                </Border>
+
+                <Border Grid.Column="3" Style="{StaticResource CardStyle}">
+                    <StackPanel Spacing="4">
+                        <TextBlock x:Uid="Dashboard_ProcessesLabel" Text="Running processes" Style="{StaticResource CardLabelStyle}" />
+                        <TextBlock Text="{x:Bind ViewModel.ProcessCountText, Mode=OneWay}" Style="{StaticResource MetricValueStyle}" />
+                        <TextBlock Text="{x:Bind ViewModel.BackgroundCountText, Mode=OneWay}" Style="{StaticResource CardLabelStyle}" />
+                        <TextBlock Style="{StaticResource CardLabelStyle}">
+                            <Run x:Uid="Dashboard_UptimeLabel" Text="System uptime:" />
+                            <Run Text="{x:Bind ViewModel.UptimeText, Mode=OneWay}" />
+                        </TextBlock>
+                    </StackPanel>
+                </Border>
+            </Grid>
+
+            <!-- AI health analysis + quick actions -->
+            <Grid ColumnSpacing="16">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="2*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <Border Style="{StaticResource CardStyle}">
+                    <StackPanel Spacing="12">
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <FontIcon Glyph="&#xE9D9;" FontSize="16" Foreground="{ThemeResource AccentTextFillColorPrimaryBrush}" />
+                            <TextBlock x:Uid="Dashboard_AiHealthHeader" Text="AI health analysis" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                        </StackPanel>
+                        <StackPanel Spacing="2">
+                            <TextBlock Text="{x:Bind ViewModel.AssessmentTitle, Mode=OneWay}" Style="{StaticResource SubtitleTextBlockStyle}" />
+                            <TextBlock Text="{x:Bind ViewModel.AssessmentDetail, Mode=OneWay}" TextWrapping="Wrap"
+                                       Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                        </StackPanel>
+                        <Grid ColumnSpacing="12" RowSpacing="12" Visibility="{x:Bind ViewModel.HasAnalysis, Mode=OneWay}">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+                            <Border Style="{StaticResource SubtleCardStyle}">
+                                <StackPanel>
+                                    <TextBlock x:Uid="Dashboard_OpportunitiesLabel" Text="Optimization opportunities" Style="{StaticResource CardLabelStyle}" />
+                                    <TextBlock Text="{x:Bind ViewModel.OpportunityText, Mode=OneWay}" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                                </StackPanel>
+                            </Border>
+                            <Border Grid.Column="1" Style="{StaticResource SubtleCardStyle}">
+                                <StackPanel>
+                                    <TextBlock x:Uid="Dashboard_SavingsLabel" Text="Memory used by safe-to-review apps" Style="{StaticResource CardLabelStyle}" />
+                                    <TextBlock Text="{x:Bind ViewModel.PotentialSavingsText, Mode=OneWay}" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                                </StackPanel>
+                            </Border>
+                            <Border Grid.Row="1" Style="{StaticResource SubtleCardStyle}">
+                                <StackPanel>
+                                    <TextBlock x:Uid="Dashboard_HighResourceLabel" Text="High-resource processes" Style="{StaticResource CardLabelStyle}" />
+                                    <TextBlock Text="{x:Bind ViewModel.HighResourceText, Mode=OneWay}" Style="{StaticResource BodyStrongTextBlockStyle}" TextWrapping="Wrap" />
+                                </StackPanel>
+                            </Border>
+                            <Border Grid.Row="1" Grid.Column="1" Style="{StaticResource SubtleCardStyle}">
+                                <StackPanel>
+                                    <TextBlock x:Uid="Dashboard_SecurityLabel" Text="Security and safety" Style="{StaticResource CardLabelStyle}" />
+                                    <TextBlock Text="{x:Bind ViewModel.WarningText, Mode=OneWay}" Style="{StaticResource BodyStrongTextBlockStyle}" TextWrapping="Wrap" />
+                                </StackPanel>
+                            </Border>
+                        </Grid>
+                        <TextBlock Style="{StaticResource CardLabelStyle}">
+                            <Run x:Uid="Dashboard_LastAnalysisLabel" Text="Last analysis:" />
+                            <Run Text="{x:Bind ViewModel.LastAnalysisText, Mode=OneWay}" />
+                        </TextBlock>
+                        <TextBlock Text="{x:Bind ViewModel.AiStatusText, Mode=OneWay}" Style="{StaticResource CardLabelStyle}" TextWrapping="Wrap" />
+                    </StackPanel>
+                </Border>
+
+                <Border Grid.Column="1" Style="{StaticResource CardStyle}">
+                    <StackPanel Spacing="10">
+                        <TextBlock x:Uid="Dashboard_QuickActionsHeader" Text="Quick actions" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                        <Button x:Uid="Dashboard_ScanSystemButton" Command="{x:Bind ViewModel.ScanSystemCommand}" Style="{StaticResource AccentButtonStyle}" HorizontalAlignment="Stretch" AutomationProperties.Name="Scan System">
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <SymbolIcon Symbol="Find" />
+                                <TextBlock x:Uid="Dashboard_ScanSystemText" Text="Scan System" />
+                            </StackPanel>
+                        </Button>
+                        <Button x:Uid="Dashboard_AnalyzeAiButton" Command="{x:Bind ViewModel.AnalyzeWithAiCommand}" HorizontalAlignment="Stretch" IsEnabled="{x:Bind ViewModel.IsAiReady, Mode=OneWay}" AutomationProperties.Name="Analyze with AI">
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <FontIcon Glyph="&#xE9D9;" FontSize="16" />
+                                <TextBlock x:Uid="Dashboard_AnalyzeAiText" Text="Analyze with AI" />
+                            </StackPanel>
+                        </Button>
+                        <Button x:Uid="Dashboard_OptimizeSelectedButton" Command="{x:Bind ViewModel.OptimizeSelectedCommand}" HorizontalAlignment="Stretch" AutomationProperties.Name="Optimize Selected">
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <SymbolIcon Symbol="Accept" />
+                                <TextBlock x:Uid="Dashboard_OptimizeSelectedText" Text="Optimize Selected" />
+                            </StackPanel>
+                        </Button>
+                        <Button x:Uid="Dashboard_ViewProcessListButton" Command="{x:Bind ViewModel.ViewProcessesCommand}" HorizontalAlignment="Stretch" AutomationProperties.Name="View Process List">
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <SymbolIcon Symbol="AllApps" />
+                                <TextBlock x:Uid="Dashboard_ViewProcessListText" Text="View Process List" />
+                            </StackPanel>
+                        </Button>
+                        <TextBlock x:Uid="Dashboard_OptimizeSelectedHint" Text="Optimize Selected asks for confirmation and only includes processes classified as safe to review."
+                                   Style="{StaticResource CardLabelStyle}" TextWrapping="Wrap" />
+                    </StackPanel>
+                </Border>
+            </Grid>
+
+            <!-- Performance charts -->
+            <TextBlock x:Uid="Dashboard_PerformanceHeader" Text="Performance over time" Style="{StaticResource SectionHeaderStyle}" Margin="0,4,0,0" />
+            <Grid ColumnSpacing="16">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Border Style="{StaticResource CardStyle}">
+                    <StackPanel Spacing="8">
+                        <TextBlock x:Uid="Dashboard_CpuChartLabel" Text="CPU usage (%)" Style="{StaticResource CardLabelStyle}" />
+                        <controls:LineChart Height="120" Values="{x:Bind ViewModel.CpuHistory, Mode=OneWay}" Maximum="100" />
+                        <TextBlock Text="{x:Bind ViewModel.CpuChartCaption, Mode=OneWay}" Style="{StaticResource CardLabelStyle}" />
+                    </StackPanel>
+                </Border>
+                <Border Grid.Column="1" Style="{StaticResource CardStyle}">
+                    <StackPanel Spacing="8">
+                        <TextBlock x:Uid="Dashboard_MemoryChartLabel" Text="Memory usage (%)" Style="{StaticResource CardLabelStyle}" />
+                        <controls:LineChart Height="120" Values="{x:Bind ViewModel.MemoryHistory, Mode=OneWay}" Maximum="100"
+                                            Stroke="{ThemeResource SystemFillColorSuccessBrush}" />
+                        <TextBlock Text="{x:Bind ViewModel.MemoryChartCaption, Mode=OneWay}" Style="{StaticResource CardLabelStyle}" />
+                    </StackPanel>
+                </Border>
+                <Border Grid.Column="2" Style="{StaticResource CardStyle}">
+                    <StackPanel Spacing="8">
+                        <TextBlock x:Uid="Dashboard_DiskChartLabel" Text="Disk active time (%)" Style="{StaticResource CardLabelStyle}" />
+                        <controls:LineChart Height="120" Values="{x:Bind ViewModel.DiskHistory, Mode=OneWay}" Maximum="100"
+                                            Stroke="{ThemeResource SystemFillColorCautionBrush}" />
+                        <TextBlock Text="{x:Bind ViewModel.DiskChartCaption, Mode=OneWay}" Style="{StaticResource CardLabelStyle}" />
+                    </StackPanel>
+                </Border>
+            </Grid>
+            <TextBlock x:Uid="Dashboard_ChartsNote" Text="Charts show the most recent samples while this page is open. Sampling pauses when Vyron is minimized."
+                       Style="{StaticResource CardLabelStyle}" />
+        </StackPanel>
+    </ScrollViewer>
+</Page>

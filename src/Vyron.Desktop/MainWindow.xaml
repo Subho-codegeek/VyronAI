@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="Vyron.Desktop.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Title="Vyron">
+
+    <Grid x:Name="RootGrid">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="48" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <Grid x:Name="AppTitleBar" Height="48" Padding="16,0,144,0" Background="Transparent">
+            <StackPanel Orientation="Horizontal" Spacing="12" VerticalAlignment="Center">
+                <Image Source="ms-appx:///Assets/Vyron-256.png" Width="18" Height="18" />
+                <TextBlock Text="Vyron" Style="{StaticResource CaptionTextBlockStyle}" VerticalAlignment="Center" />
+                <Border Style="{StaticResource BadgeBorderStyle}"
+                        Background="{ThemeResource SystemFillColorCautionBackgroundBrush}"
+                        Visibility="{x:Bind ViewModel.IsElevated, Mode=OneWay}">
+                    <TextBlock x:Uid="Shell_AdminBadge" Text="Administrator" FontSize="11" />
+                </Border>
+                <Border Style="{StaticResource BadgeBorderStyle}"
+                        Background="{ThemeResource SystemFillColorAttentionBackgroundBrush}"
+                        Visibility="{x:Bind ViewModel.IsAutomationActive, Mode=OneWay}">
+                    <TextBlock x:Uid="Shell_AutomationBadge" Text="Automatic optimization on" FontSize="11" />
+                </Border>
+            </StackPanel>
+        </Grid>
+
+        <NavigationView
+            x:Name="NavView"
+            Grid.Row="1"
+            PaneDisplayMode="Auto"
+            ExpandedModeThresholdWidth="1280"
+            IsBackButtonVisible="Collapsed"
+            IsSettingsVisible="True"
+            OpenPaneLength="240"
+            SelectionChanged="OnNavigationSelectionChanged"
+            ItemInvoked="OnNavigationItemInvoked">
+            <NavigationView.MenuItems>
+                <NavigationViewItem x:Uid="Shell_NavDashboard" Content="Dashboard" Tag="dashboard" Icon="Home" />
+                <NavigationViewItem x:Uid="Shell_NavScan" Content="System Scan" Tag="scan" Icon="Find" />
+                <NavigationViewItem x:Uid="Shell_NavProcesses" Content="Processes" Tag="processes" Icon="AllApps" />
+                <NavigationViewItem x:Uid="Shell_NavStartup" Content="Startup Apps" Tag="startup">
+                    <NavigationViewItem.Icon>
+                        <FontIcon Glyph="&#xE7E8;" />
+                    </NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem x:Uid="Shell_NavServices" Content="Services" Tag="services" Icon="Repair" />
+                <NavigationViewItem x:Uid="Shell_NavAssistant" Content="AI Assistant" Tag="assistant" Icon="Message" />
+                <NavigationViewItem x:Uid="Shell_NavHistory" Content="Optimization History" Tag="history">
+                    <NavigationViewItem.Icon>
+                        <FontIcon Glyph="&#xE81C;" />
+                    </NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem x:Uid="Shell_NavModels" Content="AI Model Manager" Tag="models" Icon="Library" />
+            </NavigationView.MenuItems>
+            <NavigationView.FooterMenuItems>
+                <NavigationViewItem
+                    x:Uid="Shell_NavEmergencyStop"
+                    Content="Emergency stop automation"
+                    Tag="emergency"
+                    Icon="Stop"
+                    SelectsOnInvoked="False"
+                    ToolTipService.ToolTip="Immediately stops and disables automatic optimization"
+                    Visibility="{x:Bind ViewModel.IsAutomationActive, Mode=OneWay}" />
+            </NavigationView.FooterMenuItems>
+
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="*" />
+                </Grid.RowDefinitions>
+                <InfoBar
+                    x:Name="GlobalInfoBar"
+                    Margin="32,8,32,0"
+                    IsOpen="False"
+                    IsClosable="True" />
+                <Frame x:Name="ContentFrame" Grid.Row="1" />
+            </Grid>
+        </NavigationView>
+
+        <Frame
+            x:Name="OnboardingFrame"
+            Grid.Row="1"
+            Visibility="{x:Bind ViewModel.IsOnboardingVisible, Mode=OneWay}" />
+
+        <Grid
+            Grid.Row="1"
+            Background="{ThemeResource SolidBackgroundFillColorBaseBrush}"
+            Visibility="{x:Bind ViewModel.IsInitializing, Mode=OneWay}">
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="16">
+                <ProgressRing IsActive="{x:Bind ViewModel.IsInitializing, Mode=OneWay}" Width="40" Height="40" />
+                <TextBlock Text="{x:Bind ViewModel.InitializationStatus, Mode=OneWay}" HorizontalAlignment="Center"
+                           Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Window>

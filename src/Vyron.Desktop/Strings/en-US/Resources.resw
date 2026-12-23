@@ -1,0 +1,768 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <!-- Base -->
+  <data name="Common_Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Common_Close" xml:space="preserve"><value>Close</value></data>
+  <data name="Common_OK" xml:space="preserve"><value>OK</value></data>
+  <data name="Common_Retry" xml:space="preserve"><value>Retry</value></data>
+  <data name="Common_On" xml:space="preserve"><value>On</value><comment>Toggle switch state</comment></data>
+  <data name="Common_Off" xml:space="preserve"><value>Off</value><comment>Toggle switch state</comment></data>
+  <data name="Settings_CheckUpdatesButton.Content" xml:space="preserve"><value>Check for updates</value></data>
+  <data name="Settings_GitHubButton.Content" xml:space="preserve"><value>Vyron on GitHub</value></data>
+  <data name="Settings_UpdateAvailableTitle" xml:space="preserve"><value>Update available</value></data>
+  <data name="Settings_UpdateAvailableMessage" xml:space="preserve"><value>Vyron {0} is available. You have {1}. Open the download page? Your settings, history and AI models are kept when you install the update.</value><comment>{0} = new version, {1} = installed version</comment></data>
+  <data name="Settings_UpdateOpenReleaseButton" xml:space="preserve"><value>Open download page</value></data>
+  <data name="Settings_UpToDateTitle" xml:space="preserve"><value>You're up to date</value></data>
+  <data name="Settings_UpToDateMessage" xml:space="preserve"><value>Vyron {0} is the latest version.</value><comment>{0} = version</comment></data>
+  <data name="Settings_UpdateCheckFailedTitle" xml:space="preserve"><value>Couldn't check for updates</value></data>
+  <data name="Settings_UpdateCheckFailedMessage" xml:space="preserve"><value>GitHub could not be reached. Check your internet connection and try again.</value></data>
+  <data name="Language_System" xml:space="preserve"><value>Use Windows display language</value></data>
+  <data name="Tray_Tooltip" xml:space="preserve"><value>Vyron</value></data>
+  <data name="Tray_Open" xml:space="preserve"><value>Open Vyron</value></data>
+  <data name="Tray_StopAutomation" xml:space="preserve"><value>Stop automatic optimization</value></data>
+  <data name="Tray_Exit" xml:space="preserve"><value>Exit Vyron</value></data>
+  <data name="Tray_StillRunningTitle" xml:space="preserve"><value>Vyron is still running</value></data>
+  <data name="Tray_StillRunningMessage" xml:space="preserve"><value>Automatic optimization continues in the background. Click the Vyron icon to open it, or right-click it to exit.</value></data>
+  <data name="Tray_AutomationStoppedTitle" xml:space="preserve"><value>Automation stopped</value></data>
+  <data name="Tray_AutomationStoppedMessage" xml:space="preserve"><value>Automatic optimization is off until you turn it back on in Settings.</value></data>
+  <data name="Tray_AutomationRanTitle" xml:space="preserve"><value>Automatic optimization</value></data>
+  <data name="Tray_AutomationRanMessage" xml:space="preserve"><value>Closed {0} idle application(s). Details are in Optimization History.</value><comment>{0} = number of applications</comment></data>
+  <!-- A -->
+  <data name="Shell_AdminBadge.Text" xml:space="preserve"><value>Administrator</value><comment>Title bar badge shown when the app runs with administrator rights</comment></data>
+  <data name="Shell_AutomationBadge.Text" xml:space="preserve"><value>Automatic optimization on</value></data>
+  <data name="Shell_NavDashboard.Content" xml:space="preserve"><value>Dashboard</value></data>
+  <data name="Shell_NavScan.Content" xml:space="preserve"><value>System Scan</value></data>
+  <data name="Shell_NavProcesses.Content" xml:space="preserve"><value>Processes</value></data>
+  <data name="Shell_NavStartup.Content" xml:space="preserve"><value>Startup Apps</value></data>
+  <data name="Shell_NavServices.Content" xml:space="preserve"><value>Services</value><comment>Windows services</comment></data>
+  <data name="Shell_NavAssistant.Content" xml:space="preserve"><value>AI Assistant</value></data>
+  <data name="Shell_NavHistory.Content" xml:space="preserve"><value>Optimization History</value></data>
+  <data name="Shell_NavModels.Content" xml:space="preserve"><value>AI Model Manager</value></data>
+  <data name="Shell_NavEmergencyStop.Content" xml:space="preserve"><value>Emergency stop automation</value></data>
+  <data name="Shell_NavEmergencyStop.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Immediately stops and disables automatic optimization</value></data>
+  <data name="Shell_StatusStarting" xml:space="preserve"><value>Starting Vyron...</value></data>
+  <data name="Shell_StatusOpeningDatabase" xml:space="preserve"><value>Opening local database...</value></data>
+  <data name="Shell_DatabaseUnavailableTitle" xml:space="preserve"><value>Local database unavailable</value></data>
+  <data name="Shell_DatabaseUnavailableMessage" xml:space="preserve"><value>Settings and history cannot be saved this session: {0}</value><comment>{0} = technical error details (not translated)</comment></data>
+  <data name="Shell_DatabaseRepairedTitle" xml:space="preserve"><value>Database was repaired</value></data>
+  <data name="Shell_DatabaseRepairedMessage" xml:space="preserve"><value>The local database was damaged and has been recreated. The damaged file was kept as {0}.</value><comment>{0} = backup file name</comment></data>
+  <data name="Shell_StatusLoadingSettings" xml:space="preserve"><value>Loading settings...</value></data>
+  <data name="Shell_StartupProblemTitle" xml:space="preserve"><value>Startup problem</value><comment>A problem while the app was starting</comment></data>
+  <data name="Shell_AutomationStoppedTitle" xml:space="preserve"><value>Automation stopped</value></data>
+  <data name="Shell_AutomationStoppedMessage" xml:space="preserve"><value>Automatic optimization was stopped and will stay off until you re-enable it in Settings.</value></data>
+  <data name="App_UnhandledErrorTitle" xml:space="preserve"><value>Something went wrong</value></data>
+  <data name="Dashboard_Title.Text" xml:space="preserve"><value>Dashboard</value></data>
+  <data name="Dashboard_Subtitle.Text" xml:space="preserve"><value>Live view of this PC. Every value is measured on this device; nothing leaves your computer.</value></data>
+  <data name="Dashboard_LoadAlert.Title" xml:space="preserve"><value>Sustained high load</value></data>
+  <data name="Dashboard_LoadAlertViewProcesses.Content" xml:space="preserve"><value>View processes</value></data>
+  <data name="Dashboard_CpuLabel.Text" xml:space="preserve"><value>CPU usage</value></data>
+  <data name="Dashboard_MemoryLabel.Text" xml:space="preserve"><value>Memory in use</value></data>
+  <data name="Dashboard_DiskLabel.Text" xml:space="preserve"><value>Disk active time</value></data>
+  <data name="Dashboard_ProcessesLabel.Text" xml:space="preserve"><value>Running processes</value></data>
+  <data name="Dashboard_UptimeLabel.Text" xml:space="preserve"><value>System uptime:</value><comment>Followed by a duration</comment></data>
+  <data name="Dashboard_AiHealthHeader.Text" xml:space="preserve"><value>AI health analysis</value></data>
+  <data name="Dashboard_OpportunitiesLabel.Text" xml:space="preserve"><value>Optimization opportunities</value></data>
+  <data name="Dashboard_SavingsLabel.Text" xml:space="preserve"><value>Memory used by safe-to-review apps</value></data>
+  <data name="Dashboard_HighResourceLabel.Text" xml:space="preserve"><value>High-resource processes</value></data>
+  <data name="Dashboard_SecurityLabel.Text" xml:space="preserve"><value>Security and safety</value></data>
+  <data name="Dashboard_LastAnalysisLabel.Text" xml:space="preserve"><value>Last analysis:</value><comment>Followed by the time of the last analysis</comment></data>
+  <data name="Dashboard_QuickActionsHeader.Text" xml:space="preserve"><value>Quick actions</value></data>
+  <data name="Dashboard_ScanSystemButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Scan System</value></data>
+  <data name="Dashboard_ScanSystemText.Text" xml:space="preserve"><value>Scan System</value></data>
+  <data name="Dashboard_AnalyzeAiButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Analyze with AI</value></data>
+  <data name="Dashboard_AnalyzeAiText.Text" xml:space="preserve"><value>Analyze with AI</value></data>
+  <data name="Dashboard_OptimizeSelectedButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Optimize Selected</value></data>
+  <data name="Dashboard_OptimizeSelectedText.Text" xml:space="preserve"><value>Optimize Selected</value></data>
+  <data name="Dashboard_ViewProcessListButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>View Process List</value></data>
+  <data name="Dashboard_ViewProcessListText.Text" xml:space="preserve"><value>View Process List</value></data>
+  <data name="Dashboard_OptimizeSelectedHint.Text" xml:space="preserve"><value>Optimize Selected asks for confirmation and only includes processes classified as safe to review.</value><comment>"Optimize Selected" is the button label; use the same translation</comment></data>
+  <data name="Dashboard_PerformanceHeader.Text" xml:space="preserve"><value>Performance over time</value></data>
+  <data name="Dashboard_CpuChartLabel.Text" xml:space="preserve"><value>CPU usage (%)</value></data>
+  <data name="Dashboard_MemoryChartLabel.Text" xml:space="preserve"><value>Memory usage (%)</value></data>
+  <data name="Dashboard_DiskChartLabel.Text" xml:space="preserve"><value>Disk active time (%)</value></data>
+  <data name="Dashboard_ChartsNote.Text" xml:space="preserve"><value>Charts show the most recent samples while this page is open. Sampling pauses when Vyron is minimized.</value></data>
+  <data name="Dashboard_NoAnalysisTitle" xml:space="preserve"><value>No analysis yet</value></data>
+  <data name="Dashboard_NoAnalysisDetail" xml:space="preserve"><value>Run a system scan to get an optimization assessment.</value></data>
+  <data name="Dashboard_LastAnalysisNever" xml:space="preserve"><value>Never</value><comment>Shown after "Last analysis:"</comment></data>
+  <data name="Dashboard_BackgroundCount" xml:space="preserve"><value>{0:N0} without a visible window</value><comment>{0} = number of processes</comment></data>
+  <data name="Dashboard_CpuDetail" xml:space="preserve"><value>{0} logical processors · {1:N0} threads</value><comment>{0} = number of logical processors, {1} = number of threads</comment></data>
+  <data name="Dashboard_MemoryValue" xml:space="preserve"><value>{0} of {1}</value><comment>{0} = memory used, {1} = total memory (e.g. 8 GB of 16 GB)</comment></data>
+  <data name="Dashboard_MemoryDetail" xml:space="preserve"><value>{0} available · {1} file cache (reclaimable)</value><comment>{0} and {1} = amounts of memory</comment></data>
+  <data name="Dashboard_DiskDetail" xml:space="preserve"><value>Read {0} · Write {1}</value><comment>{0} and {1} = transfer rates (e.g. 2 MB/s)</comment></data>
+  <data name="Dashboard_DiskNotAvailable" xml:space="preserve"><value>n/a</value><comment>Not available; shown instead of the disk percentage</comment></data>
+  <data name="Dashboard_DiskUnavailable" xml:space="preserve"><value>Disk counters unavailable</value></data>
+  <data name="Dashboard_CpuChartCaption" xml:space="preserve"><value>Peak {0} · average {1}</value><comment>{0} and {1} = percentages</comment></data>
+  <data name="Dashboard_PeakCaption" xml:space="preserve"><value>Peak {0}</value><comment>{0} = highest percentage in the chart</comment></data>
+  <data name="Dashboard_OpportunitiesNone" xml:space="preserve"><value>None found</value></data>
+  <data name="Dashboard_OpportunityCount_One" xml:space="preserve"><value>{0} application</value></data>
+  <data name="Dashboard_OpportunityCount_Other" xml:space="preserve"><value>{0} applications</value></data>
+  <data name="Dashboard_SavingsValue" xml:space="preserve"><value>{0} in use by them</value><comment>{0} = amount of memory; "them" = the safe-to-review apps</comment></data>
+  <data name="Dashboard_HighResourceNone" xml:space="preserve"><value>None above your thresholds</value></data>
+  <data name="Dashboard_HighResourceValue" xml:space="preserve"><value>{0} (largest: {1}, {2})</value><comment>{0} = number of processes, {1} = process name, {2} = memory used</comment></data>
+  <data name="Dashboard_UnverifiedProcesses_One" xml:space="preserve"><value>{0} process with unverified identity</value></data>
+  <data name="Dashboard_UnverifiedProcesses_Other" xml:space="preserve"><value>{0} processes with unverified identity</value></data>
+  <data name="Dashboard_NoWarningsRestricted" xml:space="preserve"><value>No safety warnings · {0} system processes have limited detail without administrator rights</value><comment>{0} = number of processes</comment></data>
+  <data name="Dashboard_NoWarnings" xml:space="preserve"><value>No safety warnings</value></data>
+  <data name="Dashboard_AssessSecurityTitle" xml:space="preserve"><value>Review security warnings</value></data>
+  <data name="Dashboard_AssessSecurityDetail" xml:space="preserve"><value>Some processes look like system or known applications but their identity could not be verified. Review them on the Processes page.</value></data>
+  <data name="Dashboard_AssessMemoryTitle" xml:space="preserve"><value>High memory pressure</value></data>
+  <data name="Dashboard_AssessMemoryDetail" xml:space="preserve"><value>{0} of memory is in use. Closing unused applications can help.</value><comment>{0} = percentage</comment></data>
+  <data name="Dashboard_AssessCpuTitle" xml:space="preserve"><value>High CPU load</value></data>
+  <data name="Dashboard_AssessCpuDetail" xml:space="preserve"><value>CPU usage was {0} during the last scan.</value><comment>{0} = percentage</comment></data>
+  <data name="Dashboard_AssessOpportunitiesTitle" xml:space="preserve"><value>Optimization opportunities found</value></data>
+  <data name="Dashboard_AssessOpportunitiesDetail_One" xml:space="preserve"><value>{0} background application appears idle and is safe to review.</value></data>
+  <data name="Dashboard_AssessOpportunitiesDetail_Other" xml:space="preserve"><value>{0} background applications appear idle and are safe to review.</value></data>
+  <data name="Dashboard_AssessHealthyTitle" xml:space="preserve"><value>System looks healthy</value></data>
+  <data name="Dashboard_AssessHealthyDetail" xml:space="preserve"><value>No idle background applications were found that are safe to close.</value></data>
+  <data name="Dashboard_LastAnalysisWithAi" xml:space="preserve"><value>{0:t} · rules + local AI</value><comment>{0} = time of the analysis</comment></data>
+  <data name="Dashboard_LastAnalysisRules" xml:space="preserve"><value>{0:t} · safety rules</value><comment>{0} = time of the analysis</comment></data>
+  <data name="Dashboard_AiNotInstalled" xml:space="preserve"><value>No local AI model installed — analysis uses deterministic safety rules.</value></data>
+  <data name="Dashboard_AiReadyLoaded" xml:space="preserve"><value>Local AI ready ({0}) · loaded</value><comment>{0} = AI model ID</comment></data>
+  <data name="Dashboard_AiReadyOnDemand" xml:space="preserve"><value>Local AI ready ({0}) · loads on demand</value><comment>{0} = AI model ID</comment></data>
+  <data name="Scan_Title.Text" xml:space="preserve"><value>System Scan</value></data>
+  <data name="Scan_Subtitle.Text" xml:space="preserve"><value>Collects processes, resource usage, startup entries and services, then applies the safety engine and (optionally) the local AI. A scan never changes anything.</value></data>
+  <data name="Scan_UseAiToggle.Header" xml:space="preserve"><value>Use the local AI model</value></data>
+  <data name="Scan_UseAiToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Use the local AI model</value></data>
+  <data name="Scan_UseAiToggle.OnContent" xml:space="preserve"><value>On</value><comment>Toggle switch state</comment></data>
+  <data name="Scan_UseAiToggle.OffContent" xml:space="preserve"><value>Off</value><comment>Toggle switch state</comment></data>
+  <data name="Scan_StartButton.Content" xml:space="preserve"><value>Start scan</value></data>
+  <data name="Scan_CancelButton.Content" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Scan_FailedInfoBar.Title" xml:space="preserve"><value>Scan failed</value></data>
+  <data name="Scan_AiInfoBar.Title" xml:space="preserve"><value>Local AI</value></data>
+  <data name="Scan_SafeBadge.Text" xml:space="preserve"><value>Safe to review</value></data>
+  <data name="Scan_SafeDescription.Text" xml:space="preserve"><value>Idle optional applications you can choose to close.</value></data>
+  <data name="Scan_AttentionBadge.Text" xml:space="preserve"><value>Requires attention</value></data>
+  <data name="Scan_AttentionDescription.Text" xml:space="preserve"><value>Unknown, busy or potentially disruptive. Review before acting.</value></data>
+  <data name="Scan_ProtectedBadge.Text" xml:space="preserve"><value>Protected</value><comment>Category of processes that are never closed</comment></data>
+  <data name="Scan_ProtectedDescription.Text" xml:space="preserve"><value>Windows, security, services and apps you are using. Never closed.</value></data>
+  <data name="Scan_ReviewProcessesButton.Content" xml:space="preserve"><value>Review processes</value></data>
+  <data name="Scan_ReviewStartupButton.Content" xml:space="preserve"><value>Review startup apps</value></data>
+  <data name="Scan_FindingsHeader.Text" xml:space="preserve"><value>Findings</value></data>
+  <data name="Scan_TopMemoryHeader.Text" xml:space="preserve"><value>Highest memory use</value></data>
+  <data name="Scan_TopCpuHeader.Text" xml:space="preserve"><value>Highest CPU use (during the scan)</value></data>
+  <data name="Scan_StageReady" xml:space="preserve"><value>Ready to scan</value></data>
+  <data name="Scan_AiAvailable" xml:space="preserve"><value>The local AI model will explain and refine recommendations. This can take a minute on CPU.</value></data>
+  <data name="Scan_AiUnavailable" xml:space="preserve"><value>No local AI model is installed. The scan uses deterministic safety rules only.</value></data>
+  <data name="Scan_StageStartup" xml:space="preserve"><value>Scanning startup applications</value></data>
+  <data name="Scan_StageServices" xml:space="preserve"><value>Reviewing Windows services</value></data>
+  <data name="Scan_StageComplete" xml:space="preserve"><value>Scan complete</value></data>
+  <data name="Scan_StageCancelled" xml:space="preserve"><value>Scan cancelled</value></data>
+  <data name="Scan_ErrorMessage" xml:space="preserve"><value>The scan could not be completed: {0}</value><comment>{0} = technical error details (not translated)</comment></data>
+  <data name="Scan_StageFailed" xml:space="preserve"><value>Scan failed</value></data>
+  <data name="Scan_ProcessSummary" xml:space="preserve"><value>{0:N0} processes · {1:N0} without a visible window</value><comment>{0} = total number of processes, {1} = number of background processes</comment></data>
+  <data name="Scan_ResultMetaRules" xml:space="preserve"><value>Completed {0:t} in {1:0.0}s · deterministic safety rules</value><comment>{0} = time, {1} = duration in seconds</comment></data>
+  <data name="Scan_ResultMetaAi" xml:space="preserve"><value>Completed {0:t} in {1:0.0}s · local AI assessed {2} application(s)</value><comment>{0} = time, {1} = duration in seconds, {2} = number of applications</comment></data>
+  <data name="Scan_ResultMetaAiRejected" xml:space="preserve"><value>Completed {0:t} in {1:0.0}s · local AI assessed {2} application(s), {3} AI answers rejected by validation</value><comment>{0} = time, {1} = duration in seconds, {2} = number of applications, {3} = number of rejected AI answers</comment></data>
+  <data name="Scan_StartupUnreadable" xml:space="preserve"><value>Startup entries could not be read.</value></data>
+  <data name="Scan_StartupSummary" xml:space="preserve"><value>{0} enabled startup apps ({1} disabled) · {2} third-party scheduled tasks run at sign-in or startup</value><comment>{0}, {1}, {2} = numbers</comment></data>
+  <data name="Scan_ServicesUnreadable" xml:space="preserve"><value>Services could not be read.</value></data>
+  <data name="Scan_ServiceSummary" xml:space="preserve"><value>{0} running services · {1} third-party services start automatically</value><comment>{0}, {1} = numbers</comment></data>
+  <data name="Scan_FindingSafeTitle" xml:space="preserve"><value>{0} is safe to review ({1})</value><comment>{0} = application name, {1} = memory used</comment></data>
+  <data name="Scan_FindingUnverifiedTitle" xml:space="preserve"><value>{0} could not be verified</value><comment>{0} = process name</comment></data>
+  <data name="Scan_FindingHeavyTitle" xml:space="preserve"><value>{0} uses {1} and {2} CPU</value><comment>{0} = process name, {1} = memory used, {2} = CPU percentage</comment></data>
+  <data name="Scan_FindingLimitedTitle" xml:space="preserve"><value>Limited detail for some system processes</value></data>
+  <data name="Scan_FindingLimitedDetail" xml:space="preserve"><value>{0} processes run with higher privileges. They are protected automatically; restart Vyron as administrator for full details.</value><comment>{0} = number of processes</comment></data>
+  <data name="Scan_FindingNoneTitle" xml:space="preserve"><value>No optimization opportunities</value></data>
+  <data name="Scan_FindingNoneDetail" xml:space="preserve"><value>Nothing running in the background appears both idle and safe to close.</value></data>
+  <!-- B -->
+  <data name="Processes_Title.Text" xml:space="preserve"><value>Processes</value></data>
+  <data name="Processes_SearchBox.PlaceholderText" xml:space="preserve"><value>Search name, publisher, description or PID</value></data>
+  <data name="Processes_FilterBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Filter processes</value></data>
+  <data name="Processes_FilterAll.Content" xml:space="preserve"><value>All classifications</value></data>
+  <data name="Processes_FilterSafe.Content" xml:space="preserve"><value>Safe to review</value></data>
+  <data name="Processes_FilterAttention.Content" xml:space="preserve"><value>Requires attention</value></data>
+  <data name="Processes_FilterProtected.Content" xml:space="preserve"><value>Protected</value><comment>Filter option: processes classified as protected</comment></data>
+  <data name="Processes_BackgroundOnly.Content" xml:space="preserve"><value>Background only</value><comment>Checkbox: show only background processes</comment></data>
+  <data name="Processes_RefreshButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Rescan processes</value></data>
+  <data name="Processes_RefreshButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Refresh</value></data>
+  <data name="Processes_SelectRecommendedButton.Content" xml:space="preserve"><value>Select recommended</value></data>
+  <data name="Processes_SelectRecommendedButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Tick every process classified as safe to review (low risk only in Assisted mode)</value></data>
+  <data name="Processes_ClearButton.Content" xml:space="preserve"><value>Clear</value><comment>Button: untick all processes</comment></data>
+  <data name="Processes_OptimizeSelectedButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Optimize Selected</value></data>
+  <data name="Processes_OptimizeSelectedCount" xml:space="preserve"><value>Optimize Selected ({0})</value><comment>{0} = number of ticked processes</comment></data>
+  <data name="Processes_ColumnName.Content" xml:space="preserve"><value>Name</value><comment>Column header: process name</comment></data>
+  <data name="Processes_ColumnPid.Content" xml:space="preserve"><value>PID</value><comment>Column header: process ID</comment></data>
+  <data name="Processes_ColumnCpu.Content" xml:space="preserve"><value>CPU</value></data>
+  <data name="Processes_ColumnMemory.Content" xml:space="preserve"><value>Memory</value></data>
+  <data name="Processes_ColumnPublisher.Content" xml:space="preserve"><value>Publisher</value></data>
+  <data name="Processes_ColumnType.Content" xml:space="preserve"><value>Type</value><comment>Column header: kind of application</comment></data>
+  <data name="Processes_ColumnClassification.Content" xml:space="preserve"><value>AI classification</value></data>
+  <data name="Processes_ColumnRisk.Content" xml:space="preserve"><value>Risk</value></data>
+  <data name="Processes_ColumnAction.Content" xml:space="preserve"><value>Action</value><comment>Column header: recommended action</comment></data>
+  <data name="Processes_BadgeSafe.Text" xml:space="preserve"><value>Safe to review</value></data>
+  <data name="Processes_BadgeAttention.Text" xml:space="preserve"><value>Requires attention</value></data>
+  <data name="Processes_BadgeProtected.Text" xml:space="preserve"><value>Protected</value><comment>Badge: process classified as protected</comment></data>
+  <data name="Processes_NoSelection.Text" xml:space="preserve"><value>Select a process to see its details, safety assessment and AI explanation.</value></data>
+  <data name="Processes_AssessmentHeading.Text" xml:space="preserve"><value>Assessment</value></data>
+  <data name="Processes_RiskLabel.Text" xml:space="preserve"><value>Risk:</value><comment>Label followed by the risk level</comment></data>
+  <data name="Processes_PurposeLabel.Text" xml:space="preserve"><value>Purpose:</value></data>
+  <data name="Processes_AiHeading.Text" xml:space="preserve"><value>AI explanation</value></data>
+  <data name="Processes_ExplainButton.Content" xml:space="preserve"><value>Explain with local AI</value></data>
+  <data name="Processes_CancelExplainButton.Content" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Processes_AiDisclaimer.Text" xml:space="preserve"><value>AI suggestions are advisory and are validated by the safety engine. The AI can never close a process.</value></data>
+  <data name="Processes_DetailsHeading.Text" xml:space="preserve"><value>Details</value></data>
+  <data name="Processes_PidLabel.Text" xml:space="preserve"><value>PID:</value><comment>Label: process ID</comment></data>
+  <data name="Processes_PathLabel.Text" xml:space="preserve"><value>Path:</value></data>
+  <data name="Processes_PublisherLabel.Text" xml:space="preserve"><value>Publisher:</value></data>
+  <data name="Processes_SignatureLabel.Text" xml:space="preserve"><value>Signature:</value><comment>Label: digital signature of the executable</comment></data>
+  <data name="Processes_ResourcesLabel.Text" xml:space="preserve"><value>Resources:</value><comment>Label: memory, I/O and thread usage</comment></data>
+  <data name="Processes_WindowLabel.Text" xml:space="preserve"><value>Window:</value><comment>Label: whether the process shows an app window</comment></data>
+  <data name="Processes_StartedLabel.Text" xml:space="preserve"><value>Started:</value><comment>Label: process start time</comment></data>
+  <data name="Processes_ParentLabel.Text" xml:space="preserve"><value>Parent:</value><comment>Label: parent process</comment></data>
+  <data name="Processes_ServicesLabel.Text" xml:space="preserve"><value>Services:</value><comment>Label: Windows services hosted by the process</comment></data>
+  <data name="Processes_SessionLabel.Text" xml:space="preserve"><value>Session:</value><comment>Label: Windows logon session</comment></data>
+  <data name="Processes_EndProcessButton.Content" xml:space="preserve"><value>End process...</value></data>
+  <data name="Processes_ProtectButton.Content" xml:space="preserve"><value>Always protect</value></data>
+  <data name="Processes_ExcludeButton.Content" xml:space="preserve"><value>Exclude</value></data>
+  <data name="Processes_ExcludeButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Exclude from recommendations and automatic optimization</value></data>
+  <data name="Processes_OpenLocationButton.Content" xml:space="preserve"><value>Open location</value><comment>Button: open the folder containing the executable</comment></data>
+  <data name="Processes_StatusScanning" xml:space="preserve"><value>Scanning processes...</value></data>
+  <data name="Processes_StatusRefreshFailed" xml:space="preserve"><value>Refresh failed: {0}</value><comment>{0} = error message</comment></data>
+  <data name="Processes_NothingSelectedTitle" xml:space="preserve"><value>Nothing selected</value></data>
+  <data name="Processes_NothingSelectedMessage" xml:space="preserve"><value>Tick the processes you want to close, or use "Select recommended".</value><comment>"Select recommended" is the button label Processes_SelectRecommendedButton.Content</comment></data>
+  <data name="Processes_AiNotInstalledTitle" xml:space="preserve"><value>Local AI not installed</value></data>
+  <data name="Processes_AiNotInstalledMessage" xml:space="preserve"><value>Download a model in AI Model Manager to get AI explanations. Rule-based results are shown meanwhile.</value><comment>"AI Model Manager" is the name of a page in the app</comment></data>
+  <data name="Processes_NoAiExplanationTitle" xml:space="preserve"><value>No AI explanation</value></data>
+  <data name="Processes_NoAiExplanationMessage" xml:space="preserve"><value>The AI response did not pass validation, so it was discarded.</value></data>
+  <data name="Processes_AiFailedTitle" xml:space="preserve"><value>AI explanation failed</value></data>
+  <data name="Processes_RuleNotAddedTitle" xml:space="preserve"><value>Rule not added</value></data>
+  <data name="Processes_RuleNotAddedMessage" xml:space="preserve"><value>This application cannot be added.</value></data>
+  <data name="Processes_AppProtectedTitle" xml:space="preserve"><value>Application protected</value></data>
+  <data name="Processes_AppProtectedMessage" xml:space="preserve"><value>{0} will be protected from closing. Manage this in Settings.</value><comment>{0} = process name</comment></data>
+  <data name="Processes_AppExcludedTitle" xml:space="preserve"><value>Application excluded</value></data>
+  <data name="Processes_AppExcludedMessage" xml:space="preserve"><value>{0} will be excluded from recommendations. Manage this in Settings.</value><comment>{0} = process name</comment></data>
+  <data name="Processes_Summary" xml:space="preserve"><value>{0:N0} processes · {1} safe to review · {2} require attention · {3} protected · updated {4:T}</value><comment>{0} = total processes; {1}, {2}, {3} = counts per classification; {4} = time of the last scan</comment></data>
+  <data name="Processes_PublisherUnknown" xml:space="preserve"><value>Unknown</value><comment>Publisher of the process is unknown</comment></data>
+  <data name="Processes_SourceWithConfidence" xml:space="preserve"><value>{0} · confidence {1:P0}</value><comment>{0} = source of the recommendation (e.g. "Known application"); {1} = confidence percentage</comment></data>
+  <data name="Processes_EligibleText" xml:space="preserve"><value>Can be closed after your confirmation.</value></data>
+  <data name="Processes_NotEligibleText" xml:space="preserve"><value>Vyron will not close this process.</value></data>
+  <data name="Processes_AiSummary" xml:space="preserve"><value>{0} ({1:P0} confidence, {2} risk). Purpose: {3}. {4}</value><comment>{0} = classification (e.g. "Safe to review"); {1} = confidence percentage; {2} = risk level in lower case (e.g. "low"); {3} = purpose of the process; {4} = reason given by the AI</comment></data>
+  <data name="Processes_PathUnavailable" xml:space="preserve"><value>Unavailable</value><comment>Executable path could not be read</comment></data>
+  <data name="Processes_NoDescription" xml:space="preserve"><value>No description</value></data>
+  <data name="Processes_StartedAgo" xml:space="preserve"><value>{0:g} ({1} ago)</value><comment>{0} = start date and time; {1} = elapsed duration (e.g. "2h 5m")</comment></data>
+  <data name="Processes_StartedUnknown" xml:space="preserve"><value>Unknown</value><comment>Process start time is unknown</comment></data>
+  <data name="Processes_ServicesNone" xml:space="preserve"><value>None</value><comment>The process hosts no Windows services</comment></data>
+  <data name="Processes_ParentWithPid" xml:space="preserve"><value>{0} (PID {1})</value><comment>{0} = parent process name; {1} = parent process ID</comment></data>
+  <data name="Processes_ParentNotRunning" xml:space="preserve"><value>Not running</value><comment>The parent process is no longer running</comment></data>
+  <data name="Processes_WindowVisibleForeground" xml:space="preserve"><value>Visible (in use now)</value><comment>The process window is visible and in the foreground</comment></data>
+  <data name="Processes_WindowVisible" xml:space="preserve"><value>Visible</value><comment>The process has a visible window</comment></data>
+  <data name="Processes_WindowPartOf" xml:space="preserve"><value>No window · part of {0}</value><comment>{0} = name of the open application this process belongs to</comment></data>
+  <data name="Processes_WindowNone" xml:space="preserve"><value>No visible window</value></data>
+  <data name="Processes_ResourceDetail" xml:space="preserve"><value>Working set {0} · private {1} · I/O {2} · {3} threads</value><comment>{0} = working set memory; {1} = private memory; {2} = disk I/O rate; {3} = number of threads</comment></data>
+  <data name="Processes_Responding" xml:space="preserve"><value>Responding</value></data>
+  <data name="Processes_NotResponding" xml:space="preserve"><value>Not responding</value></data>
+  <data name="Processes_SessionServices" xml:space="preserve"><value>Services session (0)</value><comment>Windows session 0, used by services</comment></data>
+  <data name="Processes_SessionNumber" xml:space="preserve"><value>Session {0}</value><comment>{0} = Windows session number</comment></data>
+  <data name="Processes_RowAccessibleName" xml:space="preserve"><value>{0} (PID {1}), {2}</value><comment>Screen reader text. {0} = process name; {1} = process ID; {2} = classification</comment></data>
+  <data name="Optimize_NothingTitle" xml:space="preserve"><value>Nothing to optimize</value></data>
+  <data name="Optimize_NothingMessage" xml:space="preserve"><value>None of the selected processes can be closed safely. Protected processes, services and applications you are using are never closed by Vyron.</value></data>
+  <data name="Optimize_ConfirmTitle_One" xml:space="preserve"><value>Close {0} application process?</value><comment>{0} = number of processes (1)</comment></data>
+  <data name="Optimize_ConfirmTitle_Other" xml:space="preserve"><value>Close {0} application processes?</value><comment>{0} = number of processes</comment></data>
+  <data name="Optimize_ConfirmButton" xml:space="preserve"><value>Close {0}</value><comment>Button that closes the processes. {0} = number of processes</comment></data>
+  <data name="Optimize_RunningTitle" xml:space="preserve"><value>Optimizing</value></data>
+  <data name="Optimize_RunningMessage" xml:space="preserve"><value>Re-validating and closing the selected processes...</value></data>
+  <data name="Optimize_CompleteTitle" xml:space="preserve"><value>Optimization complete</value></data>
+  <data name="Optimize_CompleteMessage" xml:space="preserve"><value>{0} closed, {1} failed, {2} blocked by safety checks.</value><comment>{0}, {1}, {2} = numbers of processes</comment></data>
+  <data name="Optimize_ReportTitle" xml:space="preserve"><value>Optimization report</value></data>
+  <data name="Optimize_FailedTitle" xml:space="preserve"><value>Optimization failed</value></data>
+  <data name="Optimize_ConfirmIntro" xml:space="preserve"><value>Vyron will re-check each process immediately before closing it. Unsaved data in these processes may be lost. Ending a process cannot be undone, but you can start the application again at any time.</value></data>
+  <data name="Optimize_ConfirmItem" xml:space="preserve"><value>{0} (PID {1}) · {2} · {3} · risk {4}</value><comment>{0} = process name; {1} = process ID; {2} = memory size; {3} = classification; {4} = risk level in lower case (e.g. "low")</comment></data>
+  <data name="Optimize_ActiveWorkSignal" xml:space="preserve"><value>Currently {0}</value><comment>{0} = activity description from the safety engine, in English for now (e.g. "playing audio")</comment></data>
+  <data name="Optimize_NotSigned" xml:space="preserve"><value>Not validly signed.</value><comment>The executable has no valid digital signature</comment></data>
+  <data name="Optimize_ConfirmMore" xml:space="preserve"><value>... and {0} more.</value><comment>{0} = number of further processes not listed</comment></data>
+  <data name="Optimize_ConfirmBlocked_One" xml:space="preserve"><value>{0} selected item is protected or not eligible and will not be touched.</value><comment>{0} = number of items (1)</comment></data>
+  <data name="Optimize_ConfirmBlocked_Other" xml:space="preserve"><value>{0} selected items are protected or not eligible and will not be touched.</value><comment>{0} = number of items</comment></data>
+  <data name="Optimize_ReportMeasured" xml:space="preserve"><value>Measured</value><comment>Table header: the measured metric</comment></data>
+  <data name="Optimize_ReportBefore" xml:space="preserve"><value>Before</value><comment>Table header: value before optimization</comment></data>
+  <data name="Optimize_ReportAfter" xml:space="preserve"><value>After</value><comment>Table header: value after optimization</comment></data>
+  <data name="Optimize_ReportMemory" xml:space="preserve"><value>Memory in use</value></data>
+  <data name="Optimize_ReportCpu" xml:space="preserve"><value>CPU</value></data>
+  <data name="Optimize_ReportDisk" xml:space="preserve"><value>Disk active</value><comment>Percentage of time the disk was busy</comment></data>
+  <data name="Optimize_NotAvailable" xml:space="preserve"><value>n/a</value><comment>Value not available</comment></data>
+  <data name="Optimize_ReportSummary" xml:space="preserve"><value>Actions: {0} · closed {1} · failed {2} · blocked {3}.</value><comment>{0} = total actions; {1}, {2}, {3} = numbers of processes</comment></data>
+  <data name="Optimize_ReportMemoryHeld" xml:space="preserve"><value>The closed processes held {0} of private memory when they were closed.</value><comment>{0} = memory size (e.g. "512 MB")</comment></data>
+  <data name="Optimize_ReportDisclaimer" xml:space="preserve"><value>Before/after values are point-in-time measurements; other activity on the PC also affects them.</value></data>
+  <data name="Optimize_ReportAction" xml:space="preserve"><value>{0}: {1} — {2}</value><comment>{0} = process name; {1} = outcome (e.g. "Succeeded"); {2} = details message</comment></data>
+  <data name="Format_DurationUnderSecond" xml:space="preserve"><value>&lt;1s</value><comment>Duration shorter than one second</comment></data>
+  <data name="Format_DurationSeconds" xml:space="preserve"><value>{0}s</value><comment>{0} = seconds</comment></data>
+  <data name="Format_DurationMinutes" xml:space="preserve"><value>{0}m {1}s</value><comment>{0} = minutes; {1} = seconds</comment></data>
+  <data name="Format_DurationHours" xml:space="preserve"><value>{0}h {1}m</value><comment>{0} = hours; {1} = minutes</comment></data>
+  <data name="Format_DurationDays" xml:space="preserve"><value>{0}d {1}h</value><comment>{0} = days; {1} = hours</comment></data>
+  <data name="Format_ClassSafeToReview" xml:space="preserve"><value>Safe to review</value></data>
+  <data name="Format_ClassRequiresAttention" xml:space="preserve"><value>Requires attention</value></data>
+  <data name="Format_ClassProtected" xml:space="preserve"><value>Protected</value><comment>Process classification</comment></data>
+  <data name="Format_RiskLow" xml:space="preserve"><value>Low</value><comment>Risk level</comment></data>
+  <data name="Format_RiskMedium" xml:space="preserve"><value>Medium</value><comment>Risk level</comment></data>
+  <data name="Format_RiskHigh" xml:space="preserve"><value>High</value><comment>Risk level</comment></data>
+  <data name="Format_RiskCritical" xml:space="preserve"><value>Critical</value><comment>Risk level</comment></data>
+  <data name="Format_ActionReviewClosing" xml:space="preserve"><value>Review closing</value><comment>Recommended action: consider closing the process</comment></data>
+  <data name="Format_ActionMonitor" xml:space="preserve"><value>Monitor</value><comment>Recommended action (verb): keep an eye on the process</comment></data>
+  <data name="Format_ActionInvestigate" xml:space="preserve"><value>Investigate</value><comment>Recommended action (verb)</comment></data>
+  <data name="Format_ActionKeepRunning" xml:space="preserve"><value>Keep running</value><comment>Recommended action: leave the process running</comment></data>
+  <data name="Format_KindWindowsCore" xml:space="preserve"><value>Windows core</value><comment>Kind of application</comment></data>
+  <data name="Format_KindWindowsComponent" xml:space="preserve"><value>Windows component</value><comment>Kind of application</comment></data>
+  <data name="Format_KindSecurity" xml:space="preserve"><value>Security</value><comment>Kind of application: security software</comment></data>
+  <data name="Format_KindService" xml:space="preserve"><value>Service</value><comment>Kind of application: Windows service host</comment></data>
+  <data name="Format_KindOpenApp" xml:space="preserve"><value>Open app</value><comment>Kind of application: an app the user has open (not a verb)</comment></data>
+  <data name="Format_KindBackgroundApp" xml:space="preserve"><value>Background app</value><comment>Kind of application</comment></data>
+  <data name="Format_KindUpdater" xml:space="preserve"><value>Updater</value><comment>Kind of application: software updater</comment></data>
+  <data name="Format_KindGameLauncher" xml:space="preserve"><value>Game launcher</value><comment>Kind of application</comment></data>
+  <data name="Format_KindCloudSync" xml:space="preserve"><value>Cloud sync</value><comment>Kind of application: cloud file synchronization</comment></data>
+  <data name="Format_KindCommunication" xml:space="preserve"><value>Communication</value><comment>Kind of application: chat, mail, calls</comment></data>
+  <data name="Format_KindHardwareUtility" xml:space="preserve"><value>Hardware utility</value><comment>Kind of application</comment></data>
+  <data name="Format_KindMedia" xml:space="preserve"><value>Media</value><comment>Kind of application: media player</comment></data>
+  <data name="Format_KindDeveloperTool" xml:space="preserve"><value>Developer tool</value><comment>Kind of application</comment></data>
+  <data name="Format_KindUnknown" xml:space="preserve"><value>Unknown</value><comment>Kind of application is unknown</comment></data>
+  <data name="Format_SourceSafetyRules" xml:space="preserve"><value>Safety rules</value><comment>Source of a recommendation</comment></data>
+  <data name="Format_SourceKnowledgeBase" xml:space="preserve"><value>Known application</value><comment>Source of a recommendation: built-in knowledge base</comment></data>
+  <data name="Format_SourceLocalAi" xml:space="preserve"><value>Local AI (validated)</value><comment>Source of a recommendation</comment></data>
+  <data name="Format_SourceHeuristics" xml:space="preserve"><value>Heuristics</value><comment>Source of a recommendation</comment></data>
+  <data name="Format_SignedCatalogBy" xml:space="preserve"><value>Signed (catalog) by {0}</value><comment>{0} = signer name (company)</comment></data>
+  <data name="Format_SignedBy" xml:space="preserve"><value>Signed by {0}</value><comment>{0} = signer name (company)</comment></data>
+  <data name="Format_SignatureNotSigned" xml:space="preserve"><value>Not signed</value><comment>Digital signature state</comment></data>
+  <data name="Format_SignatureInvalid" xml:space="preserve"><value>Invalid signature</value><comment>Digital signature state</comment></data>
+  <data name="Format_SignatureUnavailable" xml:space="preserve"><value>Could not be checked</value><comment>Digital signature state</comment></data>
+  <data name="Format_SignatureNotChecked" xml:space="preserve"><value>Not checked</value><comment>Digital signature state</comment></data>
+  <data name="Format_OutcomeSucceeded" xml:space="preserve"><value>Succeeded</value><comment>Outcome of closing a process</comment></data>
+  <data name="Format_OutcomeFailed" xml:space="preserve"><value>Failed</value><comment>Outcome of closing a process</comment></data>
+  <data name="Format_OutcomeRejected" xml:space="preserve"><value>Blocked by safety checks</value><comment>Outcome of closing a process</comment></data>
+  <data name="Format_OutcomeSkipped" xml:space="preserve"><value>Skipped</value><comment>Outcome of closing a process</comment></data>
+  <data name="Format_OutcomeCancelled" xml:space="preserve"><value>Cancelled</value><comment>Outcome of closing a process</comment></data>
+  <!-- C -->
+  <data name="Startup_EntryToggle.OnContent" xml:space="preserve"><value>On</value><comment>Toggle switch state: startup entry is enabled</comment></data>
+  <data name="Startup_EntryToggle.OffContent" xml:space="preserve"><value>Off</value><comment>Toggle switch state: startup entry is disabled</comment></data>
+  <data name="Startup_Title.Text" xml:space="preserve"><value>Startup Apps</value></data>
+  <data name="Startup_Subtitle.Text" xml:space="preserve"><value>Applications that start automatically when you sign in. Vyron never changes startup entries automatically. Turning an entry off uses the same mechanism as Windows Settings and can always be undone.</value></data>
+  <data name="Startup_HideWindowsEntries.Content" xml:space="preserve"><value>Hide Windows entries</value></data>
+  <data name="Startup_RefreshButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Rescan startup entries</value></data>
+  <data name="Startup_RefreshButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Refresh</value></data>
+  <data name="Startup_MachineWideInfo.Title" xml:space="preserve"><value>Machine-wide entries</value></data>
+  <data name="Startup_MachineWideInfo.Message" xml:space="preserve"><value>Entries for all users need administrator rights to change. Vyron runs without them by default.</value></data>
+  <data name="Startup_RestartAsAdmin.Content" xml:space="preserve"><value>Restart as administrator</value></data>
+  <data name="Startup_AppsHeader.Text" xml:space="preserve"><value>Startup applications</value></data>
+  <data name="Startup_TasksHeader.Text" xml:space="preserve"><value>Scheduled tasks that run at sign-in or startup</value></data>
+  <data name="Startup_OpenTaskScheduler.Content" xml:space="preserve"><value>Open Task Scheduler</value></data>
+  <data name="Startup_TasksNote.Text" xml:space="preserve"><value>Shown for review only. Scheduled tasks are managed in Task Scheduler.</value></data>
+  <data name="Startup_RecentChangesHeader.Text" xml:space="preserve"><value>Recent changes</value></data>
+  <data name="Startup_RestoreButton.Content" xml:space="preserve"><value>Restore previous state</value></data>
+  <data name="Startup_UnknownPublisher" xml:space="preserve"><value>Unknown publisher</value></data>
+  <data name="Startup_ExecutableNotFound" xml:space="preserve"><value>Executable not found</value></data>
+  <data name="Startup_ExecutableMissing" xml:space="preserve"><value>{0} (missing)</value><comment>{0} = file path of the program</comment></data>
+  <data name="Startup_Kind_RegistryUser" xml:space="preserve"><value>Registry (you)</value><comment>Where the startup entry is registered; "you" = current user only</comment></data>
+  <data name="Startup_Kind_RegistryAllUsers" xml:space="preserve"><value>Registry (all users)</value></data>
+  <data name="Startup_Kind_RunOnce" xml:space="preserve"><value>Run once</value><comment>Type of startup entry that runs only at the next sign-in</comment></data>
+  <data name="Startup_Kind_StartupFolderUser" xml:space="preserve"><value>Startup folder (you)</value><comment>"you" = current user only</comment></data>
+  <data name="Startup_Kind_StartupFolderAllUsers" xml:space="preserve"><value>Startup folder (all users)</value></data>
+  <data name="Startup_Kind_ScheduledTask" xml:space="preserve"><value>Scheduled task</value></data>
+  <data name="Startup_Status_Enabled" xml:space="preserve"><value>Enabled</value><comment>Status of a startup entry</comment></data>
+  <data name="Startup_Status_Disabled" xml:space="preserve"><value>Disabled</value><comment>Status of a startup entry</comment></data>
+  <data name="Startup_Status_DisabledSince" xml:space="preserve"><value>Disabled since {0:d}</value><comment>{0} = date</comment></data>
+  <data name="Startup_Impact_Running" xml:space="preserve"><value>Running now · {0} memory</value><comment>{0} = amount of memory, e.g. 120 MB</comment></data>
+  <data name="Startup_Impact_NotRunning" xml:space="preserve"><value>Not running now</value></data>
+  <data name="Startup_ModifyHint" xml:space="preserve"><value>Disabling keeps the entry so it can be re-enabled at any time.</value></data>
+  <data name="Startup_Change_Disabled" xml:space="preserve"><value>{0} disabled</value><comment>{0} = startup app name</comment></data>
+  <data name="Startup_Change_Enabled" xml:space="preserve"><value>{0} enabled</value><comment>{0} = startup app name</comment></data>
+  <data name="Startup_Change_Restored" xml:space="preserve"><value>Restored {0:g}</value><comment>{0} = date and time</comment></data>
+  <data name="Startup_ScanFailed" xml:space="preserve"><value>Startup entries could not be read: {0}</value><comment>{0} = error message</comment></data>
+  <data name="Startup_NotRestarted_Title" xml:space="preserve"><value>Not restarted</value></data>
+  <data name="Startup_NotRestarted_Message" xml:space="preserve"><value>Vyron is still running without administrator rights.</value></data>
+  <data name="Startup_Restored_Title" xml:space="preserve"><value>Startup entry restored</value></data>
+  <data name="Startup_RestoreFailed_Title" xml:space="preserve"><value>Restore failed</value></data>
+  <data name="Startup_Summary" xml:space="preserve"><value>{0} enabled · {1} disabled · {2} scheduled tasks run at sign-in or startup</value><comment>{0} = enabled startup apps, {1} = disabled startup apps, {2} = number of scheduled tasks</comment></data>
+  <data name="Services_Title.Text" xml:space="preserve"><value>Services</value></data>
+  <data name="Services_Subtitle.Text" xml:space="preserve"><value>Windows services and what they do. Vyron classifies services conservatively and never stops, starts or reconfigures them.</value></data>
+  <data name="Services_Search.PlaceholderText" xml:space="preserve"><value>Search services</value></data>
+  <data name="Services_Filter.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Filter services</value></data>
+  <data name="Services_Filter_All.Content" xml:space="preserve"><value>All services</value></data>
+  <data name="Services_Filter_Running.Content" xml:space="preserve"><value>Running</value><comment>Filter option: only services that are running</comment></data>
+  <data name="Services_Filter_ThirdParty.Content" xml:space="preserve"><value>Third-party</value><comment>Filter option: only services not made by Microsoft</comment></data>
+  <data name="Services_Filter_ThirdPartyAuto.Content" xml:space="preserve"><value>Third-party, start automatically</value></data>
+  <data name="Services_Filter_Critical.Content" xml:space="preserve"><value>Critical and security</value></data>
+  <data name="Services_RefreshButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Refresh</value></data>
+  <data name="Services_RefreshButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Refresh</value></data>
+  <data name="Services_OpenConsole.Content" xml:space="preserve"><value>Open Services console</value></data>
+  <data name="Services_SelectPrompt.Text" xml:space="preserve"><value>Select a service to see its description and Vyron's guidance.</value></data>
+  <data name="Services_GuidanceHeader.Text" xml:space="preserve"><value>Guidance</value><comment>Heading for Vyron's advice about the selected service</comment></data>
+  <data name="Services_Detail_NameLabel.Text" xml:space="preserve"><value>Service name:</value></data>
+  <data name="Services_Detail_CategoryLabel.Text" xml:space="preserve"><value>Category:</value></data>
+  <data name="Services_Detail_StatusLabel.Text" xml:space="preserve"><value>Status:</value></data>
+  <data name="Services_Detail_StartupTypeLabel.Text" xml:space="preserve"><value>Startup type:</value></data>
+  <data name="Services_Detail_AccountLabel.Text" xml:space="preserve"><value>Account:</value><comment>Label for the user account the service runs as</comment></data>
+  <data name="Services_Detail_PublisherLabel.Text" xml:space="preserve"><value>Publisher:</value></data>
+  <data name="Services_Detail_BinaryLabel.Text" xml:space="preserve"><value>Binary:</value><comment>Label for the path of the service's executable file</comment></data>
+  <data name="Services_State_Running" xml:space="preserve"><value>Running</value><comment>Service state</comment></data>
+  <data name="Services_State_Stopped" xml:space="preserve"><value>Stopped</value><comment>Service state</comment></data>
+  <data name="Services_State_Paused" xml:space="preserve"><value>Paused</value><comment>Service state</comment></data>
+  <data name="Services_State_Starting" xml:space="preserve"><value>Starting</value><comment>Service state</comment></data>
+  <data name="Services_State_Stopping" xml:space="preserve"><value>Stopping</value><comment>Service state</comment></data>
+  <data name="Services_StartMode_AutomaticDelayed" xml:space="preserve"><value>Automatic (delayed)</value><comment>Service startup type</comment></data>
+  <data name="Services_StartMode_Automatic" xml:space="preserve"><value>Automatic</value><comment>Service startup type</comment></data>
+  <data name="Services_StartMode_Manual" xml:space="preserve"><value>Manual</value><comment>Service startup type</comment></data>
+  <data name="Services_StartMode_Disabled" xml:space="preserve"><value>Disabled</value><comment>Service startup type</comment></data>
+  <data name="Services_StartMode_Boot" xml:space="preserve"><value>Boot</value><comment>Service startup type (driver loaded at boot)</comment></data>
+  <data name="Services_StartMode_System" xml:space="preserve"><value>System</value><comment>Service startup type (driver loaded by the system)</comment></data>
+  <data name="Services_StartMode_Unknown" xml:space="preserve"><value>Unknown</value><comment>Service startup type</comment></data>
+  <data name="Services_Category_Critical" xml:space="preserve"><value>Critical Windows service</value></data>
+  <data name="Services_Category_Security" xml:space="preserve"><value>Security</value><comment>Service category</comment></data>
+  <data name="Services_Category_Windows" xml:space="preserve"><value>Windows</value><comment>Service category: part of Windows</comment></data>
+  <data name="Services_Category_ThirdParty" xml:space="preserve"><value>Third-party</value><comment>Service category: not made by Microsoft</comment></data>
+  <data name="Services_Category_Unknown" xml:space="preserve"><value>Unknown</value><comment>Service category</comment></data>
+  <data name="Services_Company_Unknown" xml:space="preserve"><value>Unknown</value><comment>Publisher of the service is unknown</comment></data>
+  <data name="Services_NoDescription" xml:space="preserve"><value>No description available.</value></data>
+  <data name="Services_BinaryNotAccessible" xml:space="preserve"><value>Not accessible</value><comment>The executable path could not be read</comment></data>
+  <data name="Services_Account_Unknown" xml:space="preserve"><value>Unknown</value><comment>User account of the service is unknown</comment></data>
+  <data name="Services_Process_Pid" xml:space="preserve"><value>PID {0}</value><comment>{0} = process ID</comment></data>
+  <data name="Services_Process_PidShared" xml:space="preserve"><value>PID {0} (shared host)</value><comment>{0} = process ID; the process hosts several services</comment></data>
+  <data name="Services_Process_NotRunning" xml:space="preserve"><value>Not running</value></data>
+  <data name="Services_Row_AutomationName" xml:space="preserve"><value>{0}, {1}, {2}</value><comment>Screen reader text: {0} = service name, {1} = state, {2} = category</comment></data>
+  <data name="Services_Summary" xml:space="preserve"><value>{0} services · {1} running · {2} third-party running</value><comment>{0} = total services, {1} = running services, {2} = running third-party services</comment></data>
+  <data name="Services_ScanFailed" xml:space="preserve"><value>Services could not be read: {0}</value><comment>{0} = error message</comment></data>
+  <data name="History_Title.Text" xml:space="preserve"><value>Optimization History</value></data>
+  <data name="History_Subtitle.Text" xml:space="preserve"><value>Every action Vyron performed, with measured before-and-after values. Stored only on this device.</value></data>
+  <data name="History_RefreshButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Refresh</value></data>
+  <data name="History_RefreshButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Refresh</value></data>
+  <data name="History_ClearButton.Content" xml:space="preserve"><value>Clear history</value></data>
+  <data name="History_EmptyInfo.Title" xml:space="preserve"><value>No history yet</value></data>
+  <data name="History_EmptyInfo.Message" xml:space="preserve"><value>Optimizations, startup changes and scans will appear here.</value></data>
+  <data name="History_ActionsHeader.Text" xml:space="preserve"><value>Actions</value><comment>Section heading (noun): actions Vyron performed</comment></data>
+  <data name="History_NoReports.Text" xml:space="preserve"><value>No processes have been ended yet.</value></data>
+  <data name="History_MeasurementsNote.Text" xml:space="preserve"><value>Point-in-time measurements; other activity on the PC also affects them.</value></data>
+  <data name="History_StartupChangesHeader.Text" xml:space="preserve"><value>Startup changes (restorable)</value></data>
+  <data name="History_NoStartupChanges.Text" xml:space="preserve"><value>No startup apps have been changed yet.</value></data>
+  <data name="History_RestoreButton.Content" xml:space="preserve"><value>Restore previous state</value></data>
+  <data name="History_RecentScansHeader.Text" xml:space="preserve"><value>Recent scans</value></data>
+  <data name="History_Action_TitleWithPid" xml:space="preserve"><value>{0} (PID {1})</value><comment>{0} = process or app name, {1} = process ID</comment></data>
+  <data name="History_ActionType_ClosedProcess" xml:space="preserve"><value>Closed process</value></data>
+  <data name="History_ActionType_DisabledStartup" xml:space="preserve"><value>Disabled startup entry</value></data>
+  <data name="History_ActionType_EnabledStartup" xml:space="preserve"><value>Enabled startup entry</value></data>
+  <data name="History_ActionType_RestoredStartup" xml:space="preserve"><value>Restored startup entry</value></data>
+  <data name="History_Reversible" xml:space="preserve"><value>Reversible</value><comment>The action can be undone</comment></data>
+  <data name="History_NotReversible" xml:space="preserve"><value>Not reversible</value><comment>The action cannot be undone</comment></data>
+  <data name="History_Report_SingleActionTitle" xml:space="preserve"><value>{0}: {1}</value><comment>{0} = action type, e.g. "Disabled startup entry"; {1} = app name</comment></data>
+  <data name="History_Report_ProcessesClosed_One" xml:space="preserve"><value>{1} of {0} process closed</value><comment>{0} = total number of processes, {1} = number of processes closed</comment></data>
+  <data name="History_Report_ProcessesClosed_Other" xml:space="preserve"><value>{1} of {0} processes closed</value><comment>{0} = total number of processes, {1} = number of processes closed</comment></data>
+  <data name="History_Report_Failed" xml:space="preserve"><value>{0} failed</value><comment>{0} = number of actions that failed</comment></data>
+  <data name="History_Report_Blocked" xml:space="preserve"><value>{0} blocked</value><comment>{0} = number of actions blocked by safety rules</comment></data>
+  <data name="History_Origin_Automatic" xml:space="preserve"><value>Automatic</value><comment>How the optimization was started</comment></data>
+  <data name="History_Origin_Assisted" xml:space="preserve"><value>Assisted</value><comment>How the optimization was started</comment></data>
+  <data name="History_Origin_Manual" xml:space="preserve"><value>Manual</value><comment>How the optimization was started</comment></data>
+  <data name="History_Report_Memory" xml:space="preserve"><value>Memory in use: {0} → {1} ({2})</value><comment>{0} = before, {1} = after, {2} = signed difference, e.g. -120 MB</comment></data>
+  <data name="History_Report_Cpu" xml:space="preserve"><value>CPU: {0} → {1}</value><comment>{0} = CPU usage before, {1} = CPU usage after</comment></data>
+  <data name="History_Report_Disk" xml:space="preserve"><value>Disk active: {0} → {1}</value><comment>{0} = disk active time before, {1} = after (percent)</comment></data>
+  <data name="History_Report_Held" xml:space="preserve"><value>Closed processes held {0} private memory when closed.</value><comment>{0} = amount of memory, e.g. 120 MB</comment></data>
+  <data name="History_Scan_Title" xml:space="preserve"><value>{0:g} · {1} processes</value><comment>{0} = date and time, {1} = number of processes</comment></data>
+  <data name="History_Scan_Detail" xml:space="preserve"><value>{0} safe to review · {1} attention · {2} protected · CPU {3} · memory {4} of {5}</value><comment>{0}-{2} = numbers of processes per classification, {3} = CPU percent, {4} = memory used, {5} = total memory</comment></data>
+  <data name="History_Scan_DetailWithAi" xml:space="preserve"><value>{0} safe to review · {1} attention · {2} protected · CPU {3} · memory {4} of {5} · local AI</value><comment>{0}-{2} = numbers of processes per classification, {3} = CPU percent, {4} = memory used, {5} = total memory; "local AI" = the scan used the on-device AI model</comment></data>
+  <data name="History_LoadFailed" xml:space="preserve"><value>History could not be loaded: {0}</value><comment>{0} = error message</comment></data>
+  <data name="History_ClearConfirm_Title" xml:space="preserve"><value>Clear history?</value></data>
+  <data name="History_ClearConfirm_Message" xml:space="preserve"><value>This removes optimization reports, scan history and performance snapshots. Startup changes that have not been restored are kept so you can still undo them.</value></data>
+  <data name="History_ClearConfirm_Button" xml:space="preserve"><value>Clear</value><comment>Button that confirms deleting the history</comment></data>
+  <data name="History_Cleared_Title" xml:space="preserve"><value>History cleared</value></data>
+  <data name="History_Cleared_Message" xml:space="preserve"><value>Optimization and scan history were removed from this device.</value></data>
+  <!-- D -->
+  <data name="Assistant_Title.Text" xml:space="preserve"><value>AI Assistant</value></data>
+  <data name="Assistant_InstallModelButton.Content" xml:space="preserve"><value>Install a model</value></data>
+  <data name="Assistant_NewConversationButton.Content" xml:space="preserve"><value>New conversation</value></data>
+  <data name="Assistant_InputBox.PlaceholderText" xml:space="preserve"><value>Ask about this PC, e.g. "Is OneDrive safe to close?"</value></data>
+  <data name="Assistant_InputBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Message to the assistant</value></data>
+  <data name="Assistant_SendButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Send</value><comment>Button that sends the chat message (verb)</comment></data>
+  <data name="Assistant_SendButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Send</value><comment>Button that sends the chat message (verb)</comment></data>
+  <data name="Assistant_StopButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Stop</value><comment>Button that stops the answer being generated (verb)</comment></data>
+  <data name="Assistant_StopButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Stop</value><comment>Button that stops the answer being generated (verb)</comment></data>
+  <data name="Assistant_AuthorYou" xml:space="preserve"><value>You</value><comment>Author label of the user's own chat messages</comment></data>
+  <data name="Assistant_Suggestion_Ram" xml:space="preserve"><value>Why is my computer using so much RAM?</value></data>
+  <data name="Assistant_Suggestion_UnnecessaryApps" xml:space="preserve"><value>Which applications are unnecessarily running?</value></data>
+  <data name="Assistant_Suggestion_Cpu" xml:space="preserve"><value>What is consuming the most CPU?</value></data>
+  <data name="Assistant_Suggestion_Optimize" xml:space="preserve"><value>What can I optimize right now?</value></data>
+  <data name="Assistant_Suggestion_Slower" xml:space="preserve"><value>Why is my PC becoming slower?</value></data>
+  <data name="Assistant_GreetingAi" xml:space="preserve"><value>Hi! I'm your on-device assistant. I answer using live data from this PC, and everything stays on your device. Ask me about memory, CPU, background apps or a specific process.</value></data>
+  <data name="Assistant_GreetingRuleBased" xml:space="preserve"><value>Hi! No local AI model is installed yet, so I'll answer common questions with rule-based analysis of your live system data. Install a model in AI Model Manager for conversational answers.</value></data>
+  <data name="Assistant_Stopped" xml:space="preserve"><value>(stopped)</value><comment>Appended to an answer when the user stopped its generation</comment></data>
+  <data name="Assistant_AnswerFailed" xml:space="preserve"><value>Sorry, I couldn't answer that: {0}</value><comment>{0} = error details (may be in English)</comment></data>
+  <data name="Assistant_NoAnswer" xml:space="preserve"><value>I don't have an answer based on the available system data.</value></data>
+  <data name="Assistant_EngineLoading" xml:space="preserve"><value>Loading the local model...</value></data>
+  <data name="Assistant_EngineGenerating" xml:space="preserve"><value>Generating...</value></data>
+  <data name="Assistant_EngineLoaded" xml:space="preserve"><value>Model loaded ({0})</value><comment>{0} = model ID, e.g. qwen3-1.7b-q4</comment></data>
+  <data name="Assistant_EngineError" xml:space="preserve"><value>Model error: {0}</value><comment>{0} = error details (may be in English)</comment></data>
+  <data name="Assistant_EngineIdle" xml:space="preserve"><value>Model loads on first question and unloads when idle</value></data>
+  <data name="Assistant_EngineRuleBased" xml:space="preserve"><value>Rule-based mode (no model installed)</value></data>
+  <data name="Models_Title.Text" xml:space="preserve"><value>AI Model Manager</value></data>
+  <data name="Models_Subtitle.Text" xml:space="preserve"><value>Vyron runs Qwen3 models entirely on this PC with llama.cpp. Models are downloaded from a pinned, trusted source, verified with SHA-256 and health-checked before use.</value></data>
+  <data name="Models_FolderLabel.Text" xml:space="preserve"><value>Model folder:</value><comment>Followed by a folder path</comment></data>
+  <data name="Models_UnloadButton.Content" xml:space="preserve"><value>Unload now</value></data>
+  <data name="Models_OpenFolderButton.Content" xml:space="preserve"><value>Open folder</value></data>
+  <data name="Models_RefreshButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Refresh</value></data>
+  <data name="Models_RefreshButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Refresh</value></data>
+  <data name="Models_ManifestInfoBar.Title" xml:space="preserve"><value>Model manifest</value><comment>Title of a warning about the list of available models (the manifest file)</comment></data>
+  <data name="Models_RecommendedBadge.Text" xml:space="preserve"><value>Recommended</value><comment>Badge on a model card</comment></data>
+  <data name="Models_ActiveBadge.Text" xml:space="preserve"><value>Active</value><comment>Badge on the model currently in use</comment></data>
+  <data name="Models_PauseButton.Content" xml:space="preserve"><value>Pause</value><comment>Button that pauses the download (verb)</comment></data>
+  <data name="Models_UseButton.Content" xml:space="preserve"><value>Use this model</value></data>
+  <data name="Models_VerifyButton.Content" xml:space="preserve"><value>Verify integrity</value></data>
+  <data name="Models_RemoveButton.Content" xml:space="preserve"><value>Remove</value><comment>Button that deletes the model file (verb)</comment></data>
+  <data name="Models_SourceLink.Content" xml:space="preserve"><value>Source</value><comment>Link that opens the web page the model is downloaded from</comment></data>
+  <data name="Models_LicenseLink.Content" xml:space="preserve"><value>License</value><comment>Link that opens the model's license</comment></data>
+  <data name="Models_Details" xml:space="preserve"><value>{0} · {1} · {2} download</value><comment>{0} = quantization (e.g. Q4_K_M), {1} = file format (e.g. GGUF), {2} = download size such as 1.2 GB</comment></data>
+  <data name="Models_DetailsWithParameters" xml:space="preserve"><value>{0} parameters · {1} · {2} · {3} download</value><comment>{0} = parameter count (e.g. 1.7B), {1} = quantization (e.g. Q4_K_M), {2} = file format (e.g. GGUF), {3} = download size such as 1.2 GB</comment></data>
+  <data name="Models_Requirements" xml:space="preserve"><value>Requires {0} RAM (recommended {1})</value><comment>{0}, {1} = memory sizes such as 8 GB</comment></data>
+  <data name="Models_LicenseText" xml:space="preserve"><value>License: {0} · Source: {1}</value><comment>{0} = license name (e.g. Apache-2.0), {1} = source name (e.g. Hugging Face repository)</comment></data>
+  <data name="Models_State_Active" xml:space="preserve"><value>Active</value><comment>State of the model currently in use</comment></data>
+  <data name="Models_State_Ready" xml:space="preserve"><value>Installed and verified</value></data>
+  <data name="Models_State_Installed" xml:space="preserve"><value>Installed (health check pending)</value></data>
+  <data name="Models_State_DownloadInterrupted" xml:space="preserve"><value>Download interrupted</value></data>
+  <data name="Models_State_Paused" xml:space="preserve"><value>Download paused</value></data>
+  <data name="Models_State_VerificationInterrupted" xml:space="preserve"><value>Verification interrupted</value></data>
+  <data name="Models_State_Failed" xml:space="preserve"><value>Failed</value><comment>Install state of a model</comment></data>
+  <data name="Models_State_Corrupt" xml:space="preserve"><value>Needs attention</value></data>
+  <data name="Models_State_NotInstalled" xml:space="preserve"><value>Not installed</value></data>
+  <data name="Models_ResumeDownload" xml:space="preserve"><value>Resume download</value></data>
+  <data name="Models_RetryDownload" xml:space="preserve"><value>Retry download</value></data>
+  <data name="Models_Download" xml:space="preserve"><value>Download</value><comment>Button that downloads a model (verb)</comment></data>
+  <data name="Models_UpdateAvailable" xml:space="preserve"><value>Update available: version {0}</value><comment>{0} = version number</comment></data>
+  <data name="Models_Progress_Downloaded" xml:space="preserve"><value>{0} of {1} ({2:P0})</value><comment>{0}, {1} = sizes such as 1.2 GB; {2} = percentage</comment></data>
+  <data name="Models_Progress_TimeLeft" xml:space="preserve"><value>{0} left</value><comment>{0} = remaining time such as 3 min</comment></data>
+  <data name="Models_Progress_Verifying" xml:space="preserve"><value>Verifying SHA-256 checksum ({0:P0})</value><comment>{0} = percentage</comment></data>
+  <data name="Models_Progress_HealthCheck" xml:space="preserve"><value>Initializing the local AI engine and running a health check</value></data>
+  <data name="Models_Progress_Ready" xml:space="preserve"><value>Ready</value><comment>Model download and setup finished</comment></data>
+  <data name="Models_Progress_Paused" xml:space="preserve"><value>Paused. The download will resume where it stopped.</value></data>
+  <data name="Models_CardAccessibleName" xml:space="preserve"><value>{0}, {1}</value><comment>Screen reader name of a model card. {0} = model name, {1} = install state</comment></data>
+  <data name="Models_LoadError" xml:space="preserve"><value>Model information could not be loaded: {0}</value><comment>{0} = error details (may be in English)</comment></data>
+  <data name="Models_DownloadAnywayTitle" xml:space="preserve"><value>Download anyway?</value></data>
+  <data name="Models_DownloadAnywayMessage" xml:space="preserve"><value>{0} The model may run slowly or fail to load.</value><comment>{0} = sentence explaining why this PC may not be suitable (may be in English)</comment></data>
+  <data name="Models_ReadyTitle" xml:space="preserve"><value>Model ready</value></data>
+  <data name="Models_ReadyMessage" xml:space="preserve"><value>{0} was downloaded, verified and passed its health check.</value><comment>{0} = model name</comment></data>
+  <data name="Models_ActivatedTitle" xml:space="preserve"><value>Model activated</value></data>
+  <data name="Models_ActivatedMessage" xml:space="preserve"><value>{0} will be used for analysis and the assistant.</value><comment>{0} = model name</comment></data>
+  <data name="Models_ActivateFailedTitle" xml:space="preserve"><value>Could not activate model</value></data>
+  <data name="Models_VerifiedTitle" xml:space="preserve"><value>Model verified</value></data>
+  <data name="Models_VerifiedMessage" xml:space="preserve"><value>{0} matches its published SHA-256 checksum.</value><comment>{0} = model name</comment></data>
+  <data name="Models_VerifyFailedTitle" xml:space="preserve"><value>Verification failed</value></data>
+  <data name="Models_VerifyMismatchMessage" xml:space="preserve"><value>{0} does not match its checksum. Remove it and download it again.</value><comment>{0} = model name</comment></data>
+  <data name="Models_RemoveConfirmTitle" xml:space="preserve"><value>Remove {0}?</value><comment>{0} = model name</comment></data>
+  <data name="Models_RemoveConfirmMessage" xml:space="preserve"><value>This deletes the model file ({0}) from this PC. You can download it again later.</value><comment>{0} = file size such as 1.2 GB</comment></data>
+  <data name="Models_ConfirmRemove" xml:space="preserve"><value>Remove</value><comment>Confirmation button that deletes a model file (verb)</comment></data>
+  <data name="Models_RemovedTitle" xml:space="preserve"><value>Model removed</value></data>
+  <data name="Models_RemovedMessage" xml:space="preserve"><value>{0} was removed.</value><comment>{0} = model name</comment></data>
+  <data name="Models_RemoveFailedTitle" xml:space="preserve"><value>Could not remove model</value></data>
+  <data name="Models_RemoveOldTitle" xml:space="preserve"><value>Remove the previous version?</value></data>
+  <data name="Models_RemoveOldMessage" xml:space="preserve"><value>{0} {1} is now active. Remove the older version to free disk space?</value><comment>{0} = model name, {1} = version number</comment></data>
+  <data name="Models_UnloadedTitle" xml:space="preserve"><value>Model unloaded</value></data>
+  <data name="Models_UnloadedMessage" xml:space="preserve"><value>The model's memory was released. It will load again when needed.</value></data>
+  <data name="Models_DeviceGpu" xml:space="preserve"><value>GPU when available (Vulkan), CPU fallback</value></data>
+  <data name="Models_DeviceCpu" xml:space="preserve"><value>CPU</value></data>
+  <data name="Models_EngineLoaded" xml:space="preserve"><value>Engine: loaded {0} · {1}</value><comment>{0} = model ID, {1} = compute device such as CPU</comment></data>
+  <data name="Models_EngineGenerating" xml:space="preserve"><value>Engine: generating with {0}</value><comment>{0} = model ID</comment></data>
+  <data name="Models_EngineLoading" xml:space="preserve"><value>Engine: loading model...</value></data>
+  <data name="Models_EngineError" xml:space="preserve"><value>Engine error: {0}</value><comment>{0} = error details (may be in English)</comment></data>
+  <data name="Models_EngineIdle" xml:space="preserve"><value>Engine: idle (models load on demand and unload after {0} min) · {1}</value><comment>{0} = number of minutes, {1} = compute device such as CPU</comment></data>
+  <data name="Onboarding_WelcomeTitle.Text" xml:space="preserve"><value>Welcome to Vyron</value></data>
+  <data name="Onboarding_WelcomeIntro.Text" xml:space="preserve"><value>An intelligent, privacy-first optimizer that understands what is running on your PC and helps you safely reclaim resources.</value></data>
+  <data name="Onboarding_WelcomeFeature1.Text" xml:space="preserve"><value>Explains every background process using real system data.</value></data>
+  <data name="Onboarding_WelcomeFeature2.Text" xml:space="preserve"><value>A strict safety engine protects Windows, security software and the apps you are using.</value></data>
+  <data name="Onboarding_WelcomeFeature3.Text" xml:space="preserve"><value>Nothing is closed without your confirmation, and nothing leaves your PC.</value></data>
+  <data name="Onboarding_GetStartedButton.Content" xml:space="preserve"><value>Get started</value></data>
+  <data name="Onboarding_PrivacyTitle.Text" xml:space="preserve"><value>Your AI runs on this PC</value></data>
+  <data name="Onboarding_PrivacyIntro.Text" xml:space="preserve"><value>Vyron uses an on-device language model (Qwen3, Apache-2.0 licensed) running through llama.cpp. After a one-time download it works completely offline.</value></data>
+  <data name="Onboarding_PrivacyPoint1.Text" xml:space="preserve"><value>• Your process list, analysis and questions never leave your device.</value></data>
+  <data name="Onboarding_PrivacyPoint2.Text" xml:space="preserve"><value>• The model loads only when needed and unloads when idle to save memory.</value></data>
+  <data name="Onboarding_PrivacyPoint3.Text" xml:space="preserve"><value>• Downloads come from a pinned source and are verified with SHA-256 before use.</value></data>
+  <data name="Onboarding_PrivacyPoint4.Text" xml:space="preserve"><value>• The AI only advises. It can never close processes or change settings by itself.</value></data>
+  <data name="Onboarding_PrivacyPoint5.Text" xml:space="preserve"><value>• Without a model, Vyron still monitors your PC and gives rule-based recommendations.</value></data>
+  <data name="Onboarding_PrivacyBackButton.Content" xml:space="preserve"><value>Back</value><comment>Button that returns to the previous setup step</comment></data>
+  <data name="Onboarding_ChooseModelButton.Content" xml:space="preserve"><value>Choose a model</value></data>
+  <data name="Onboarding_ModelTitle.Text" xml:space="preserve"><value>Choose an AI model</value></data>
+  <data name="Onboarding_ModelSubtitle.Text" xml:space="preserve"><value>You can change or add models later in AI Model Manager.</value></data>
+  <data name="Onboarding_RecommendedBadge.Text" xml:space="preserve"><value>Recommended</value><comment>Badge on a model in the list</comment></data>
+  <data name="Onboarding_InstalledBadge.Text" xml:space="preserve"><value>Installed</value><comment>Badge on a model that is already installed</comment></data>
+  <data name="Onboarding_ModelBackButton.Content" xml:space="preserve"><value>Back</value><comment>Button that returns to the previous setup step</comment></data>
+  <data name="Onboarding_DownloadButton.Content" xml:space="preserve"><value>Download and continue</value></data>
+  <data name="Onboarding_SkipButton.Content" xml:space="preserve"><value>Skip for now</value></data>
+  <data name="Onboarding_DownloadTitle.Text" xml:space="preserve"><value>Setting up your local AI</value></data>
+  <data name="Onboarding_DownloadErrorInfoBar.Title" xml:space="preserve"><value>Download not finished</value></data>
+  <data name="Onboarding_PauseButton.Content" xml:space="preserve"><value>Pause</value><comment>Button that pauses the download (verb)</comment></data>
+  <data name="Onboarding_RetryButton.Content" xml:space="preserve"><value>Resume / retry</value></data>
+  <data name="Onboarding_DownloadBackButton.Content" xml:space="preserve"><value>Back</value><comment>Button that returns to the previous setup step</comment></data>
+  <data name="Onboarding_ContinueWithoutAiButton.Content" xml:space="preserve"><value>Continue without AI</value></data>
+  <data name="Onboarding_DownloadNote.Text" xml:space="preserve"><value>You can keep using Vyron while you wait; if you continue without AI, the download can be resumed from AI Model Manager.</value></data>
+  <data name="Onboarding_DoneTitle.Text" xml:space="preserve"><value>You're all set</value></data>
+  <data name="Onboarding_DoneMessage.Text" xml:space="preserve"><value>Your local AI model is verified and ready. Start with a System Scan to see what is running and what can be safely optimized.</value></data>
+  <data name="Onboarding_OpenDashboardButton.Content" xml:space="preserve"><value>Open dashboard</value></data>
+  <data name="Onboarding_DownloadPaused" xml:space="preserve"><value>The download was paused. You can resume it now or later from AI Model Manager.</value></data>
+  <!-- E -->
+  <data name="Rules_RemoveButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Remove</value><comment>Tooltip of the button that removes an application from the protected or excluded list</comment></data>
+  <data name="Settings_Title.Text" xml:space="preserve"><value>Settings</value></data>
+  <data name="Settings_Subtitle.Text" xml:space="preserve"><value>Changes are saved automatically.</value></data>
+  <data name="Settings_AppearanceHeader.Text" xml:space="preserve"><value>Appearance</value></data>
+  <data name="Settings_ThemeLabel.Text" xml:space="preserve"><value>Theme</value></data>
+  <data name="Settings_ThemeDescription.Text" xml:space="preserve"><value>Follow Windows or choose light or dark.</value></data>
+  <data name="Settings_ThemeComboBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Theme</value></data>
+  <data name="Settings_ThemeSystem.Content" xml:space="preserve"><value>Use system setting</value></data>
+  <data name="Settings_ThemeLight.Content" xml:space="preserve"><value>Light</value><comment>Theme option (light colors)</comment></data>
+  <data name="Settings_ThemeDark.Content" xml:space="preserve"><value>Dark</value><comment>Theme option (dark colors)</comment></data>
+  <data name="Settings_LanguageLabel.Text" xml:space="preserve"><value>Language</value></data>
+  <data name="Settings_LanguageDescription.Text" xml:space="preserve"><value>Explanations from the safety engine and the local AI's process analysis stay in English.</value></data>
+  <data name="Settings_LanguageComboBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Language</value></data>
+  <data name="Settings_LanguageRestartInfoBar.Message" xml:space="preserve"><value>Restart Vyron to use the new language.</value></data>
+  <data name="Settings_LanguageRestartButton.Content" xml:space="preserve"><value>Restart now</value></data>
+  <data name="Settings_LocalAiHeader.Text" xml:space="preserve"><value>Local AI</value></data>
+  <data name="Settings_ActiveModelLabel.Text" xml:space="preserve"><value>Active model</value></data>
+  <data name="Settings_ActiveModelDescription.Text" xml:space="preserve"><value>Only installed and verified models are listed. Manage models in AI Model Manager.</value><comment>"AI Model Manager" is the name of a page in the app</comment></data>
+  <data name="Settings_ActiveModelComboBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Active model</value></data>
+  <data name="Settings_ActiveModelComboBox.PlaceholderText" xml:space="preserve"><value>No model installed</value></data>
+  <data name="Settings_UseAiLabel.Text" xml:space="preserve"><value>Use AI during scans</value></data>
+  <data name="Settings_UseAiDescription.Text" xml:space="preserve"><value>When off, scans use deterministic safety rules only.</value></data>
+  <data name="Settings_UseAiToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Use AI during scans</value></data>
+  <data name="Settings_AiMaxProcessesLabel.Text" xml:space="preserve"><value>Applications analyzed by AI per scan</value></data>
+  <data name="Settings_AiMaxProcessesDescription.Text" xml:space="preserve"><value>Higher values give more AI explanations but take longer on CPU.</value></data>
+  <data name="Settings_AiMaxProcessesNumberBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Applications analyzed by AI per scan</value></data>
+  <data name="Settings_UnloadTimeoutLabel.Text" xml:space="preserve"><value>Unload model after inactivity (minutes)</value></data>
+  <data name="Settings_UnloadTimeoutDescription.Text" xml:space="preserve"><value>The model only uses memory while it is needed.</value></data>
+  <data name="Settings_UnloadTimeoutNumberBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Unload model after inactivity (minutes)</value></data>
+  <data name="Settings_InferenceDeviceLabel.Text" xml:space="preserve"><value>Inference device</value></data>
+  <data name="Settings_InferenceDeviceDescription.Text" xml:space="preserve"><value>GPU acceleration uses Vulkan when available and falls back to CPU. Takes effect after restart.</value></data>
+  <data name="Settings_InferenceDeviceComboBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Inference device</value></data>
+  <data name="Settings_InferenceDeviceCpu.Content" xml:space="preserve"><value>CPU only</value></data>
+  <data name="Settings_InferenceDeviceGpu.Content" xml:space="preserve"><value>GPU when available</value></data>
+  <data name="Settings_GpuLayersLabel.Text" xml:space="preserve"><value>GPU layers</value></data>
+  <data name="Settings_GpuLayersDescription.Text" xml:space="preserve"><value>Number of model layers offloaded to the GPU (99 = all).</value></data>
+  <data name="Settings_GpuLayersNumberBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>GPU layers</value></data>
+  <data name="Settings_CpuThreadsLabel.Text" xml:space="preserve"><value>CPU threads</value></data>
+  <data name="Settings_CpuThreadsDescription.Text" xml:space="preserve"><value>0 = automatic (half of the logical processors, up to 8).</value></data>
+  <data name="Settings_CpuThreadsNumberBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>CPU threads</value></data>
+  <data name="Settings_MonitoringHeader.Text" xml:space="preserve"><value>Monitoring</value></data>
+  <data name="Settings_LiveIntervalLabel.Text" xml:space="preserve"><value>Dashboard refresh interval (seconds)</value></data>
+  <data name="Settings_LiveIntervalDescription.Text" xml:space="preserve"><value>Live sampling only runs while the dashboard is visible.</value></data>
+  <data name="Settings_LiveIntervalNumberBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Dashboard refresh interval (seconds)</value></data>
+  <data name="Settings_PeriodicScanLabel.Text" xml:space="preserve"><value>Background scan frequency</value></data>
+  <data name="Settings_PeriodicScanDescription.Text" xml:space="preserve"><value>Periodic rule-based scans while Vyron is open.</value></data>
+  <data name="Settings_PeriodicScanComboBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Background scan frequency</value></data>
+  <data name="Settings_PeriodicScanOff.Content" xml:space="preserve"><value>Off</value><comment>Background scan frequency option: no periodic scans</comment></data>
+  <data name="Settings_PeriodicScan15Minutes.Content" xml:space="preserve"><value>Every 15 minutes</value></data>
+  <data name="Settings_PeriodicScan30Minutes.Content" xml:space="preserve"><value>Every 30 minutes</value></data>
+  <data name="Settings_PeriodicScanHourly.Content" xml:space="preserve"><value>Every hour</value></data>
+  <data name="Settings_PeriodicScan4Hours.Content" xml:space="preserve"><value>Every 4 hours</value></data>
+  <data name="Settings_ThresholdsLabel.Text" xml:space="preserve"><value>High-resource thresholds</value></data>
+  <data name="Settings_ThresholdsDescription.Text" xml:space="preserve"><value>CPU percent and memory (MB) above which a process is flagged.</value></data>
+  <data name="Settings_CpuThresholdNumberBox.Header" xml:space="preserve"><value>CPU %</value><comment>Header of a number field: CPU usage threshold in percent</comment></data>
+  <data name="Settings_MemoryThresholdNumberBox.Header" xml:space="preserve"><value>Memory MB</value><comment>Header of a number field: memory threshold in megabytes</comment></data>
+  <data name="Settings_OptimizationHeader.Text" xml:space="preserve"><value>Optimization mode</value></data>
+  <data name="Settings_ModeManual.Content" xml:space="preserve"><value>Manual — you review every recommendation and choose each action (recommended)</value></data>
+  <data name="Settings_ModeAssisted.Content" xml:space="preserve"><value>Assisted — Vyron groups low-risk candidates; you approve the group</value></data>
+  <data name="Settings_ModeAutomatic.Content" xml:space="preserve"><value>Automatic — closes permitted, idle, low-risk applications on a schedule</value></data>
+  <data name="Settings_EmergencyStopInfoBar.Title" xml:space="preserve"><value>Emergency stop is active</value></data>
+  <data name="Settings_EmergencyStopInfoBar.Message" xml:space="preserve"><value>Automatic optimization is blocked until you clear the emergency stop.</value></data>
+  <data name="Settings_ClearEmergencyStopButton.Content" xml:space="preserve"><value>Clear emergency stop</value></data>
+  <data name="Settings_EnableAutomationLabel.Text" xml:space="preserve"><value>Enable automatic optimization</value></data>
+  <data name="Settings_EnableAutomationDescription.Text" xml:space="preserve"><value>Off by default. Unknown, protected and active processes are never closed automatically.</value></data>
+  <data name="Settings_EnableAutomationToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Enable automatic optimization</value></data>
+  <data name="Settings_AutomationCategoriesLabel.Text" xml:space="preserve"><value>Categories that may be closed automatically</value></data>
+  <data name="Settings_AllowGameLaunchers.Content" xml:space="preserve"><value>Idle game launchers (Steam, Epic, Battle.net, ...)</value><comment>Steam, Epic and Battle.net are product names</comment></data>
+  <data name="Settings_AllowUpdaters.Content" xml:space="preserve"><value>Idle application updaters</value></data>
+  <data name="Settings_AllowBackgroundApps.Content" xml:space="preserve"><value>Idle optional background helpers marked as automation-safe</value></data>
+  <data name="Settings_RequireSigned.Content" xml:space="preserve"><value>Require a valid digital signature</value></data>
+  <data name="Settings_AutomationIntervalNumberBox.Header" xml:space="preserve"><value>Run every (minutes)</value></data>
+  <data name="Settings_AutomationIdleNumberBox.Header" xml:space="preserve"><value>Idle for at least (minutes)</value></data>
+  <data name="Settings_AutomationMaxActionsNumberBox.Header" xml:space="preserve"><value>Max actions per run</value></data>
+  <data name="Rules_SectionHeader.Text" xml:space="preserve"><value>Protected and excluded applications</value></data>
+  <data name="Rules_ProtectedTitle.Text" xml:space="preserve"><value>Protected</value><comment>Heading of the list of applications that Vyron never closes</comment></data>
+  <data name="Rules_ProtectedDescription.Text" xml:space="preserve"><value>Never closed by Vyron, manually or automatically.</value></data>
+  <data name="Rules_NewProtectedTextBox.PlaceholderText" xml:space="preserve"><value>app.exe or C:\Path\app.exe</value><comment>Example input: keep "app.exe" and "C:\Path\app.exe" unchanged, translate only the connecting word</comment></data>
+  <data name="Rules_NewProtectedTextBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>New protected application</value></data>
+  <data name="Rules_AddProtectedButton.Content" xml:space="preserve"><value>Add</value><comment>Button that adds the entered application to the protected list</comment></data>
+  <data name="Rules_ExcludedTitle.Text" xml:space="preserve"><value>Excluded</value><comment>Heading of the list of applications left out of recommendations, AI analysis and automation</comment></data>
+  <data name="Rules_ExcludedDescription.Text" xml:space="preserve"><value>Left out of recommendations, AI analysis and automation.</value></data>
+  <data name="Rules_NewExcludedTextBox.PlaceholderText" xml:space="preserve"><value>app.exe or C:\Path\app.exe</value><comment>Example input: keep "app.exe" and "C:\Path\app.exe" unchanged, translate only the connecting word</comment></data>
+  <data name="Rules_NewExcludedTextBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>New excluded application</value></data>
+  <data name="Rules_AddExcludedButton.Content" xml:space="preserve"><value>Add</value><comment>Button that adds the entered application to the excluded list</comment></data>
+  <data name="Settings_StartupHeader.Text" xml:space="preserve"><value>Startup</value><comment>Section heading: settings for starting Vyron when signing in to Windows</comment></data>
+  <data name="Settings_LaunchAtSignInLabel.Text" xml:space="preserve"><value>Start Vyron when I sign in</value></data>
+  <data name="Settings_LaunchAtSignInDescription.Text" xml:space="preserve"><value>Needed only if you use automatic optimization. Off by default.</value></data>
+  <data name="Settings_LaunchAtSignInToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Start Vyron when I sign in</value></data>
+  <data name="Settings_StartMinimizedLabel.Text" xml:space="preserve"><value>Start minimized</value></data>
+  <data name="Settings_StartMinimizedToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Start minimized</value></data>
+  <data name="Settings_KeepRunningInTrayLabel.Text" xml:space="preserve"><value>Keep running in the notification area when the window is closed</value></data>
+  <data name="Settings_KeepRunningInTrayDescription.Text" xml:space="preserve"><value>Needed for automatic optimization to continue. Exit from the notification-area icon menu.</value></data>
+  <data name="Settings_KeepRunningInTrayToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Keep running in the notification area</value></data>
+  <data name="Settings_PrivacyHeader.Text" xml:space="preserve"><value>Privacy</value></data>
+  <data name="Settings_PrivacyStatement.Text" xml:space="preserve"><value>Vyron is local-first: process inventories, analysis and AI inference stay on this PC. There is no telemetry, no analytics and no account. The only network access is downloading a model you choose. File contents are never read.</value></data>
+  <data name="Settings_StoreScanHistoryLabel.Text" xml:space="preserve"><value>Keep scan history</value></data>
+  <data name="Settings_StoreScanHistoryToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Keep scan history</value></data>
+  <data name="Settings_StoreSnapshotsLabel.Text" xml:space="preserve"><value>Keep performance snapshots (one per minute while the dashboard is open)</value></data>
+  <data name="Settings_StoreSnapshotsToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Keep performance snapshots</value></data>
+  <data name="Settings_RetentionDaysLabel.Text" xml:space="preserve"><value>Keep history for (days)</value></data>
+  <data name="Settings_RetentionDaysNumberBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Keep history for (days)</value></data>
+  <data name="Settings_ClearHistoryButton.Content" xml:space="preserve"><value>Clear history now</value></data>
+  <data name="Settings_LoggingHeader.Text" xml:space="preserve"><value>Logging</value></data>
+  <data name="Settings_LogLevelLabel.Text" xml:space="preserve"><value>Log level</value></data>
+  <data name="Settings_LogLevelComboBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Log level</value></data>
+  <data name="Settings_LogLevelDebug.Content" xml:space="preserve"><value>Debug</value><comment>Log level option</comment></data>
+  <data name="Settings_LogLevelInformation.Content" xml:space="preserve"><value>Information</value><comment>Log level option</comment></data>
+  <data name="Settings_LogLevelWarning.Content" xml:space="preserve"><value>Warning</value><comment>Log level option</comment></data>
+  <data name="Settings_LogLevelError.Content" xml:space="preserve"><value>Error</value><comment>Log level option</comment></data>
+  <data name="Settings_LogRetentionLabel.Text" xml:space="preserve"><value>Keep log files for (days)</value></data>
+  <data name="Settings_LogRetentionNumberBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Keep log files for (days)</value></data>
+  <data name="Settings_OpenLogsFolderButton.Content" xml:space="preserve"><value>Open logs folder</value></data>
+  <data name="Settings_AboutHeader.Text" xml:space="preserve"><value>About</value></data>
+  <data name="Settings_DataFolderRun.Text" xml:space="preserve"><value>Data folder:</value><comment>Label followed by the path of the app's data folder</comment></data>
+  <data name="Settings_OpenDataFolderButton.Content" xml:space="preserve"><value>Open data folder</value></data>
+  <data name="Settings_RestartAsAdminButton.Content" xml:space="preserve"><value>Restart as administrator</value></data>
+  <data name="Settings_ShowWelcomeButton.Content" xml:space="preserve"><value>Show welcome screen</value></data>
+  <data name="Settings_RestoreDefaultsButton.Content" xml:space="preserve"><value>Restore default settings</value></data>
+  <data name="Rules_DetailPath" xml:space="preserve"><value>Matches this exact executable path</value></data>
+  <data name="Rules_DetailFileName" xml:space="preserve"><value>Matches any process with this file name</value></data>
+  <data name="Settings_Version" xml:space="preserve"><value>Version {0} · .NET {1} · {2}</value><comment>{0} = app version, {1} = .NET version, {2} = CPU architecture</comment></data>
+  <data name="Settings_AutomationConfirmTitle" xml:space="preserve"><value>Turn on automatic optimization?</value></data>
+  <data name="Settings_AutomationConfirmMessage" xml:space="preserve"><value>While Vyron is running, it will automatically close only the categories you allow below, and only when they are verified known applications, digitally signed, idle for the time you set, low risk, and not used by an open window. Unknown processes, services, security software and protected applications are never closed. Every action is recorded in Optimization History, and you can stop automation instantly with the emergency stop. Vyron will keep running in the notification area when you close the window so automation can continue.</value><comment>"Optimization History" is the name of a page in the app</comment></data>
+  <data name="Settings_AutomationConfirmButton" xml:space="preserve"><value>Turn on</value><comment>Dialog button that turns on automatic optimization</comment></data>
+  <data name="Settings_EmergencyStopClearedTitle" xml:space="preserve"><value>Emergency stop cleared</value></data>
+  <data name="Settings_EmergencyStopClearedMessage" xml:space="preserve"><value>Automatic optimization can run again if it is enabled.</value></data>
+  <data name="Settings_ClearHistoryConfirmTitle" xml:space="preserve"><value>Clear history?</value></data>
+  <data name="Settings_ClearHistoryConfirmMessage" xml:space="preserve"><value>Optimization reports, scan history and performance snapshots will be deleted. Unrestored startup changes are kept so they can still be undone.</value></data>
+  <data name="Settings_ClearHistoryConfirmButton" xml:space="preserve"><value>Clear</value><comment>Dialog button that deletes the local history</comment></data>
+  <data name="Settings_HistoryClearedTitle" xml:space="preserve"><value>History cleared</value></data>
+  <data name="Settings_HistoryClearedMessage" xml:space="preserve"><value>Local history was deleted.</value></data>
+  <data name="Settings_NotRestartedTitle" xml:space="preserve"><value>Not restarted</value></data>
+  <data name="Settings_NotRestartedMessage" xml:space="preserve"><value>Vyron is still running without administrator rights.</value></data>
+  <data name="Settings_RestoreDefaultsConfirmTitle" xml:space="preserve"><value>Restore default settings?</value></data>
+  <data name="Settings_RestoreDefaultsConfirmMessage" xml:space="preserve"><value>All preferences return to their defaults, including Manual mode with automation off. Your active model, application rules and history are kept.</value></data>
+  <data name="Settings_RestoreDefaultsConfirmButton" xml:space="preserve"><value>Restore defaults</value></data>
+  <data name="Settings_DefaultsRestoredTitle" xml:space="preserve"><value>Defaults restored</value></data>
+  <data name="Settings_DefaultsRestoredRestartMessage" xml:space="preserve"><value>The inference device change takes effect the next time Vyron starts.</value></data>
+  <data name="Settings_DefaultsRestoredMessage" xml:space="preserve"><value>Settings were reset to their defaults.</value></data>
+  <data name="Rules_InvalidEntryTitle" xml:space="preserve"><value>Invalid entry</value></data>
+  <data name="Rules_InvalidEntryMessage" xml:space="preserve"><value>Enter an executable name or full path.</value></data>
+  <data name="Settings_RestartRequiredTitle" xml:space="preserve"><value>Restart required</value></data>
+  <data name="Settings_RestartRequiredMessage" xml:space="preserve"><value>The CPU/GPU inference preference takes effect the next time Vyron starts.</value></data>
+  <data name="Settings_SaveFailedTitle" xml:space="preserve"><value>Settings not saved</value></data>
+</root>

@@ -1,0 +1,762 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Common_Cancel" xml:space="preserve"><value>Annuler</value></data>
+  <data name="Common_Close" xml:space="preserve"><value>Fermer</value></data>
+  <data name="Common_OK" xml:space="preserve"><value>OK</value></data>
+  <data name="Common_Retry" xml:space="preserve"><value>Réessayer</value></data>
+  <data name="Common_On" xml:space="preserve"><value>Activé</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>Désactivé</value></data>
+  <data name="Settings_CheckUpdatesButton.Content" xml:space="preserve"><value>Rechercher des mises à jour</value></data>
+  <data name="Settings_GitHubButton.Content" xml:space="preserve"><value>Vyron sur GitHub</value></data>
+  <data name="Settings_UpdateAvailableTitle" xml:space="preserve"><value>Mise à jour disponible</value></data>
+  <data name="Settings_UpdateAvailableMessage" xml:space="preserve"><value>Vyron {0} est disponible. Vous avez la version {1}. Ouvrir la page de téléchargement ? Vos paramètres, votre historique et vos modèles d'IA sont conservés lors de l'installation de la mise à jour.</value></data>
+  <data name="Settings_UpdateOpenReleaseButton" xml:space="preserve"><value>Ouvrir la page de téléchargement</value></data>
+  <data name="Settings_UpToDateTitle" xml:space="preserve"><value>Vyron est à jour</value></data>
+  <data name="Settings_UpToDateMessage" xml:space="preserve"><value>Vyron {0} est la dernière version.</value></data>
+  <data name="Settings_UpdateCheckFailedTitle" xml:space="preserve"><value>Impossible de rechercher les mises à jour</value></data>
+  <data name="Settings_UpdateCheckFailedMessage" xml:space="preserve"><value>GitHub est inaccessible. Vérifiez votre connexion Internet, puis réessayez.</value></data>
+  <data name="Language_System" xml:space="preserve"><value>Utiliser la langue d'affichage de Windows</value></data>
+  <data name="Tray_Tooltip" xml:space="preserve"><value>Vyron</value></data>
+  <data name="Tray_Open" xml:space="preserve"><value>Ouvrir Vyron</value></data>
+  <data name="Tray_StopAutomation" xml:space="preserve"><value>Arrêter l'optimisation automatique</value></data>
+  <data name="Tray_Exit" xml:space="preserve"><value>Quitter Vyron</value></data>
+  <data name="Tray_StillRunningTitle" xml:space="preserve"><value>Vyron est toujours en cours d'exécution</value></data>
+  <data name="Tray_StillRunningMessage" xml:space="preserve"><value>L'optimisation automatique se poursuit en arrière-plan. Cliquez sur l'icône Vyron pour l'ouvrir, ou cliquez dessus avec le bouton droit pour quitter.</value></data>
+  <data name="Tray_AutomationStoppedTitle" xml:space="preserve"><value>Automatisation arrêtée</value></data>
+  <data name="Tray_AutomationStoppedMessage" xml:space="preserve"><value>L'optimisation automatique est désactivée jusqu'à ce que vous la réactiviez dans Paramètres.</value></data>
+  <data name="Tray_AutomationRanTitle" xml:space="preserve"><value>Optimisation automatique</value></data>
+  <data name="Tray_AutomationRanMessage" xml:space="preserve"><value>{0} application(s) inactive(s) fermée(s). Les détails figurent dans Historique d'optimisation.</value></data>
+  <data name="Shell_AdminBadge.Text" xml:space="preserve"><value>Administrateur</value></data>
+  <data name="Shell_AutomationBadge.Text" xml:space="preserve"><value>Optimisation automatique activée</value></data>
+  <data name="Shell_NavDashboard.Content" xml:space="preserve"><value>Tableau de bord</value></data>
+  <data name="Shell_NavScan.Content" xml:space="preserve"><value>Analyse du système</value></data>
+  <data name="Shell_NavProcesses.Content" xml:space="preserve"><value>Processus</value></data>
+  <data name="Shell_NavStartup.Content" xml:space="preserve"><value>Applications de démarrage</value></data>
+  <data name="Shell_NavServices.Content" xml:space="preserve"><value>Services</value></data>
+  <data name="Shell_NavAssistant.Content" xml:space="preserve"><value>Assistant IA</value></data>
+  <data name="Shell_NavHistory.Content" xml:space="preserve"><value>Historique d'optimisation</value></data>
+  <data name="Shell_NavModels.Content" xml:space="preserve"><value>Gestionnaire de modèles IA</value></data>
+  <data name="Shell_NavEmergencyStop.Content" xml:space="preserve"><value>Arrêt d'urgence de l'automatisation</value></data>
+  <data name="Shell_NavEmergencyStop.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Arrête et désactive immédiatement l'optimisation automatique</value></data>
+  <data name="Shell_StatusStarting" xml:space="preserve"><value>Démarrage de Vyron...</value></data>
+  <data name="Shell_StatusOpeningDatabase" xml:space="preserve"><value>Ouverture de la base de données locale...</value></data>
+  <data name="Shell_DatabaseUnavailableTitle" xml:space="preserve"><value>Base de données locale indisponible</value></data>
+  <data name="Shell_DatabaseUnavailableMessage" xml:space="preserve"><value>Impossible d'enregistrer les paramètres et l'historique pendant cette session : {0}</value></data>
+  <data name="Shell_DatabaseRepairedTitle" xml:space="preserve"><value>Base de données réparée</value></data>
+  <data name="Shell_DatabaseRepairedMessage" xml:space="preserve"><value>La base de données locale était endommagée et a été recréée. Le fichier endommagé a été conservé sous le nom {0}.</value></data>
+  <data name="Shell_StatusLoadingSettings" xml:space="preserve"><value>Chargement des paramètres...</value></data>
+  <data name="Shell_StartupProblemTitle" xml:space="preserve"><value>Problème au démarrage</value></data>
+  <data name="Shell_AutomationStoppedTitle" xml:space="preserve"><value>Automatisation arrêtée</value></data>
+  <data name="Shell_AutomationStoppedMessage" xml:space="preserve"><value>L'optimisation automatique a été arrêtée et restera désactivée jusqu'à ce que vous la réactiviez dans Paramètres.</value></data>
+  <data name="App_UnhandledErrorTitle" xml:space="preserve"><value>Un problème est survenu</value></data>
+  <data name="Dashboard_Title.Text" xml:space="preserve"><value>Tableau de bord</value></data>
+  <data name="Dashboard_Subtitle.Text" xml:space="preserve"><value>Vue en direct de ce PC. Chaque valeur est mesurée sur cet appareil ; rien ne quitte votre ordinateur.</value></data>
+  <data name="Dashboard_LoadAlert.Title" xml:space="preserve"><value>Charge élevée prolongée</value></data>
+  <data name="Dashboard_LoadAlertViewProcesses.Content" xml:space="preserve"><value>Afficher les processus</value></data>
+  <data name="Dashboard_CpuLabel.Text" xml:space="preserve"><value>Utilisation du CPU</value></data>
+  <data name="Dashboard_MemoryLabel.Text" xml:space="preserve"><value>Mémoire utilisée</value></data>
+  <data name="Dashboard_DiskLabel.Text" xml:space="preserve"><value>Temps d'activité du disque</value></data>
+  <data name="Dashboard_ProcessesLabel.Text" xml:space="preserve"><value>Processus en cours</value></data>
+  <data name="Dashboard_UptimeLabel.Text" xml:space="preserve"><value>Temps de fonctionnement :</value></data>
+  <data name="Dashboard_AiHealthHeader.Text" xml:space="preserve"><value>Analyse de l'état par IA</value></data>
+  <data name="Dashboard_OpportunitiesLabel.Text" xml:space="preserve"><value>Possibilités d'optimisation</value></data>
+  <data name="Dashboard_SavingsLabel.Text" xml:space="preserve"><value>Mémoire des applications à examiner sans risque</value></data>
+  <data name="Dashboard_HighResourceLabel.Text" xml:space="preserve"><value>Processus gourmands en ressources</value></data>
+  <data name="Dashboard_SecurityLabel.Text" xml:space="preserve"><value>Sécurité et protection</value></data>
+  <data name="Dashboard_LastAnalysisLabel.Text" xml:space="preserve"><value>Dernière analyse :</value></data>
+  <data name="Dashboard_QuickActionsHeader.Text" xml:space="preserve"><value>Actions rapides</value></data>
+  <data name="Dashboard_ScanSystemButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Analyser le système</value></data>
+  <data name="Dashboard_ScanSystemText.Text" xml:space="preserve"><value>Analyser le système</value></data>
+  <data name="Dashboard_AnalyzeAiButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Analyser avec l'IA</value></data>
+  <data name="Dashboard_AnalyzeAiText.Text" xml:space="preserve"><value>Analyser avec l'IA</value></data>
+  <data name="Dashboard_OptimizeSelectedButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Optimiser la sélection</value></data>
+  <data name="Dashboard_OptimizeSelectedText.Text" xml:space="preserve"><value>Optimiser la sélection</value></data>
+  <data name="Dashboard_ViewProcessListButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Afficher la liste des processus</value></data>
+  <data name="Dashboard_ViewProcessListText.Text" xml:space="preserve"><value>Afficher la liste des processus</value></data>
+  <data name="Dashboard_OptimizeSelectedHint.Text" xml:space="preserve"><value>« Optimiser la sélection » demande une confirmation et n'inclut que les processus classés « À examiner sans risque ».</value></data>
+  <data name="Dashboard_PerformanceHeader.Text" xml:space="preserve"><value>Performances au fil du temps</value></data>
+  <data name="Dashboard_CpuChartLabel.Text" xml:space="preserve"><value>Utilisation du CPU (%)</value></data>
+  <data name="Dashboard_MemoryChartLabel.Text" xml:space="preserve"><value>Utilisation de la mémoire (%)</value></data>
+  <data name="Dashboard_DiskChartLabel.Text" xml:space="preserve"><value>Temps d'activité du disque (%)</value></data>
+  <data name="Dashboard_ChartsNote.Text" xml:space="preserve"><value>Les graphiques affichent les derniers échantillons tant que cette page est ouverte. L'échantillonnage s'interrompt lorsque Vyron est réduit.</value></data>
+  <data name="Dashboard_NoAnalysisTitle" xml:space="preserve"><value>Aucune analyse pour l'instant</value></data>
+  <data name="Dashboard_NoAnalysisDetail" xml:space="preserve"><value>Lancez une analyse du système pour obtenir une évaluation de l'optimisation.</value></data>
+  <data name="Dashboard_LastAnalysisNever" xml:space="preserve"><value>Jamais</value></data>
+  <data name="Dashboard_BackgroundCount" xml:space="preserve"><value>{0:N0} sans fenêtre visible</value></data>
+  <data name="Dashboard_CpuDetail" xml:space="preserve"><value>{0} processeurs logiques · {1:N0} threads</value></data>
+  <data name="Dashboard_MemoryValue" xml:space="preserve"><value>{0} sur {1}</value></data>
+  <data name="Dashboard_MemoryDetail" xml:space="preserve"><value>{0} disponible · {1} de cache de fichiers (récupérable)</value></data>
+  <data name="Dashboard_DiskDetail" xml:space="preserve"><value>Lecture {0} · Écriture {1}</value></data>
+  <data name="Dashboard_DiskNotAvailable" xml:space="preserve"><value>N/D</value></data>
+  <data name="Dashboard_DiskUnavailable" xml:space="preserve"><value>Compteurs de disque indisponibles</value></data>
+  <data name="Dashboard_CpuChartCaption" xml:space="preserve"><value>Pic {0} · moyenne {1}</value></data>
+  <data name="Dashboard_PeakCaption" xml:space="preserve"><value>Pic {0}</value></data>
+  <data name="Dashboard_OpportunitiesNone" xml:space="preserve"><value>Aucune trouvée</value></data>
+  <data name="Dashboard_OpportunityCount_One" xml:space="preserve"><value>{0} application</value></data>
+  <data name="Dashboard_OpportunityCount_Other" xml:space="preserve"><value>{0} applications</value></data>
+  <data name="Dashboard_SavingsValue" xml:space="preserve"><value>Elles utilisent {0}</value></data>
+  <data name="Dashboard_HighResourceNone" xml:space="preserve"><value>Aucun au-dessus de vos seuils</value></data>
+  <data name="Dashboard_HighResourceValue" xml:space="preserve"><value>{0} (le plus gourmand : {1}, {2})</value></data>
+  <data name="Dashboard_UnverifiedProcesses_One" xml:space="preserve"><value>{0} processus dont l'identité n'est pas vérifiée</value></data>
+  <data name="Dashboard_UnverifiedProcesses_Other" xml:space="preserve"><value>{0} processus dont l'identité n'est pas vérifiée</value></data>
+  <data name="Dashboard_NoWarningsRestricted" xml:space="preserve"><value>Aucun avertissement de sécurité · {0} processus système ont des détails limités sans droits d'administrateur</value></data>
+  <data name="Dashboard_NoWarnings" xml:space="preserve"><value>Aucun avertissement de sécurité</value></data>
+  <data name="Dashboard_AssessSecurityTitle" xml:space="preserve"><value>Examiner les avertissements de sécurité</value></data>
+  <data name="Dashboard_AssessSecurityDetail" xml:space="preserve"><value>Certains processus ressemblent à des applications système ou connues, mais leur identité n'a pas pu être vérifiée. Examinez-les dans la page Processus.</value></data>
+  <data name="Dashboard_AssessMemoryTitle" xml:space="preserve"><value>Forte sollicitation de la mémoire</value></data>
+  <data name="Dashboard_AssessMemoryDetail" xml:space="preserve"><value>{0} de la mémoire est utilisée. Fermer les applications inutilisées peut aider.</value></data>
+  <data name="Dashboard_AssessCpuTitle" xml:space="preserve"><value>Charge CPU élevée</value></data>
+  <data name="Dashboard_AssessCpuDetail" xml:space="preserve"><value>L'utilisation du CPU était de {0} lors de la dernière analyse.</value></data>
+  <data name="Dashboard_AssessOpportunitiesTitle" xml:space="preserve"><value>Possibilités d'optimisation détectées</value></data>
+  <data name="Dashboard_AssessOpportunitiesDetail_One" xml:space="preserve"><value>{0} application en arrière-plan semble inactive et peut être examinée sans risque.</value></data>
+  <data name="Dashboard_AssessOpportunitiesDetail_Other" xml:space="preserve"><value>{0} applications en arrière-plan semblent inactives et peuvent être examinées sans risque.</value></data>
+  <data name="Dashboard_AssessHealthyTitle" xml:space="preserve"><value>Le système semble en bon état</value></data>
+  <data name="Dashboard_AssessHealthyDetail" xml:space="preserve"><value>Aucune application inactive en arrière-plan pouvant être fermée sans risque n'a été trouvée.</value></data>
+  <data name="Dashboard_LastAnalysisWithAi" xml:space="preserve"><value>{0:t} · règles + IA locale</value></data>
+  <data name="Dashboard_LastAnalysisRules" xml:space="preserve"><value>{0:t} · règles de sécurité</value></data>
+  <data name="Dashboard_AiNotInstalled" xml:space="preserve"><value>Aucun modèle d'IA local installé — l'analyse utilise des règles de sécurité déterministes.</value></data>
+  <data name="Dashboard_AiReadyLoaded" xml:space="preserve"><value>IA locale prête ({0}) · chargée</value></data>
+  <data name="Dashboard_AiReadyOnDemand" xml:space="preserve"><value>IA locale prête ({0}) · chargement à la demande</value></data>
+  <data name="Scan_Title.Text" xml:space="preserve"><value>Analyse du système</value></data>
+  <data name="Scan_Subtitle.Text" xml:space="preserve"><value>Collecte les processus, l'utilisation des ressources, les entrées de démarrage et les services, puis applique le moteur de sécurité et (éventuellement) l'IA locale. Une analyse ne modifie jamais rien.</value></data>
+  <data name="Scan_UseAiToggle.Header" xml:space="preserve"><value>Utiliser le modèle d'IA local</value></data>
+  <data name="Scan_UseAiToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Utiliser le modèle d'IA local</value></data>
+  <data name="Scan_UseAiToggle.OnContent" xml:space="preserve"><value>Activé</value></data>
+  <data name="Scan_UseAiToggle.OffContent" xml:space="preserve"><value>Désactivé</value></data>
+  <data name="Scan_StartButton.Content" xml:space="preserve"><value>Lancer l'analyse</value></data>
+  <data name="Scan_CancelButton.Content" xml:space="preserve"><value>Annuler</value></data>
+  <data name="Scan_FailedInfoBar.Title" xml:space="preserve"><value>Échec de l'analyse</value></data>
+  <data name="Scan_AiInfoBar.Title" xml:space="preserve"><value>IA locale</value></data>
+  <data name="Scan_SafeBadge.Text" xml:space="preserve"><value>À examiner sans risque</value></data>
+  <data name="Scan_SafeDescription.Text" xml:space="preserve"><value>Applications facultatives inactives que vous pouvez choisir de fermer.</value></data>
+  <data name="Scan_AttentionBadge.Text" xml:space="preserve"><value>Attention requise</value></data>
+  <data name="Scan_AttentionDescription.Text" xml:space="preserve"><value>Inconnus, occupés ou potentiellement perturbateurs. Examinez-les avant d'agir.</value></data>
+  <data name="Scan_ProtectedBadge.Text" xml:space="preserve"><value>Protégé</value></data>
+  <data name="Scan_ProtectedDescription.Text" xml:space="preserve"><value>Windows, sécurité, services et applications que vous utilisez. Jamais fermés.</value></data>
+  <data name="Scan_ReviewProcessesButton.Content" xml:space="preserve"><value>Examiner les processus</value></data>
+  <data name="Scan_ReviewStartupButton.Content" xml:space="preserve"><value>Examiner les applications de démarrage</value></data>
+  <data name="Scan_FindingsHeader.Text" xml:space="preserve"><value>Résultats</value></data>
+  <data name="Scan_TopMemoryHeader.Text" xml:space="preserve"><value>Plus forte utilisation de la mémoire</value></data>
+  <data name="Scan_TopCpuHeader.Text" xml:space="preserve"><value>Plus forte utilisation du CPU (pendant l'analyse)</value></data>
+  <data name="Scan_StageReady" xml:space="preserve"><value>Prêt pour l'analyse</value></data>
+  <data name="Scan_AiAvailable" xml:space="preserve"><value>Le modèle d'IA local expliquera et affinera les recommandations. Cela peut prendre une minute sur CPU.</value></data>
+  <data name="Scan_AiUnavailable" xml:space="preserve"><value>Aucun modèle d'IA local n'est installé. L'analyse utilise uniquement des règles de sécurité déterministes.</value></data>
+  <data name="Scan_StageStartup" xml:space="preserve"><value>Analyse des applications de démarrage</value></data>
+  <data name="Scan_StageServices" xml:space="preserve"><value>Examen des services Windows</value></data>
+  <data name="Scan_StageComplete" xml:space="preserve"><value>Analyse terminée</value></data>
+  <data name="Scan_StageCancelled" xml:space="preserve"><value>Analyse annulée</value></data>
+  <data name="Scan_ErrorMessage" xml:space="preserve"><value>Impossible de terminer l'analyse : {0}</value></data>
+  <data name="Scan_StageFailed" xml:space="preserve"><value>Échec de l'analyse</value></data>
+  <data name="Scan_ProcessSummary" xml:space="preserve"><value>{0:N0} processus · {1:N0} sans fenêtre visible</value></data>
+  <data name="Scan_ResultMetaRules" xml:space="preserve"><value>Terminée à {0:t} en {1:0.0} s · règles de sécurité déterministes</value></data>
+  <data name="Scan_ResultMetaAi" xml:space="preserve"><value>Terminée à {0:t} en {1:0.0} s · l'IA locale a évalué {2} application(s)</value></data>
+  <data name="Scan_ResultMetaAiRejected" xml:space="preserve"><value>Terminée à {0:t} en {1:0.0} s · l'IA locale a évalué {2} application(s), {3} réponse(s) de l'IA rejetée(s) par la validation</value></data>
+  <data name="Scan_StartupUnreadable" xml:space="preserve"><value>Impossible de lire les entrées de démarrage.</value></data>
+  <data name="Scan_StartupSummary" xml:space="preserve"><value>{0} applications de démarrage activées ({1} désactivées) · {2} tâches planifiées tierces s'exécutent à la connexion ou au démarrage</value></data>
+  <data name="Scan_ServicesUnreadable" xml:space="preserve"><value>Impossible de lire les services.</value></data>
+  <data name="Scan_ServiceSummary" xml:space="preserve"><value>{0} services en cours d'exécution · {1} services tiers démarrent automatiquement</value></data>
+  <data name="Scan_FindingSafeTitle" xml:space="preserve"><value>{0} peut être examiné sans risque ({1})</value></data>
+  <data name="Scan_FindingUnverifiedTitle" xml:space="preserve"><value>Impossible de vérifier {0}</value></data>
+  <data name="Scan_FindingHeavyTitle" xml:space="preserve"><value>{0} utilise {1} et {2} du CPU</value></data>
+  <data name="Scan_FindingLimitedTitle" xml:space="preserve"><value>Détails limités pour certains processus système</value></data>
+  <data name="Scan_FindingLimitedDetail" xml:space="preserve"><value>{0} processus s'exécutent avec des privilèges élevés. Ils sont protégés automatiquement ; redémarrez Vyron en tant qu'administrateur pour obtenir tous les détails.</value></data>
+  <data name="Scan_FindingNoneTitle" xml:space="preserve"><value>Aucune possibilité d'optimisation</value></data>
+  <data name="Scan_FindingNoneDetail" xml:space="preserve"><value>Aucun élément en arrière-plan ne semble à la fois inactif et pouvoir être fermé sans risque.</value></data>
+  <data name="Processes_Title.Text" xml:space="preserve"><value>Processus</value></data>
+  <data name="Processes_SearchBox.PlaceholderText" xml:space="preserve"><value>Rechercher par nom, éditeur, description ou PID</value></data>
+  <data name="Processes_FilterBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Filtrer les processus</value></data>
+  <data name="Processes_FilterAll.Content" xml:space="preserve"><value>Toutes les classifications</value></data>
+  <data name="Processes_FilterSafe.Content" xml:space="preserve"><value>À examiner sans risque</value></data>
+  <data name="Processes_FilterAttention.Content" xml:space="preserve"><value>Attention requise</value></data>
+  <data name="Processes_FilterProtected.Content" xml:space="preserve"><value>Protégé</value></data>
+  <data name="Processes_BackgroundOnly.Content" xml:space="preserve"><value>Arrière-plan uniquement</value></data>
+  <data name="Processes_RefreshButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Analyser à nouveau les processus</value></data>
+  <data name="Processes_RefreshButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Actualiser</value></data>
+  <data name="Processes_SelectRecommendedButton.Content" xml:space="preserve"><value>Sélectionner les recommandés</value></data>
+  <data name="Processes_SelectRecommendedButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Cocher tous les processus classés « À examiner sans risque » (risque faible uniquement en mode Assisté)</value></data>
+  <data name="Processes_ClearButton.Content" xml:space="preserve"><value>Effacer</value></data>
+  <data name="Processes_OptimizeSelectedButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Optimiser la sélection</value></data>
+  <data name="Processes_OptimizeSelectedCount" xml:space="preserve"><value>Optimiser la sélection ({0})</value></data>
+  <data name="Processes_ColumnName.Content" xml:space="preserve"><value>Nom</value></data>
+  <data name="Processes_ColumnPid.Content" xml:space="preserve"><value>PID</value></data>
+  <data name="Processes_ColumnCpu.Content" xml:space="preserve"><value>CPU</value></data>
+  <data name="Processes_ColumnMemory.Content" xml:space="preserve"><value>Mémoire</value></data>
+  <data name="Processes_ColumnPublisher.Content" xml:space="preserve"><value>Éditeur</value></data>
+  <data name="Processes_ColumnType.Content" xml:space="preserve"><value>Type</value></data>
+  <data name="Processes_ColumnClassification.Content" xml:space="preserve"><value>Classification IA</value></data>
+  <data name="Processes_ColumnRisk.Content" xml:space="preserve"><value>Risque</value></data>
+  <data name="Processes_ColumnAction.Content" xml:space="preserve"><value>Action</value></data>
+  <data name="Processes_BadgeSafe.Text" xml:space="preserve"><value>À examiner sans risque</value></data>
+  <data name="Processes_BadgeAttention.Text" xml:space="preserve"><value>Attention requise</value></data>
+  <data name="Processes_BadgeProtected.Text" xml:space="preserve"><value>Protégé</value></data>
+  <data name="Processes_NoSelection.Text" xml:space="preserve"><value>Sélectionnez un processus pour afficher ses détails, son évaluation de sécurité et l'explication de l'IA.</value></data>
+  <data name="Processes_AssessmentHeading.Text" xml:space="preserve"><value>Évaluation</value></data>
+  <data name="Processes_RiskLabel.Text" xml:space="preserve"><value>Risque :</value></data>
+  <data name="Processes_PurposeLabel.Text" xml:space="preserve"><value>Rôle :</value></data>
+  <data name="Processes_AiHeading.Text" xml:space="preserve"><value>Explication de l'IA</value></data>
+  <data name="Processes_ExplainButton.Content" xml:space="preserve"><value>Expliquer avec l'IA locale</value></data>
+  <data name="Processes_CancelExplainButton.Content" xml:space="preserve"><value>Annuler</value></data>
+  <data name="Processes_AiDisclaimer.Text" xml:space="preserve"><value>Les suggestions de l'IA sont indicatives et validées par le moteur de sécurité. L'IA ne peut jamais fermer un processus.</value></data>
+  <data name="Processes_DetailsHeading.Text" xml:space="preserve"><value>Détails</value></data>
+  <data name="Processes_PidLabel.Text" xml:space="preserve"><value>PID :</value></data>
+  <data name="Processes_PathLabel.Text" xml:space="preserve"><value>Chemin :</value></data>
+  <data name="Processes_PublisherLabel.Text" xml:space="preserve"><value>Éditeur :</value></data>
+  <data name="Processes_SignatureLabel.Text" xml:space="preserve"><value>Signature :</value></data>
+  <data name="Processes_ResourcesLabel.Text" xml:space="preserve"><value>Ressources :</value></data>
+  <data name="Processes_WindowLabel.Text" xml:space="preserve"><value>Fenêtre :</value></data>
+  <data name="Processes_StartedLabel.Text" xml:space="preserve"><value>Démarrage :</value></data>
+  <data name="Processes_ParentLabel.Text" xml:space="preserve"><value>Parent :</value></data>
+  <data name="Processes_ServicesLabel.Text" xml:space="preserve"><value>Services :</value></data>
+  <data name="Processes_SessionLabel.Text" xml:space="preserve"><value>Session :</value></data>
+  <data name="Processes_EndProcessButton.Content" xml:space="preserve"><value>Terminer le processus...</value></data>
+  <data name="Processes_ProtectButton.Content" xml:space="preserve"><value>Toujours protéger</value></data>
+  <data name="Processes_ExcludeButton.Content" xml:space="preserve"><value>Exclure</value></data>
+  <data name="Processes_ExcludeButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Exclure des recommandations et de l'optimisation automatique</value></data>
+  <data name="Processes_OpenLocationButton.Content" xml:space="preserve"><value>Ouvrir l'emplacement</value></data>
+  <data name="Processes_StatusScanning" xml:space="preserve"><value>Analyse des processus...</value></data>
+  <data name="Processes_StatusRefreshFailed" xml:space="preserve"><value>Échec de l'actualisation : {0}</value></data>
+  <data name="Processes_NothingSelectedTitle" xml:space="preserve"><value>Aucune sélection</value></data>
+  <data name="Processes_NothingSelectedMessage" xml:space="preserve"><value>Cochez les processus à fermer ou utilisez « Sélectionner les recommandés ».</value></data>
+  <data name="Processes_AiNotInstalledTitle" xml:space="preserve"><value>IA locale non installée</value></data>
+  <data name="Processes_AiNotInstalledMessage" xml:space="preserve"><value>Téléchargez un modèle dans Gestionnaire de modèles IA pour obtenir des explications de l'IA. En attendant, les résultats basés sur des règles sont affichés.</value></data>
+  <data name="Processes_NoAiExplanationTitle" xml:space="preserve"><value>Aucune explication de l'IA</value></data>
+  <data name="Processes_NoAiExplanationMessage" xml:space="preserve"><value>La réponse de l'IA n'a pas passé la validation ; elle a donc été ignorée.</value></data>
+  <data name="Processes_AiFailedTitle" xml:space="preserve"><value>Échec de l'explication de l'IA</value></data>
+  <data name="Processes_RuleNotAddedTitle" xml:space="preserve"><value>Règle non ajoutée</value></data>
+  <data name="Processes_RuleNotAddedMessage" xml:space="preserve"><value>Impossible d'ajouter cette application.</value></data>
+  <data name="Processes_AppProtectedTitle" xml:space="preserve"><value>Application protégée</value></data>
+  <data name="Processes_AppProtectedMessage" xml:space="preserve"><value>{0} sera protégé contre la fermeture. Vous pouvez gérer cela dans Paramètres.</value></data>
+  <data name="Processes_AppExcludedTitle" xml:space="preserve"><value>Application exclue</value></data>
+  <data name="Processes_AppExcludedMessage" xml:space="preserve"><value>{0} sera exclu des recommandations. Vous pouvez gérer cela dans Paramètres.</value></data>
+  <data name="Processes_Summary" xml:space="preserve"><value>{0:N0} processus · {1} à examiner sans risque · {2} nécessitent votre attention · {3} protégés · mis à jour à {4:T}</value></data>
+  <data name="Processes_PublisherUnknown" xml:space="preserve"><value>Inconnu</value></data>
+  <data name="Processes_SourceWithConfidence" xml:space="preserve"><value>{0} · confiance {1:P0}</value></data>
+  <data name="Processes_EligibleText" xml:space="preserve"><value>Peut être fermé après votre confirmation.</value></data>
+  <data name="Processes_NotEligibleText" xml:space="preserve"><value>Vyron ne fermera pas ce processus.</value></data>
+  <data name="Processes_AiSummary" xml:space="preserve"><value>{0} (confiance {1:P0}, risque {2}). Rôle : {3}. {4}</value></data>
+  <data name="Processes_PathUnavailable" xml:space="preserve"><value>Indisponible</value></data>
+  <data name="Processes_NoDescription" xml:space="preserve"><value>Aucune description</value></data>
+  <data name="Processes_StartedAgo" xml:space="preserve"><value>{0:g} (il y a {1})</value></data>
+  <data name="Processes_StartedUnknown" xml:space="preserve"><value>Inconnu</value></data>
+  <data name="Processes_ServicesNone" xml:space="preserve"><value>Aucun</value></data>
+  <data name="Processes_ParentWithPid" xml:space="preserve"><value>{0} (PID {1})</value></data>
+  <data name="Processes_ParentNotRunning" xml:space="preserve"><value>Arrêté</value></data>
+  <data name="Processes_WindowVisibleForeground" xml:space="preserve"><value>Visible (en cours d'utilisation)</value></data>
+  <data name="Processes_WindowVisible" xml:space="preserve"><value>Visible</value></data>
+  <data name="Processes_WindowPartOf" xml:space="preserve"><value>Aucune fenêtre · fait partie de {0}</value></data>
+  <data name="Processes_WindowNone" xml:space="preserve"><value>Aucune fenêtre visible</value></data>
+  <data name="Processes_ResourceDetail" xml:space="preserve"><value>Plage de travail {0} · mémoire privée {1} · E/S {2} · {3} threads</value></data>
+  <data name="Processes_Responding" xml:space="preserve"><value>Répond</value></data>
+  <data name="Processes_NotResponding" xml:space="preserve"><value>Ne répond pas</value></data>
+  <data name="Processes_SessionServices" xml:space="preserve"><value>Session des services (0)</value></data>
+  <data name="Processes_SessionNumber" xml:space="preserve"><value>Session {0}</value></data>
+  <data name="Processes_RowAccessibleName" xml:space="preserve"><value>{0} (PID {1}), {2}</value></data>
+  <data name="Optimize_NothingTitle" xml:space="preserve"><value>Rien à optimiser</value></data>
+  <data name="Optimize_NothingMessage" xml:space="preserve"><value>Aucun des processus sélectionnés ne peut être fermé sans risque. Vyron ne ferme jamais les processus protégés, les services ni les applications que vous utilisez.</value></data>
+  <data name="Optimize_ConfirmTitle_One" xml:space="preserve"><value>Fermer {0} processus d'application ?</value></data>
+  <data name="Optimize_ConfirmTitle_Other" xml:space="preserve"><value>Fermer {0} processus d'application ?</value></data>
+  <data name="Optimize_ConfirmButton" xml:space="preserve"><value>Fermer {0}</value></data>
+  <data name="Optimize_RunningTitle" xml:space="preserve"><value>Optimisation en cours</value></data>
+  <data name="Optimize_RunningMessage" xml:space="preserve"><value>Revalidation et fermeture des processus sélectionnés...</value></data>
+  <data name="Optimize_CompleteTitle" xml:space="preserve"><value>Optimisation terminée</value></data>
+  <data name="Optimize_CompleteMessage" xml:space="preserve"><value>{0} fermé(s), {1} en échec, {2} bloqué(s) par les contrôles de sécurité.</value></data>
+  <data name="Optimize_ReportTitle" xml:space="preserve"><value>Rapport d'optimisation</value></data>
+  <data name="Optimize_FailedTitle" xml:space="preserve"><value>Échec de l'optimisation</value></data>
+  <data name="Optimize_ConfirmIntro" xml:space="preserve"><value>Vyron revérifiera chaque processus juste avant de le fermer. Les données non enregistrées de ces processus peuvent être perdues. L'arrêt d'un processus est irréversible, mais vous pouvez relancer l'application à tout moment.</value></data>
+  <data name="Optimize_ConfirmItem" xml:space="preserve"><value>{0} (PID {1}) · {2} · {3} · risque {4}</value></data>
+  <data name="Optimize_ActiveWorkSignal" xml:space="preserve"><value>Actuellement : {0}</value></data>
+  <data name="Optimize_NotSigned" xml:space="preserve"><value>Pas de signature valide.</value></data>
+  <data name="Optimize_ConfirmMore" xml:space="preserve"><value>... et {0} autre(s).</value></data>
+  <data name="Optimize_ConfirmBlocked_One" xml:space="preserve"><value>{0} élément sélectionné est protégé ou non éligible et sera ignoré.</value></data>
+  <data name="Optimize_ConfirmBlocked_Other" xml:space="preserve"><value>{0} éléments sélectionnés sont protégés ou non éligibles et seront ignorés.</value></data>
+  <data name="Optimize_ReportMeasured" xml:space="preserve"><value>Mesure</value></data>
+  <data name="Optimize_ReportBefore" xml:space="preserve"><value>Avant</value></data>
+  <data name="Optimize_ReportAfter" xml:space="preserve"><value>Après</value></data>
+  <data name="Optimize_ReportMemory" xml:space="preserve"><value>Mémoire utilisée</value></data>
+  <data name="Optimize_ReportCpu" xml:space="preserve"><value>CPU</value></data>
+  <data name="Optimize_ReportDisk" xml:space="preserve"><value>Activité du disque</value></data>
+  <data name="Optimize_NotAvailable" xml:space="preserve"><value>N/D</value></data>
+  <data name="Optimize_ReportSummary" xml:space="preserve"><value>Actions : {0} · fermés : {1} · échecs : {2} · bloqués : {3}.</value></data>
+  <data name="Optimize_ReportMemoryHeld" xml:space="preserve"><value>Les processus fermés occupaient {0} de mémoire privée au moment de leur fermeture.</value></data>
+  <data name="Optimize_ReportDisclaimer" xml:space="preserve"><value>Les valeurs avant/après sont des mesures ponctuelles ; les autres activités du PC les influencent également.</value></data>
+  <data name="Optimize_ReportAction" xml:space="preserve"><value>{0} : {1} — {2}</value></data>
+  <data name="Format_DurationUnderSecond" xml:space="preserve"><value>&lt;1 s</value></data>
+  <data name="Format_DurationSeconds" xml:space="preserve"><value>{0} s</value></data>
+  <data name="Format_DurationMinutes" xml:space="preserve"><value>{0} min {1} s</value></data>
+  <data name="Format_DurationHours" xml:space="preserve"><value>{0} h {1} min</value></data>
+  <data name="Format_DurationDays" xml:space="preserve"><value>{0} j {1} h</value></data>
+  <data name="Format_ClassSafeToReview" xml:space="preserve"><value>À examiner sans risque</value></data>
+  <data name="Format_ClassRequiresAttention" xml:space="preserve"><value>Attention requise</value></data>
+  <data name="Format_ClassProtected" xml:space="preserve"><value>Protégé</value></data>
+  <data name="Format_RiskLow" xml:space="preserve"><value>Faible</value></data>
+  <data name="Format_RiskMedium" xml:space="preserve"><value>Moyen</value></data>
+  <data name="Format_RiskHigh" xml:space="preserve"><value>Élevé</value></data>
+  <data name="Format_RiskCritical" xml:space="preserve"><value>Critique</value></data>
+  <data name="Format_ActionReviewClosing" xml:space="preserve"><value>Envisager la fermeture</value></data>
+  <data name="Format_ActionMonitor" xml:space="preserve"><value>Surveiller</value></data>
+  <data name="Format_ActionInvestigate" xml:space="preserve"><value>Vérifier</value></data>
+  <data name="Format_ActionKeepRunning" xml:space="preserve"><value>Laisser actif</value></data>
+  <data name="Format_KindWindowsCore" xml:space="preserve"><value>Système Windows</value></data>
+  <data name="Format_KindWindowsComponent" xml:space="preserve"><value>Composant Windows</value></data>
+  <data name="Format_KindSecurity" xml:space="preserve"><value>Sécurité</value></data>
+  <data name="Format_KindService" xml:space="preserve"><value>Service</value></data>
+  <data name="Format_KindOpenApp" xml:space="preserve"><value>Application ouverte</value></data>
+  <data name="Format_KindBackgroundApp" xml:space="preserve"><value>Application en arrière-plan</value></data>
+  <data name="Format_KindUpdater" xml:space="preserve"><value>Programme de mise à jour</value></data>
+  <data name="Format_KindGameLauncher" xml:space="preserve"><value>Lanceur de jeux</value></data>
+  <data name="Format_KindCloudSync" xml:space="preserve"><value>Synchronisation cloud</value></data>
+  <data name="Format_KindCommunication" xml:space="preserve"><value>Communication</value></data>
+  <data name="Format_KindHardwareUtility" xml:space="preserve"><value>Utilitaire matériel</value></data>
+  <data name="Format_KindMedia" xml:space="preserve"><value>Multimédia</value></data>
+  <data name="Format_KindDeveloperTool" xml:space="preserve"><value>Outil de développement</value></data>
+  <data name="Format_KindUnknown" xml:space="preserve"><value>Inconnu</value></data>
+  <data name="Format_SourceSafetyRules" xml:space="preserve"><value>Règles de sécurité</value></data>
+  <data name="Format_SourceKnowledgeBase" xml:space="preserve"><value>Application connue</value></data>
+  <data name="Format_SourceLocalAi" xml:space="preserve"><value>IA locale (validée)</value></data>
+  <data name="Format_SourceHeuristics" xml:space="preserve"><value>Heuristique</value></data>
+  <data name="Format_SignedCatalogBy" xml:space="preserve"><value>Signé (catalogue) par {0}</value></data>
+  <data name="Format_SignedBy" xml:space="preserve"><value>Signé par {0}</value></data>
+  <data name="Format_SignatureNotSigned" xml:space="preserve"><value>Non signé</value></data>
+  <data name="Format_SignatureInvalid" xml:space="preserve"><value>Signature non valide</value></data>
+  <data name="Format_SignatureUnavailable" xml:space="preserve"><value>Vérification impossible</value></data>
+  <data name="Format_SignatureNotChecked" xml:space="preserve"><value>Non vérifié</value></data>
+  <data name="Format_OutcomeSucceeded" xml:space="preserve"><value>Réussi</value></data>
+  <data name="Format_OutcomeFailed" xml:space="preserve"><value>Échec</value></data>
+  <data name="Format_OutcomeRejected" xml:space="preserve"><value>Bloqué par les contrôles de sécurité</value></data>
+  <data name="Format_OutcomeSkipped" xml:space="preserve"><value>Ignoré</value></data>
+  <data name="Format_OutcomeCancelled" xml:space="preserve"><value>Annulé</value></data>
+  <data name="Startup_EntryToggle.OnContent" xml:space="preserve"><value>Activé</value></data>
+  <data name="Startup_EntryToggle.OffContent" xml:space="preserve"><value>Désactivé</value></data>
+  <data name="Startup_Title.Text" xml:space="preserve"><value>Applications de démarrage</value></data>
+  <data name="Startup_Subtitle.Text" xml:space="preserve"><value>Applications qui démarrent automatiquement lorsque vous vous connectez. Vyron ne modifie jamais automatiquement les entrées de démarrage. La désactivation d'une entrée utilise le même mécanisme que les Paramètres Windows et peut toujours être annulée.</value></data>
+  <data name="Startup_HideWindowsEntries.Content" xml:space="preserve"><value>Masquer les entrées Windows</value></data>
+  <data name="Startup_RefreshButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Analyser à nouveau les entrées de démarrage</value></data>
+  <data name="Startup_RefreshButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Actualiser</value></data>
+  <data name="Startup_MachineWideInfo.Title" xml:space="preserve"><value>Entrées à l'échelle de l'ordinateur</value></data>
+  <data name="Startup_MachineWideInfo.Message" xml:space="preserve"><value>La modification des entrées pour tous les utilisateurs nécessite des droits d'administrateur. Par défaut, Vyron s'exécute sans ces droits.</value></data>
+  <data name="Startup_RestartAsAdmin.Content" xml:space="preserve"><value>Redémarrer en tant qu'administrateur</value></data>
+  <data name="Startup_AppsHeader.Text" xml:space="preserve"><value>Applications de démarrage</value></data>
+  <data name="Startup_TasksHeader.Text" xml:space="preserve"><value>Tâches planifiées exécutées à la connexion ou au démarrage</value></data>
+  <data name="Startup_OpenTaskScheduler.Content" xml:space="preserve"><value>Ouvrir le Planificateur de tâches</value></data>
+  <data name="Startup_TasksNote.Text" xml:space="preserve"><value>Affichées à titre informatif uniquement. Les tâches planifiées se gèrent dans le Planificateur de tâches.</value></data>
+  <data name="Startup_RecentChangesHeader.Text" xml:space="preserve"><value>Modifications récentes</value></data>
+  <data name="Startup_RestoreButton.Content" xml:space="preserve"><value>Restaurer l'état précédent</value></data>
+  <data name="Startup_UnknownPublisher" xml:space="preserve"><value>Éditeur inconnu</value></data>
+  <data name="Startup_ExecutableNotFound" xml:space="preserve"><value>Exécutable introuvable</value></data>
+  <data name="Startup_ExecutableMissing" xml:space="preserve"><value>{0} (manquant)</value></data>
+  <data name="Startup_Kind_RegistryUser" xml:space="preserve"><value>Registre (vous)</value></data>
+  <data name="Startup_Kind_RegistryAllUsers" xml:space="preserve"><value>Registre (tous les utilisateurs)</value></data>
+  <data name="Startup_Kind_RunOnce" xml:space="preserve"><value>Exécution unique</value></data>
+  <data name="Startup_Kind_StartupFolderUser" xml:space="preserve"><value>Dossier Démarrage (vous)</value></data>
+  <data name="Startup_Kind_StartupFolderAllUsers" xml:space="preserve"><value>Dossier Démarrage (tous les utilisateurs)</value></data>
+  <data name="Startup_Kind_ScheduledTask" xml:space="preserve"><value>Tâche planifiée</value></data>
+  <data name="Startup_Status_Enabled" xml:space="preserve"><value>Activé</value></data>
+  <data name="Startup_Status_Disabled" xml:space="preserve"><value>Désactivé</value></data>
+  <data name="Startup_Status_DisabledSince" xml:space="preserve"><value>Désactivé depuis le {0:d}</value></data>
+  <data name="Startup_Impact_Running" xml:space="preserve"><value>En cours d'exécution · {0} de mémoire</value></data>
+  <data name="Startup_Impact_NotRunning" xml:space="preserve"><value>Pas en cours d'exécution</value></data>
+  <data name="Startup_ModifyHint" xml:space="preserve"><value>La désactivation conserve l'entrée pour qu'elle puisse être réactivée à tout moment.</value></data>
+  <data name="Startup_Change_Disabled" xml:space="preserve"><value>{0} désactivé</value></data>
+  <data name="Startup_Change_Enabled" xml:space="preserve"><value>{0} activé</value></data>
+  <data name="Startup_Change_Restored" xml:space="preserve"><value>Restauré le {0:g}</value></data>
+  <data name="Startup_ScanFailed" xml:space="preserve"><value>Impossible de lire les entrées de démarrage : {0}</value></data>
+  <data name="Startup_NotRestarted_Title" xml:space="preserve"><value>Non redémarré</value></data>
+  <data name="Startup_NotRestarted_Message" xml:space="preserve"><value>Vyron s'exécute toujours sans droits d'administrateur.</value></data>
+  <data name="Startup_Restored_Title" xml:space="preserve"><value>Entrée de démarrage restaurée</value></data>
+  <data name="Startup_RestoreFailed_Title" xml:space="preserve"><value>Échec de la restauration</value></data>
+  <data name="Startup_Summary" xml:space="preserve"><value>{0} activées · {1} désactivées · {2} tâches planifiées exécutées à la connexion ou au démarrage</value></data>
+  <data name="Services_Title.Text" xml:space="preserve"><value>Services</value></data>
+  <data name="Services_Subtitle.Text" xml:space="preserve"><value>Services Windows et leur rôle. Vyron classe les services de façon prudente et ne les arrête, ne les démarre ni ne les reconfigure jamais.</value></data>
+  <data name="Services_Search.PlaceholderText" xml:space="preserve"><value>Rechercher des services</value></data>
+  <data name="Services_Filter.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Filtrer les services</value></data>
+  <data name="Services_Filter_All.Content" xml:space="preserve"><value>Tous les services</value></data>
+  <data name="Services_Filter_Running.Content" xml:space="preserve"><value>En cours d'exécution</value></data>
+  <data name="Services_Filter_ThirdParty.Content" xml:space="preserve"><value>Tiers</value></data>
+  <data name="Services_Filter_ThirdPartyAuto.Content" xml:space="preserve"><value>Tiers, démarrage automatique</value></data>
+  <data name="Services_Filter_Critical.Content" xml:space="preserve"><value>Critiques et sécurité</value></data>
+  <data name="Services_RefreshButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Actualiser</value></data>
+  <data name="Services_RefreshButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Actualiser</value></data>
+  <data name="Services_OpenConsole.Content" xml:space="preserve"><value>Ouvrir la console Services</value></data>
+  <data name="Services_SelectPrompt.Text" xml:space="preserve"><value>Sélectionnez un service pour afficher sa description et les conseils de Vyron.</value></data>
+  <data name="Services_GuidanceHeader.Text" xml:space="preserve"><value>Conseils</value></data>
+  <data name="Services_Detail_NameLabel.Text" xml:space="preserve"><value>Nom du service :</value></data>
+  <data name="Services_Detail_CategoryLabel.Text" xml:space="preserve"><value>Catégorie :</value></data>
+  <data name="Services_Detail_StatusLabel.Text" xml:space="preserve"><value>État :</value></data>
+  <data name="Services_Detail_StartupTypeLabel.Text" xml:space="preserve"><value>Type de démarrage :</value></data>
+  <data name="Services_Detail_AccountLabel.Text" xml:space="preserve"><value>Compte :</value></data>
+  <data name="Services_Detail_PublisherLabel.Text" xml:space="preserve"><value>Éditeur :</value></data>
+  <data name="Services_Detail_BinaryLabel.Text" xml:space="preserve"><value>Exécutable :</value></data>
+  <data name="Services_State_Running" xml:space="preserve"><value>En cours d'exécution</value></data>
+  <data name="Services_State_Stopped" xml:space="preserve"><value>Arrêté</value></data>
+  <data name="Services_State_Paused" xml:space="preserve"><value>Suspendu</value></data>
+  <data name="Services_State_Starting" xml:space="preserve"><value>Démarrage en cours</value></data>
+  <data name="Services_State_Stopping" xml:space="preserve"><value>Arrêt en cours</value></data>
+  <data name="Services_StartMode_AutomaticDelayed" xml:space="preserve"><value>Automatique (début différé)</value></data>
+  <data name="Services_StartMode_Automatic" xml:space="preserve"><value>Automatique</value></data>
+  <data name="Services_StartMode_Manual" xml:space="preserve"><value>Manuel</value></data>
+  <data name="Services_StartMode_Disabled" xml:space="preserve"><value>Désactivé</value></data>
+  <data name="Services_StartMode_Boot" xml:space="preserve"><value>Démarrage</value></data>
+  <data name="Services_StartMode_System" xml:space="preserve"><value>Système</value></data>
+  <data name="Services_StartMode_Unknown" xml:space="preserve"><value>Inconnu</value></data>
+  <data name="Services_Category_Critical" xml:space="preserve"><value>Service Windows critique</value></data>
+  <data name="Services_Category_Security" xml:space="preserve"><value>Sécurité</value></data>
+  <data name="Services_Category_Windows" xml:space="preserve"><value>Windows</value></data>
+  <data name="Services_Category_ThirdParty" xml:space="preserve"><value>Tiers</value></data>
+  <data name="Services_Category_Unknown" xml:space="preserve"><value>Inconnu</value></data>
+  <data name="Services_Company_Unknown" xml:space="preserve"><value>Inconnu</value></data>
+  <data name="Services_NoDescription" xml:space="preserve"><value>Aucune description disponible.</value></data>
+  <data name="Services_BinaryNotAccessible" xml:space="preserve"><value>Inaccessible</value></data>
+  <data name="Services_Account_Unknown" xml:space="preserve"><value>Inconnu</value></data>
+  <data name="Services_Process_Pid" xml:space="preserve"><value>PID {0}</value></data>
+  <data name="Services_Process_PidShared" xml:space="preserve"><value>PID {0} (hôte partagé)</value></data>
+  <data name="Services_Process_NotRunning" xml:space="preserve"><value>Pas en cours d'exécution</value></data>
+  <data name="Services_Row_AutomationName" xml:space="preserve"><value>{0}, {1}, {2}</value></data>
+  <data name="Services_Summary" xml:space="preserve"><value>{0} services · {1} en cours d'exécution · {2} tiers en cours d'exécution</value></data>
+  <data name="Services_ScanFailed" xml:space="preserve"><value>Impossible de lire les services : {0}</value></data>
+  <data name="History_Title.Text" xml:space="preserve"><value>Historique d'optimisation</value></data>
+  <data name="History_Subtitle.Text" xml:space="preserve"><value>Chaque action effectuée par Vyron, avec les valeurs mesurées avant et après. Données stockées uniquement sur cet appareil.</value></data>
+  <data name="History_RefreshButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Actualiser</value></data>
+  <data name="History_RefreshButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Actualiser</value></data>
+  <data name="History_ClearButton.Content" xml:space="preserve"><value>Effacer l'historique</value></data>
+  <data name="History_EmptyInfo.Title" xml:space="preserve"><value>Aucun historique pour l'instant</value></data>
+  <data name="History_EmptyInfo.Message" xml:space="preserve"><value>Les optimisations, les modifications du démarrage et les analyses apparaîtront ici.</value></data>
+  <data name="History_ActionsHeader.Text" xml:space="preserve"><value>Actions</value></data>
+  <data name="History_NoReports.Text" xml:space="preserve"><value>Aucun processus n'a encore été arrêté.</value></data>
+  <data name="History_MeasurementsNote.Text" xml:space="preserve"><value>Mesures ponctuelles ; les autres activités du PC les influencent également.</value></data>
+  <data name="History_StartupChangesHeader.Text" xml:space="preserve"><value>Modifications du démarrage (restaurables)</value></data>
+  <data name="History_NoStartupChanges.Text" xml:space="preserve"><value>Aucune application de démarrage n'a encore été modifiée.</value></data>
+  <data name="History_RestoreButton.Content" xml:space="preserve"><value>Restaurer l'état précédent</value></data>
+  <data name="History_RecentScansHeader.Text" xml:space="preserve"><value>Analyses récentes</value></data>
+  <data name="History_Action_TitleWithPid" xml:space="preserve"><value>{0} (PID {1})</value></data>
+  <data name="History_ActionType_ClosedProcess" xml:space="preserve"><value>Processus fermé</value></data>
+  <data name="History_ActionType_DisabledStartup" xml:space="preserve"><value>Entrée de démarrage désactivée</value></data>
+  <data name="History_ActionType_EnabledStartup" xml:space="preserve"><value>Entrée de démarrage activée</value></data>
+  <data name="History_ActionType_RestoredStartup" xml:space="preserve"><value>Entrée de démarrage restaurée</value></data>
+  <data name="History_Reversible" xml:space="preserve"><value>Réversible</value></data>
+  <data name="History_NotReversible" xml:space="preserve"><value>Irréversible</value></data>
+  <data name="History_Report_SingleActionTitle" xml:space="preserve"><value>{0} : {1}</value></data>
+  <data name="History_Report_ProcessesClosed_One" xml:space="preserve"><value>Processus fermé : {1} sur {0}</value></data>
+  <data name="History_Report_ProcessesClosed_Other" xml:space="preserve"><value>Processus fermés : {1} sur {0}</value></data>
+  <data name="History_Report_Failed" xml:space="preserve"><value>{0} en échec</value></data>
+  <data name="History_Report_Blocked" xml:space="preserve"><value>{0} bloqué(s)</value></data>
+  <data name="History_Origin_Automatic" xml:space="preserve"><value>Automatique</value></data>
+  <data name="History_Origin_Assisted" xml:space="preserve"><value>Assisté</value></data>
+  <data name="History_Origin_Manual" xml:space="preserve"><value>Manuel</value></data>
+  <data name="History_Report_Memory" xml:space="preserve"><value>Mémoire utilisée : {0} → {1} ({2})</value></data>
+  <data name="History_Report_Cpu" xml:space="preserve"><value>CPU : {0} → {1}</value></data>
+  <data name="History_Report_Disk" xml:space="preserve"><value>Activité du disque : {0} → {1}</value></data>
+  <data name="History_Report_Held" xml:space="preserve"><value>Les processus fermés occupaient {0} de mémoire privée au moment de leur fermeture.</value></data>
+  <data name="History_Scan_Title" xml:space="preserve"><value>{0:g} · {1} processus</value></data>
+  <data name="History_Scan_Detail" xml:space="preserve"><value>{0} à examiner sans risque · {1} attention requise · {2} protégés · CPU {3} · mémoire {4} sur {5}</value></data>
+  <data name="History_Scan_DetailWithAi" xml:space="preserve"><value>{0} à examiner sans risque · {1} attention requise · {2} protégés · CPU {3} · mémoire {4} sur {5} · IA locale</value></data>
+  <data name="History_LoadFailed" xml:space="preserve"><value>Impossible de charger l'historique : {0}</value></data>
+  <data name="History_ClearConfirm_Title" xml:space="preserve"><value>Effacer l'historique ?</value></data>
+  <data name="History_ClearConfirm_Message" xml:space="preserve"><value>Cette action supprime les rapports d'optimisation, l'historique des analyses et les instantanés de performances. Les modifications du démarrage non restaurées sont conservées pour que vous puissiez encore les annuler.</value></data>
+  <data name="History_ClearConfirm_Button" xml:space="preserve"><value>Effacer</value></data>
+  <data name="History_Cleared_Title" xml:space="preserve"><value>Historique effacé</value></data>
+  <data name="History_Cleared_Message" xml:space="preserve"><value>L'historique des optimisations et des analyses a été supprimé de cet appareil.</value></data>
+  <data name="Assistant_Title.Text" xml:space="preserve"><value>Assistant IA</value></data>
+  <data name="Assistant_InstallModelButton.Content" xml:space="preserve"><value>Installer un modèle</value></data>
+  <data name="Assistant_NewConversationButton.Content" xml:space="preserve"><value>Nouvelle conversation</value></data>
+  <data name="Assistant_InputBox.PlaceholderText" xml:space="preserve"><value>Posez une question sur ce PC, par ex. « Puis-je fermer OneDrive sans risque ? »</value></data>
+  <data name="Assistant_InputBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Message à l'assistant</value></data>
+  <data name="Assistant_SendButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Envoyer</value></data>
+  <data name="Assistant_SendButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Envoyer</value></data>
+  <data name="Assistant_StopButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Arrêter</value></data>
+  <data name="Assistant_StopButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Arrêter</value></data>
+  <data name="Assistant_AuthorYou" xml:space="preserve"><value>Vous</value></data>
+  <data name="Assistant_Suggestion_Ram" xml:space="preserve"><value>Pourquoi mon ordinateur utilise-t-il autant de RAM ?</value></data>
+  <data name="Assistant_Suggestion_UnnecessaryApps" xml:space="preserve"><value>Quelles applications s'exécutent inutilement ?</value></data>
+  <data name="Assistant_Suggestion_Cpu" xml:space="preserve"><value>Qu'est-ce qui consomme le plus de CPU ?</value></data>
+  <data name="Assistant_Suggestion_Optimize" xml:space="preserve"><value>Que puis-je optimiser maintenant ?</value></data>
+  <data name="Assistant_Suggestion_Slower" xml:space="preserve"><value>Pourquoi mon PC devient-il plus lent ?</value></data>
+  <data name="Assistant_GreetingAi" xml:space="preserve"><value>Bonjour ! Je suis votre assistant local. Je réponds à partir des données en direct de ce PC, et tout reste sur votre appareil. Posez-moi des questions sur la mémoire, le CPU, les applications en arrière-plan ou un processus précis.</value></data>
+  <data name="Assistant_GreetingRuleBased" xml:space="preserve"><value>Bonjour ! Aucun modèle d'IA local n'est encore installé : je répondrai donc aux questions courantes grâce à une analyse basée sur des règles des données en direct de votre système. Installez un modèle dans Gestionnaire de modèles IA pour obtenir des réponses conversationnelles.</value></data>
+  <data name="Assistant_Stopped" xml:space="preserve"><value>(arrêté)</value></data>
+  <data name="Assistant_AnswerFailed" xml:space="preserve"><value>Désolé, je n'ai pas pu répondre : {0}</value></data>
+  <data name="Assistant_NoAnswer" xml:space="preserve"><value>Je n'ai pas de réponse basée sur les données système disponibles.</value></data>
+  <data name="Assistant_EngineLoading" xml:space="preserve"><value>Chargement du modèle local...</value></data>
+  <data name="Assistant_EngineGenerating" xml:space="preserve"><value>Génération en cours...</value></data>
+  <data name="Assistant_EngineLoaded" xml:space="preserve"><value>Modèle chargé ({0})</value></data>
+  <data name="Assistant_EngineError" xml:space="preserve"><value>Erreur du modèle : {0}</value></data>
+  <data name="Assistant_EngineIdle" xml:space="preserve"><value>Le modèle se charge à la première question et se décharge en cas d'inactivité</value></data>
+  <data name="Assistant_EngineRuleBased" xml:space="preserve"><value>Mode basé sur des règles (aucun modèle installé)</value></data>
+  <data name="Models_Title.Text" xml:space="preserve"><value>Gestionnaire de modèles IA</value></data>
+  <data name="Models_Subtitle.Text" xml:space="preserve"><value>Vyron exécute les modèles Qwen3 entièrement sur ce PC avec llama.cpp. Les modèles sont téléchargés depuis une source de confiance à version figée, vérifiés avec SHA-256 et soumis à un test de fonctionnement avant utilisation.</value></data>
+  <data name="Models_FolderLabel.Text" xml:space="preserve"><value>Dossier des modèles :</value></data>
+  <data name="Models_UnloadButton.Content" xml:space="preserve"><value>Décharger maintenant</value></data>
+  <data name="Models_OpenFolderButton.Content" xml:space="preserve"><value>Ouvrir le dossier</value></data>
+  <data name="Models_RefreshButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Actualiser</value></data>
+  <data name="Models_RefreshButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Actualiser</value></data>
+  <data name="Models_ManifestInfoBar.Title" xml:space="preserve"><value>Manifeste des modèles</value></data>
+  <data name="Models_RecommendedBadge.Text" xml:space="preserve"><value>Recommandé</value></data>
+  <data name="Models_ActiveBadge.Text" xml:space="preserve"><value>Actif</value></data>
+  <data name="Models_PauseButton.Content" xml:space="preserve"><value>Suspendre</value></data>
+  <data name="Models_UseButton.Content" xml:space="preserve"><value>Utiliser ce modèle</value></data>
+  <data name="Models_VerifyButton.Content" xml:space="preserve"><value>Vérifier l'intégrité</value></data>
+  <data name="Models_RemoveButton.Content" xml:space="preserve"><value>Supprimer</value></data>
+  <data name="Models_SourceLink.Content" xml:space="preserve"><value>Source</value></data>
+  <data name="Models_LicenseLink.Content" xml:space="preserve"><value>Licence</value></data>
+  <data name="Models_Details" xml:space="preserve"><value>{0} · {1} · téléchargement de {2}</value></data>
+  <data name="Models_DetailsWithParameters" xml:space="preserve"><value>{0} paramètres · {1} · {2} · téléchargement de {3}</value></data>
+  <data name="Models_Requirements" xml:space="preserve"><value>Nécessite {0} de RAM ({1} recommandés)</value></data>
+  <data name="Models_LicenseText" xml:space="preserve"><value>Licence : {0} · Source : {1}</value></data>
+  <data name="Models_State_Active" xml:space="preserve"><value>Actif</value></data>
+  <data name="Models_State_Ready" xml:space="preserve"><value>Installé et vérifié</value></data>
+  <data name="Models_State_Installed" xml:space="preserve"><value>Installé (test de fonctionnement en attente)</value></data>
+  <data name="Models_State_DownloadInterrupted" xml:space="preserve"><value>Téléchargement interrompu</value></data>
+  <data name="Models_State_Paused" xml:space="preserve"><value>Téléchargement suspendu</value></data>
+  <data name="Models_State_VerificationInterrupted" xml:space="preserve"><value>Vérification interrompue</value></data>
+  <data name="Models_State_Failed" xml:space="preserve"><value>Échec</value></data>
+  <data name="Models_State_Corrupt" xml:space="preserve"><value>Intervention nécessaire</value></data>
+  <data name="Models_State_NotInstalled" xml:space="preserve"><value>Non installé</value></data>
+  <data name="Models_ResumeDownload" xml:space="preserve"><value>Reprendre le téléchargement</value></data>
+  <data name="Models_RetryDownload" xml:space="preserve"><value>Relancer le téléchargement</value></data>
+  <data name="Models_Download" xml:space="preserve"><value>Télécharger</value></data>
+  <data name="Models_UpdateAvailable" xml:space="preserve"><value>Mise à jour disponible : version {0}</value></data>
+  <data name="Models_Progress_Downloaded" xml:space="preserve"><value>{0} sur {1} ({2:P0})</value></data>
+  <data name="Models_Progress_TimeLeft" xml:space="preserve"><value>Temps restant : {0}</value></data>
+  <data name="Models_Progress_Verifying" xml:space="preserve"><value>Vérification de la somme de contrôle SHA-256 ({0:P0})</value></data>
+  <data name="Models_Progress_HealthCheck" xml:space="preserve"><value>Initialisation du moteur d'IA local et test de fonctionnement</value></data>
+  <data name="Models_Progress_Ready" xml:space="preserve"><value>Prêt</value></data>
+  <data name="Models_Progress_Paused" xml:space="preserve"><value>Suspendu. Le téléchargement reprendra là où il s'est arrêté.</value></data>
+  <data name="Models_CardAccessibleName" xml:space="preserve"><value>{0}, {1}</value></data>
+  <data name="Models_LoadError" xml:space="preserve"><value>Impossible de charger les informations sur le modèle : {0}</value></data>
+  <data name="Models_DownloadAnywayTitle" xml:space="preserve"><value>Télécharger quand même ?</value></data>
+  <data name="Models_DownloadAnywayMessage" xml:space="preserve"><value>{0} Le modèle risque d'être lent ou de ne pas se charger.</value></data>
+  <data name="Models_ReadyTitle" xml:space="preserve"><value>Modèle prêt</value></data>
+  <data name="Models_ReadyMessage" xml:space="preserve"><value>{0} a été téléchargé, vérifié et a réussi son test de fonctionnement.</value></data>
+  <data name="Models_ActivatedTitle" xml:space="preserve"><value>Modèle activé</value></data>
+  <data name="Models_ActivatedMessage" xml:space="preserve"><value>{0} sera utilisé pour l'analyse et l'assistant.</value></data>
+  <data name="Models_ActivateFailedTitle" xml:space="preserve"><value>Impossible d'activer le modèle</value></data>
+  <data name="Models_VerifiedTitle" xml:space="preserve"><value>Modèle vérifié</value></data>
+  <data name="Models_VerifiedMessage" xml:space="preserve"><value>{0} correspond à sa somme de contrôle SHA-256 publiée.</value></data>
+  <data name="Models_VerifyFailedTitle" xml:space="preserve"><value>Échec de la vérification</value></data>
+  <data name="Models_VerifyMismatchMessage" xml:space="preserve"><value>{0} ne correspond pas à sa somme de contrôle. Supprimez-le, puis téléchargez-le à nouveau.</value></data>
+  <data name="Models_RemoveConfirmTitle" xml:space="preserve"><value>Supprimer {0} ?</value></data>
+  <data name="Models_RemoveConfirmMessage" xml:space="preserve"><value>Cette action supprime le fichier du modèle ({0}) de ce PC. Vous pourrez le télécharger à nouveau plus tard.</value></data>
+  <data name="Models_ConfirmRemove" xml:space="preserve"><value>Supprimer</value></data>
+  <data name="Models_RemovedTitle" xml:space="preserve"><value>Modèle supprimé</value></data>
+  <data name="Models_RemovedMessage" xml:space="preserve"><value>{0} a été supprimé.</value></data>
+  <data name="Models_RemoveFailedTitle" xml:space="preserve"><value>Impossible de supprimer le modèle</value></data>
+  <data name="Models_RemoveOldTitle" xml:space="preserve"><value>Supprimer la version précédente ?</value></data>
+  <data name="Models_RemoveOldMessage" xml:space="preserve"><value>{0} {1} est désormais actif. Supprimer l'ancienne version pour libérer de l'espace disque ?</value></data>
+  <data name="Models_UnloadedTitle" xml:space="preserve"><value>Modèle déchargé</value></data>
+  <data name="Models_UnloadedMessage" xml:space="preserve"><value>La mémoire du modèle a été libérée. Il sera rechargé si nécessaire.</value></data>
+  <data name="Models_DeviceGpu" xml:space="preserve"><value>GPU si disponible (Vulkan), sinon CPU</value></data>
+  <data name="Models_DeviceCpu" xml:space="preserve"><value>CPU</value></data>
+  <data name="Models_EngineLoaded" xml:space="preserve"><value>Moteur : {0} chargé · {1}</value></data>
+  <data name="Models_EngineGenerating" xml:space="preserve"><value>Moteur : génération avec {0}</value></data>
+  <data name="Models_EngineLoading" xml:space="preserve"><value>Moteur : chargement du modèle...</value></data>
+  <data name="Models_EngineError" xml:space="preserve"><value>Erreur du moteur : {0}</value></data>
+  <data name="Models_EngineIdle" xml:space="preserve"><value>Moteur : inactif (les modèles se chargent à la demande et se déchargent après {0} min) · {1}</value></data>
+  <data name="Onboarding_WelcomeTitle.Text" xml:space="preserve"><value>Bienvenue dans Vyron</value></data>
+  <data name="Onboarding_WelcomeIntro.Text" xml:space="preserve"><value>Un optimiseur intelligent et respectueux de la vie privée qui comprend ce qui s'exécute sur votre PC et vous aide à récupérer des ressources en toute sécurité.</value></data>
+  <data name="Onboarding_WelcomeFeature1.Text" xml:space="preserve"><value>Explique chaque processus en arrière-plan à partir de données système réelles.</value></data>
+  <data name="Onboarding_WelcomeFeature2.Text" xml:space="preserve"><value>Un moteur de sécurité strict protège Windows, les logiciels de sécurité et les applications que vous utilisez.</value></data>
+  <data name="Onboarding_WelcomeFeature3.Text" xml:space="preserve"><value>Rien n'est fermé sans votre confirmation, et rien ne quitte votre PC.</value></data>
+  <data name="Onboarding_GetStartedButton.Content" xml:space="preserve"><value>Commencer</value></data>
+  <data name="Onboarding_PrivacyTitle.Text" xml:space="preserve"><value>Votre IA s'exécute sur ce PC</value></data>
+  <data name="Onboarding_PrivacyIntro.Text" xml:space="preserve"><value>Vyron utilise un modèle de langage local (Qwen3, sous licence Apache-2.0) exécuté via llama.cpp. Après un téléchargement unique, il fonctionne entièrement hors connexion.</value></data>
+  <data name="Onboarding_PrivacyPoint1.Text" xml:space="preserve"><value>• Votre liste de processus, vos analyses et vos questions ne quittent jamais votre appareil.</value></data>
+  <data name="Onboarding_PrivacyPoint2.Text" xml:space="preserve"><value>• Le modèle se charge uniquement si nécessaire et se décharge en cas d'inactivité pour économiser la mémoire.</value></data>
+  <data name="Onboarding_PrivacyPoint3.Text" xml:space="preserve"><value>• Les téléchargements proviennent d'une source à version figée et sont vérifiés avec SHA-256 avant utilisation.</value></data>
+  <data name="Onboarding_PrivacyPoint4.Text" xml:space="preserve"><value>• L'IA ne fait que conseiller. Elle ne peut jamais fermer de processus ni modifier de paramètres d'elle-même.</value></data>
+  <data name="Onboarding_PrivacyPoint5.Text" xml:space="preserve"><value>• Sans modèle, Vyron surveille quand même votre PC et fournit des recommandations basées sur des règles.</value></data>
+  <data name="Onboarding_PrivacyBackButton.Content" xml:space="preserve"><value>Précédent</value></data>
+  <data name="Onboarding_ChooseModelButton.Content" xml:space="preserve"><value>Choisir un modèle</value></data>
+  <data name="Onboarding_ModelTitle.Text" xml:space="preserve"><value>Choisir un modèle d'IA</value></data>
+  <data name="Onboarding_ModelSubtitle.Text" xml:space="preserve"><value>Vous pourrez modifier ou ajouter des modèles plus tard dans Gestionnaire de modèles IA.</value></data>
+  <data name="Onboarding_RecommendedBadge.Text" xml:space="preserve"><value>Recommandé</value></data>
+  <data name="Onboarding_InstalledBadge.Text" xml:space="preserve"><value>Installé</value></data>
+  <data name="Onboarding_ModelBackButton.Content" xml:space="preserve"><value>Précédent</value></data>
+  <data name="Onboarding_DownloadButton.Content" xml:space="preserve"><value>Télécharger et continuer</value></data>
+  <data name="Onboarding_SkipButton.Content" xml:space="preserve"><value>Ignorer pour l'instant</value></data>
+  <data name="Onboarding_DownloadTitle.Text" xml:space="preserve"><value>Configuration de votre IA locale</value></data>
+  <data name="Onboarding_DownloadErrorInfoBar.Title" xml:space="preserve"><value>Téléchargement non terminé</value></data>
+  <data name="Onboarding_PauseButton.Content" xml:space="preserve"><value>Suspendre</value></data>
+  <data name="Onboarding_RetryButton.Content" xml:space="preserve"><value>Reprendre / réessayer</value></data>
+  <data name="Onboarding_DownloadBackButton.Content" xml:space="preserve"><value>Précédent</value></data>
+  <data name="Onboarding_ContinueWithoutAiButton.Content" xml:space="preserve"><value>Continuer sans IA</value></data>
+  <data name="Onboarding_DownloadNote.Text" xml:space="preserve"><value>Vous pouvez continuer à utiliser Vyron pendant l'attente ; si vous continuez sans IA, le téléchargement pourra être repris depuis Gestionnaire de modèles IA.</value></data>
+  <data name="Onboarding_DoneTitle.Text" xml:space="preserve"><value>Tout est prêt</value></data>
+  <data name="Onboarding_DoneMessage.Text" xml:space="preserve"><value>Votre modèle d'IA local est vérifié et prêt. Commencez par une analyse du système pour voir ce qui s'exécute et ce qui peut être optimisé en toute sécurité.</value></data>
+  <data name="Onboarding_OpenDashboardButton.Content" xml:space="preserve"><value>Ouvrir le tableau de bord</value></data>
+  <data name="Onboarding_DownloadPaused" xml:space="preserve"><value>Le téléchargement a été suspendu. Vous pouvez le reprendre maintenant ou plus tard depuis Gestionnaire de modèles IA.</value></data>
+  <data name="Rules_RemoveButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Supprimer</value></data>
+  <data name="Settings_Title.Text" xml:space="preserve"><value>Paramètres</value></data>
+  <data name="Settings_Subtitle.Text" xml:space="preserve"><value>Les modifications sont enregistrées automatiquement.</value></data>
+  <data name="Settings_AppearanceHeader.Text" xml:space="preserve"><value>Apparence</value></data>
+  <data name="Settings_ThemeLabel.Text" xml:space="preserve"><value>Thème</value></data>
+  <data name="Settings_ThemeDescription.Text" xml:space="preserve"><value>Suivre Windows ou choisir clair ou sombre.</value></data>
+  <data name="Settings_ThemeComboBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Thème</value></data>
+  <data name="Settings_ThemeSystem.Content" xml:space="preserve"><value>Utiliser le paramètre système</value></data>
+  <data name="Settings_ThemeLight.Content" xml:space="preserve"><value>Clair</value></data>
+  <data name="Settings_ThemeDark.Content" xml:space="preserve"><value>Sombre</value></data>
+  <data name="Settings_LanguageLabel.Text" xml:space="preserve"><value>Langue</value></data>
+  <data name="Settings_LanguageDescription.Text" xml:space="preserve"><value>Les explications du moteur de sécurité et l'analyse des processus par l'IA locale restent en anglais.</value></data>
+  <data name="Settings_LanguageComboBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Langue</value></data>
+  <data name="Settings_LanguageRestartInfoBar.Message" xml:space="preserve"><value>Redémarrez Vyron pour utiliser la nouvelle langue.</value></data>
+  <data name="Settings_LanguageRestartButton.Content" xml:space="preserve"><value>Redémarrer maintenant</value></data>
+  <data name="Settings_LocalAiHeader.Text" xml:space="preserve"><value>IA locale</value></data>
+  <data name="Settings_ActiveModelLabel.Text" xml:space="preserve"><value>Modèle actif</value></data>
+  <data name="Settings_ActiveModelDescription.Text" xml:space="preserve"><value>Seuls les modèles installés et vérifiés sont listés. Gérez les modèles dans Gestionnaire de modèles IA.</value></data>
+  <data name="Settings_ActiveModelComboBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Modèle actif</value></data>
+  <data name="Settings_ActiveModelComboBox.PlaceholderText" xml:space="preserve"><value>Aucun modèle installé</value></data>
+  <data name="Settings_UseAiLabel.Text" xml:space="preserve"><value>Utiliser l'IA pendant les analyses</value></data>
+  <data name="Settings_UseAiDescription.Text" xml:space="preserve"><value>Si cette option est désactivée, les analyses utilisent uniquement des règles de sécurité déterministes.</value></data>
+  <data name="Settings_UseAiToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Utiliser l'IA pendant les analyses</value></data>
+  <data name="Settings_AiMaxProcessesLabel.Text" xml:space="preserve"><value>Applications analysées par l'IA à chaque analyse</value></data>
+  <data name="Settings_AiMaxProcessesDescription.Text" xml:space="preserve"><value>Des valeurs plus élevées donnent plus d'explications de l'IA, mais prennent plus de temps sur CPU.</value></data>
+  <data name="Settings_AiMaxProcessesNumberBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Applications analysées par l'IA à chaque analyse</value></data>
+  <data name="Settings_UnloadTimeoutLabel.Text" xml:space="preserve"><value>Décharger le modèle après inactivité (minutes)</value></data>
+  <data name="Settings_UnloadTimeoutDescription.Text" xml:space="preserve"><value>Le modèle n'utilise de la mémoire que lorsqu'il est nécessaire.</value></data>
+  <data name="Settings_UnloadTimeoutNumberBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Décharger le modèle après inactivité (minutes)</value></data>
+  <data name="Settings_InferenceDeviceLabel.Text" xml:space="preserve"><value>Périphérique d'inférence</value></data>
+  <data name="Settings_InferenceDeviceDescription.Text" xml:space="preserve"><value>L'accélération GPU utilise Vulkan si disponible, sinon le CPU. Prend effet après un redémarrage.</value></data>
+  <data name="Settings_InferenceDeviceComboBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Périphérique d'inférence</value></data>
+  <data name="Settings_InferenceDeviceCpu.Content" xml:space="preserve"><value>CPU uniquement</value></data>
+  <data name="Settings_InferenceDeviceGpu.Content" xml:space="preserve"><value>GPU si disponible</value></data>
+  <data name="Settings_GpuLayersLabel.Text" xml:space="preserve"><value>Couches GPU</value></data>
+  <data name="Settings_GpuLayersDescription.Text" xml:space="preserve"><value>Nombre de couches du modèle déchargées sur le GPU (99 = toutes).</value></data>
+  <data name="Settings_GpuLayersNumberBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Couches GPU</value></data>
+  <data name="Settings_CpuThreadsLabel.Text" xml:space="preserve"><value>Threads CPU</value></data>
+  <data name="Settings_CpuThreadsDescription.Text" xml:space="preserve"><value>0 = automatique (la moitié des processeurs logiques, 8 au maximum).</value></data>
+  <data name="Settings_CpuThreadsNumberBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Threads CPU</value></data>
+  <data name="Settings_MonitoringHeader.Text" xml:space="preserve"><value>Surveillance</value></data>
+  <data name="Settings_LiveIntervalLabel.Text" xml:space="preserve"><value>Intervalle d'actualisation du tableau de bord (secondes)</value></data>
+  <data name="Settings_LiveIntervalDescription.Text" xml:space="preserve"><value>L'échantillonnage en direct ne s'exécute que lorsque le tableau de bord est visible.</value></data>
+  <data name="Settings_LiveIntervalNumberBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Intervalle d'actualisation du tableau de bord (secondes)</value></data>
+  <data name="Settings_PeriodicScanLabel.Text" xml:space="preserve"><value>Fréquence des analyses en arrière-plan</value></data>
+  <data name="Settings_PeriodicScanDescription.Text" xml:space="preserve"><value>Analyses périodiques basées sur des règles pendant que Vyron est ouvert.</value></data>
+  <data name="Settings_PeriodicScanComboBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Fréquence des analyses en arrière-plan</value></data>
+  <data name="Settings_PeriodicScanOff.Content" xml:space="preserve"><value>Désactivé</value></data>
+  <data name="Settings_PeriodicScan15Minutes.Content" xml:space="preserve"><value>Toutes les 15 minutes</value></data>
+  <data name="Settings_PeriodicScan30Minutes.Content" xml:space="preserve"><value>Toutes les 30 minutes</value></data>
+  <data name="Settings_PeriodicScanHourly.Content" xml:space="preserve"><value>Toutes les heures</value></data>
+  <data name="Settings_PeriodicScan4Hours.Content" xml:space="preserve"><value>Toutes les 4 heures</value></data>
+  <data name="Settings_ThresholdsLabel.Text" xml:space="preserve"><value>Seuils de ressources élevées</value></data>
+  <data name="Settings_ThresholdsDescription.Text" xml:space="preserve"><value>Pourcentage de CPU et mémoire (MB) au-delà desquels un processus est signalé.</value></data>
+  <data name="Settings_CpuThresholdNumberBox.Header" xml:space="preserve"><value>CPU %</value></data>
+  <data name="Settings_MemoryThresholdNumberBox.Header" xml:space="preserve"><value>Mémoire MB</value></data>
+  <data name="Settings_OptimizationHeader.Text" xml:space="preserve"><value>Mode d'optimisation</value></data>
+  <data name="Settings_ModeManual.Content" xml:space="preserve"><value>Manuel — vous examinez chaque recommandation et choisissez chaque action (recommandé)</value></data>
+  <data name="Settings_ModeAssisted.Content" xml:space="preserve"><value>Assisté — Vyron regroupe les candidats à faible risque ; vous approuvez le groupe</value></data>
+  <data name="Settings_ModeAutomatic.Content" xml:space="preserve"><value>Automatique — ferme selon une planification les applications autorisées, inactives et à faible risque</value></data>
+  <data name="Settings_EmergencyStopInfoBar.Title" xml:space="preserve"><value>L'arrêt d'urgence est actif</value></data>
+  <data name="Settings_EmergencyStopInfoBar.Message" xml:space="preserve"><value>L'optimisation automatique est bloquée jusqu'à ce que vous leviez l'arrêt d'urgence.</value></data>
+  <data name="Settings_ClearEmergencyStopButton.Content" xml:space="preserve"><value>Lever l'arrêt d'urgence</value></data>
+  <data name="Settings_EnableAutomationLabel.Text" xml:space="preserve"><value>Activer l'optimisation automatique</value></data>
+  <data name="Settings_EnableAutomationDescription.Text" xml:space="preserve"><value>Désactivée par défaut. Les processus inconnus, protégés et actifs ne sont jamais fermés automatiquement.</value></data>
+  <data name="Settings_EnableAutomationToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Activer l'optimisation automatique</value></data>
+  <data name="Settings_AutomationCategoriesLabel.Text" xml:space="preserve"><value>Catégories pouvant être fermées automatiquement</value></data>
+  <data name="Settings_AllowGameLaunchers.Content" xml:space="preserve"><value>Lanceurs de jeux inactifs (Steam, Epic, Battle.net, ...)</value></data>
+  <data name="Settings_AllowUpdaters.Content" xml:space="preserve"><value>Programmes de mise à jour d'applications inactifs</value></data>
+  <data name="Settings_AllowBackgroundApps.Content" xml:space="preserve"><value>Utilitaires d'arrière-plan facultatifs inactifs, marqués comme sûrs pour l'automatisation</value></data>
+  <data name="Settings_RequireSigned.Content" xml:space="preserve"><value>Exiger une signature numérique valide</value></data>
+  <data name="Settings_AutomationIntervalNumberBox.Header" xml:space="preserve"><value>Exécuter toutes les (minutes)</value></data>
+  <data name="Settings_AutomationIdleNumberBox.Header" xml:space="preserve"><value>Inactif depuis au moins (minutes)</value></data>
+  <data name="Settings_AutomationMaxActionsNumberBox.Header" xml:space="preserve"><value>Actions max. par exécution</value></data>
+  <data name="Rules_SectionHeader.Text" xml:space="preserve"><value>Applications protégées et exclues</value></data>
+  <data name="Rules_ProtectedTitle.Text" xml:space="preserve"><value>Protégées</value></data>
+  <data name="Rules_ProtectedDescription.Text" xml:space="preserve"><value>Jamais fermées par Vyron, que ce soit manuellement ou automatiquement.</value></data>
+  <data name="Rules_NewProtectedTextBox.PlaceholderText" xml:space="preserve"><value>app.exe ou C:\Path\app.exe</value></data>
+  <data name="Rules_NewProtectedTextBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Nouvelle application protégée</value></data>
+  <data name="Rules_AddProtectedButton.Content" xml:space="preserve"><value>Ajouter</value></data>
+  <data name="Rules_ExcludedTitle.Text" xml:space="preserve"><value>Exclues</value></data>
+  <data name="Rules_ExcludedDescription.Text" xml:space="preserve"><value>Exclues des recommandations, de l'analyse par IA et de l'automatisation.</value></data>
+  <data name="Rules_NewExcludedTextBox.PlaceholderText" xml:space="preserve"><value>app.exe ou C:\Path\app.exe</value></data>
+  <data name="Rules_NewExcludedTextBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Nouvelle application exclue</value></data>
+  <data name="Rules_AddExcludedButton.Content" xml:space="preserve"><value>Ajouter</value></data>
+  <data name="Settings_StartupHeader.Text" xml:space="preserve"><value>Démarrage</value></data>
+  <data name="Settings_LaunchAtSignInLabel.Text" xml:space="preserve"><value>Démarrer Vyron lorsque je me connecte</value></data>
+  <data name="Settings_LaunchAtSignInDescription.Text" xml:space="preserve"><value>Nécessaire uniquement si vous utilisez l'optimisation automatique. Désactivé par défaut.</value></data>
+  <data name="Settings_LaunchAtSignInToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Démarrer Vyron lorsque je me connecte</value></data>
+  <data name="Settings_StartMinimizedLabel.Text" xml:space="preserve"><value>Démarrer en mode réduit</value></data>
+  <data name="Settings_StartMinimizedToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Démarrer en mode réduit</value></data>
+  <data name="Settings_KeepRunningInTrayLabel.Text" xml:space="preserve"><value>Continuer l'exécution dans la zone de notification à la fermeture de la fenêtre</value></data>
+  <data name="Settings_KeepRunningInTrayDescription.Text" xml:space="preserve"><value>Nécessaire pour que l'optimisation automatique se poursuive. Pour quitter, utilisez le menu de l'icône dans la zone de notification.</value></data>
+  <data name="Settings_KeepRunningInTrayToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Continuer l'exécution dans la zone de notification</value></data>
+  <data name="Settings_PrivacyHeader.Text" xml:space="preserve"><value>Confidentialité</value></data>
+  <data name="Settings_PrivacyStatement.Text" xml:space="preserve"><value>Vyron privilégie le traitement local : l'inventaire des processus, l'analyse et l'inférence de l'IA restent sur ce PC. Aucune télémétrie, aucune analyse d'usage, aucun compte. Le seul accès réseau sert à télécharger le modèle que vous choisissez. Le contenu des fichiers n'est jamais lu.</value></data>
+  <data name="Settings_StoreScanHistoryLabel.Text" xml:space="preserve"><value>Conserver l'historique des analyses</value></data>
+  <data name="Settings_StoreScanHistoryToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Conserver l'historique des analyses</value></data>
+  <data name="Settings_StoreSnapshotsLabel.Text" xml:space="preserve"><value>Conserver les instantanés de performances (un par minute lorsque le tableau de bord est ouvert)</value></data>
+  <data name="Settings_StoreSnapshotsToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Conserver les instantanés de performances</value></data>
+  <data name="Settings_RetentionDaysLabel.Text" xml:space="preserve"><value>Conserver l'historique pendant (jours)</value></data>
+  <data name="Settings_RetentionDaysNumberBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Conserver l'historique pendant (jours)</value></data>
+  <data name="Settings_ClearHistoryButton.Content" xml:space="preserve"><value>Effacer l'historique maintenant</value></data>
+  <data name="Settings_LoggingHeader.Text" xml:space="preserve"><value>Journalisation</value></data>
+  <data name="Settings_LogLevelLabel.Text" xml:space="preserve"><value>Niveau de journalisation</value></data>
+  <data name="Settings_LogLevelComboBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Niveau de journalisation</value></data>
+  <data name="Settings_LogLevelDebug.Content" xml:space="preserve"><value>Débogage</value></data>
+  <data name="Settings_LogLevelInformation.Content" xml:space="preserve"><value>Information</value></data>
+  <data name="Settings_LogLevelWarning.Content" xml:space="preserve"><value>Avertissement</value></data>
+  <data name="Settings_LogLevelError.Content" xml:space="preserve"><value>Erreur</value></data>
+  <data name="Settings_LogRetentionLabel.Text" xml:space="preserve"><value>Conserver les fichiers journaux pendant (jours)</value></data>
+  <data name="Settings_LogRetentionNumberBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Conserver les fichiers journaux pendant (jours)</value></data>
+  <data name="Settings_OpenLogsFolderButton.Content" xml:space="preserve"><value>Ouvrir le dossier des journaux</value></data>
+  <data name="Settings_AboutHeader.Text" xml:space="preserve"><value>À propos</value></data>
+  <data name="Settings_DataFolderRun.Text" xml:space="preserve"><value>Dossier de données :</value></data>
+  <data name="Settings_OpenDataFolderButton.Content" xml:space="preserve"><value>Ouvrir le dossier de données</value></data>
+  <data name="Settings_RestartAsAdminButton.Content" xml:space="preserve"><value>Redémarrer en tant qu'administrateur</value></data>
+  <data name="Settings_ShowWelcomeButton.Content" xml:space="preserve"><value>Afficher l'écran d'accueil</value></data>
+  <data name="Settings_RestoreDefaultsButton.Content" xml:space="preserve"><value>Restaurer les paramètres par défaut</value></data>
+  <data name="Rules_DetailPath" xml:space="preserve"><value>Correspond exactement à ce chemin d'exécutable</value></data>
+  <data name="Rules_DetailFileName" xml:space="preserve"><value>Correspond à tout processus portant ce nom de fichier</value></data>
+  <data name="Settings_Version" xml:space="preserve"><value>Version {0} · .NET {1} · {2}</value></data>
+  <data name="Settings_AutomationConfirmTitle" xml:space="preserve"><value>Activer l'optimisation automatique ?</value></data>
+  <data name="Settings_AutomationConfirmMessage" xml:space="preserve"><value>Tant que Vyron s'exécute, il ferme automatiquement uniquement les catégories que vous autorisez ci-dessous, et seulement s'il s'agit d'applications connues vérifiées, signées numériquement, inactives depuis la durée définie, à faible risque et non utilisées par une fenêtre ouverte. Les processus inconnus, les services, les logiciels de sécurité et les applications protégées ne sont jamais fermés. Chaque action est enregistrée dans Historique d'optimisation, et vous pouvez arrêter instantanément l'automatisation avec l'arrêt d'urgence. Vyron continue de s'exécuter dans la zone de notification lorsque vous fermez la fenêtre, afin que l'automatisation puisse se poursuivre.</value></data>
+  <data name="Settings_AutomationConfirmButton" xml:space="preserve"><value>Activer</value></data>
+  <data name="Settings_EmergencyStopClearedTitle" xml:space="preserve"><value>Arrêt d'urgence levé</value></data>
+  <data name="Settings_EmergencyStopClearedMessage" xml:space="preserve"><value>L'optimisation automatique peut de nouveau s'exécuter si elle est activée.</value></data>
+  <data name="Settings_ClearHistoryConfirmTitle" xml:space="preserve"><value>Effacer l'historique ?</value></data>
+  <data name="Settings_ClearHistoryConfirmMessage" xml:space="preserve"><value>Les rapports d'optimisation, l'historique des analyses et les instantanés de performances seront supprimés. Les modifications du démarrage non restaurées sont conservées afin de pouvoir encore être annulées.</value></data>
+  <data name="Settings_ClearHistoryConfirmButton" xml:space="preserve"><value>Effacer</value></data>
+  <data name="Settings_HistoryClearedTitle" xml:space="preserve"><value>Historique effacé</value></data>
+  <data name="Settings_HistoryClearedMessage" xml:space="preserve"><value>L'historique local a été supprimé.</value></data>
+  <data name="Settings_NotRestartedTitle" xml:space="preserve"><value>Non redémarré</value></data>
+  <data name="Settings_NotRestartedMessage" xml:space="preserve"><value>Vyron s'exécute toujours sans droits d'administrateur.</value></data>
+  <data name="Settings_RestoreDefaultsConfirmTitle" xml:space="preserve"><value>Restaurer les paramètres par défaut ?</value></data>
+  <data name="Settings_RestoreDefaultsConfirmMessage" xml:space="preserve"><value>Toutes les préférences reprennent leurs valeurs par défaut, y compris le mode Manuel avec l'automatisation désactivée. Votre modèle actif, vos règles d'application et votre historique sont conservés.</value></data>
+  <data name="Settings_RestoreDefaultsConfirmButton" xml:space="preserve"><value>Restaurer les valeurs par défaut</value></data>
+  <data name="Settings_DefaultsRestoredTitle" xml:space="preserve"><value>Valeurs par défaut restaurées</value></data>
+  <data name="Settings_DefaultsRestoredRestartMessage" xml:space="preserve"><value>La modification du périphérique d'inférence prendra effet au prochain démarrage de Vyron.</value></data>
+  <data name="Settings_DefaultsRestoredMessage" xml:space="preserve"><value>Les paramètres ont été réinitialisés à leurs valeurs par défaut.</value></data>
+  <data name="Rules_InvalidEntryTitle" xml:space="preserve"><value>Entrée non valide</value></data>
+  <data name="Rules_InvalidEntryMessage" xml:space="preserve"><value>Entrez un nom d'exécutable ou un chemin complet.</value></data>
+  <data name="Settings_RestartRequiredTitle" xml:space="preserve"><value>Redémarrage requis</value></data>
+  <data name="Settings_RestartRequiredMessage" xml:space="preserve"><value>La préférence d'inférence CPU/GPU prendra effet au prochain démarrage de Vyron.</value></data>
+  <data name="Settings_SaveFailedTitle" xml:space="preserve"><value>Paramètres non enregistrés</value></data>
+</root>

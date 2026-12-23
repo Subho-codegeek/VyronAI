@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="Vyron.Desktop.Views.ServicesPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:vm="using:Vyron.Desktop.ViewModels"
+    xmlns:helpers="using:Vyron.Desktop.Helpers">
+
+    <Grid Padding="32,8,24,16" RowSpacing="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <StackPanel>
+            <TextBlock x:Uid="Services_Title" Text="Services" Style="{StaticResource PageTitleStyle}" />
+            <TextBlock x:Uid="Services_Subtitle" Text="Windows services and what they do. Vyron classifies services conservatively and never stops, starts or reconfigures them."
+                       Style="{StaticResource PageSubtitleStyle}" Margin="0" />
+            <TextBlock Text="{x:Bind ViewModel.SummaryText, Mode=OneWay}" Style="{StaticResource CardLabelStyle}" Margin="0,4,0,0" />
+        </StackPanel>
+
+        <Grid Grid.Row="1" ColumnSpacing="8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" MaxWidth="320" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <TextBox x:Uid="Services_Search" PlaceholderText="Search services" Text="{x:Bind ViewModel.SearchText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+            <ComboBox x:Uid="Services_Filter" Grid.Column="1" SelectedIndex="{x:Bind ViewModel.FilterIndex, Mode=TwoWay}" MinWidth="220" AutomationProperties.Name="Filter services">
+                <ComboBoxItem x:Uid="Services_Filter_All" Content="All services" />
+                <ComboBoxItem x:Uid="Services_Filter_Running" Content="Running" />
+                <ComboBoxItem x:Uid="Services_Filter_ThirdParty" Content="Third-party" />
+                <ComboBoxItem x:Uid="Services_Filter_ThirdPartyAuto" Content="Third-party, start automatically" />
+                <ComboBoxItem x:Uid="Services_Filter_Critical" Content="Critical and security" />
+            </ComboBox>
+            <StackPanel Grid.Column="3" Orientation="Horizontal" Spacing="8">
+                <ProgressRing IsActive="{x:Bind ViewModel.IsBusy, Mode=OneWay}" Width="20" Height="20" />
+                <Button x:Uid="Services_RefreshButton" Command="{x:Bind ViewModel.RefreshCommand}" ToolTipService.ToolTip="Refresh" AutomationProperties.Name="Refresh">
+                    <SymbolIcon Symbol="Refresh" />
+                </Button>
+                <Button x:Uid="Services_OpenConsole" Content="Open Services console" Command="{x:Bind ViewModel.OpenServicesConsoleCommand}" />
+            </StackPanel>
+        </Grid>
+
+        <Grid Grid.Row="2" ColumnSpacing="16">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="340" />
+            </Grid.ColumnDefinitions>
+            <Border Style="{StaticResource CardStyle}" Padding="0">
+                <ListView ItemsSource="{x:Bind ViewModel.Rows}" SelectedItem="{x:Bind ViewModel.SelectedRow, Mode=TwoWay}" Padding="12,8">
+                    <ListView.ItemTemplate>
+                        <DataTemplate x:DataType="vm:ServiceRowViewModel">
+                            <Grid Padding="0,6" ColumnSpacing="12">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" MinWidth="160" />
+                                    <ColumnDefinition Width="130" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <StackPanel>
+                                    <TextBlock Text="{x:Bind DisplayName}" TextTrimming="CharacterEllipsis" />
+                                    <TextBlock Text="{x:Bind Company}" Style="{StaticResource CardLabelStyle}" TextTrimming="CharacterEllipsis" />
+                                </StackPanel>
+                                <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                                    <TextBlock Text="{x:Bind StateText}" />
+                                    <TextBlock Text="{x:Bind StartModeText}" Style="{StaticResource CardLabelStyle}" TextTrimming="CharacterEllipsis" />
+                                </StackPanel>
+                                <Grid Grid.Column="2" VerticalAlignment="Center">
+                                    <Border Style="{StaticResource ProtectedBadgeStyle}" Visibility="{x:Bind IsCritical}">
+                                        <TextBlock Text="{x:Bind CategoryText}" Style="{StaticResource BadgeTextStyle}" />
+                                    </Border>
+                                    <Border Style="{StaticResource AttentionBadgeStyle}" Visibility="{x:Bind IsThirdParty}">
+                                        <TextBlock Text="{x:Bind CategoryText}" Style="{StaticResource BadgeTextStyle}" />
+                                    </Border>
+                                    <TextBlock Text="{x:Bind CategoryText}" Style="{StaticResource CardLabelStyle}"
+                                               Visibility="{x:Bind IsOther}" Margin="8,0,0,0" />
+                                </Grid>
+                            </Grid>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+            </Border>
+
+            <Border Grid.Column="1" Style="{StaticResource CardStyle}">
+                <Grid>
+                    <TextBlock x:Uid="Services_SelectPrompt" Text="Select a service to see its description and Vyron's guidance." TextWrapping="Wrap"
+                               Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                               Visibility="{x:Bind helpers:UiFormat.CollapsedIf(ViewModel.HasSelection), Mode=OneWay}" />
+                    <ScrollViewer Visibility="{x:Bind ViewModel.HasSelection, Mode=OneWay}">
+                        <StackPanel Spacing="10" Padding="0,0,12,0">
+                            <TextBlock Text="{x:Bind ViewModel.SelectedRow.DisplayName, Mode=OneWay}" Style="{StaticResource SubtitleTextBlockStyle}" TextWrapping="Wrap" />
+                            <TextBlock Text="{x:Bind ViewModel.SelectedRow.Description, Mode=OneWay}" TextWrapping="Wrap" />
+                            <Border Style="{StaticResource SubtleCardStyle}">
+                                <StackPanel Spacing="4">
+                                    <TextBlock x:Uid="Services_GuidanceHeader" Text="Guidance" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                                    <TextBlock Text="{x:Bind ViewModel.SelectedRow.Advice, Mode=OneWay}" TextWrapping="Wrap" />
+                                </StackPanel>
+                            </Border>
+                            <TextBlock TextWrapping="Wrap"><Run x:Uid="Services_Detail_NameLabel" Text="Service name:" Foreground="{ThemeResource TextFillColorSecondaryBrush}" /> <Run Text="{x:Bind ViewModel.SelectedRow.Name, Mode=OneWay}" /></TextBlock>
+                            <TextBlock TextWrapping="Wrap"><Run x:Uid="Services_Detail_CategoryLabel" Text="Category:" Foreground="{ThemeResource TextFillColorSecondaryBrush}" /> <Run Text="{x:Bind ViewModel.SelectedRow.CategoryText, Mode=OneWay}" /></TextBlock>
+                            <TextBlock TextWrapping="Wrap"><Run x:Uid="Services_Detail_StatusLabel" Text="Status:" Foreground="{ThemeResource TextFillColorSecondaryBrush}" /> <Run Text="{x:Bind ViewModel.SelectedRow.StateText, Mode=OneWay}" /> <Run Text="·" /> <Run Text="{x:Bind ViewModel.SelectedRow.ProcessText, Mode=OneWay}" /></TextBlock>
+                            <TextBlock TextWrapping="Wrap"><Run x:Uid="Services_Detail_StartupTypeLabel" Text="Startup type:" Foreground="{ThemeResource TextFillColorSecondaryBrush}" /> <Run Text="{x:Bind ViewModel.SelectedRow.StartModeText, Mode=OneWay}" /></TextBlock>
+                            <TextBlock TextWrapping="Wrap"><Run x:Uid="Services_Detail_AccountLabel" Text="Account:" Foreground="{ThemeResource TextFillColorSecondaryBrush}" /> <Run Text="{x:Bind ViewModel.SelectedRow.Account, Mode=OneWay}" /></TextBlock>
+                            <TextBlock TextWrapping="Wrap"><Run x:Uid="Services_Detail_PublisherLabel" Text="Publisher:" Foreground="{ThemeResource TextFillColorSecondaryBrush}" /> <Run Text="{x:Bind ViewModel.SelectedRow.Company, Mode=OneWay}" /></TextBlock>
+                            <TextBlock TextWrapping="Wrap" IsTextSelectionEnabled="True"><Run x:Uid="Services_Detail_BinaryLabel" Text="Binary:" Foreground="{ThemeResource TextFillColorSecondaryBrush}" /> <Run Text="{x:Bind ViewModel.SelectedRow.BinaryPath, Mode=OneWay}" /></TextBlock>
+                        </StackPanel>
+                    </ScrollViewer>
+                </Grid>
+            </Border>
+        </Grid>
+    </Grid>
+</Page>

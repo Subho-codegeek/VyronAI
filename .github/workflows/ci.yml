@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Build
+        shell: pwsh
+        run: ./scripts/build.ps1 -Configuration Release
+
+      # Real-model AI tests skip automatically: no model is downloaded in CI.
+      - name: Test
+        shell: pwsh
+        run: ./scripts/test.ps1 -Configuration Release
+
+      - name: Check translations
+        shell: pwsh
+        run: |
+          foreach ($language in 'hi', 'es', 'de', 'fr', 'pt-BR', 'ja', 'zh-Hans') {
+            ./scripts/check-translation.ps1 -Language $language
+            if ($LASTEXITCODE -ne 0) { throw "Translation check failed for $language." }
+          }
