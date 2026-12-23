@@ -264,10 +264,15 @@
   <data name="Processes_AppExcludedMessage" xml:space="preserve"><value>{0} will be excluded from recommendations. Manage this in Settings.</value><comment>{0} = process name</comment></data>
   <data name="Processes_Summary" xml:space="preserve"><value>{0:N0} processes · {1} safe to review · {2} require attention · {3} protected · updated {4:T}</value><comment>{0} = total processes; {1}, {2}, {3} = counts per classification; {4} = time of the last scan</comment></data>
   <data name="Processes_PublisherUnknown" xml:space="preserve"><value>Unknown</value><comment>Publisher of the process is unknown</comment></data>
-  <data name="Processes_SourceWithConfidence" xml:space="preserve"><value>{0} · confidence {1:P0}</value><comment>{0} = source of the recommendation (e.g. "Known application"); {1} = confidence percentage</comment></data>
+  <data name="Processes_SourceWithConfidence" xml:space="preserve"><value>{0} · {1} confidence</value><comment>{0} = source of the recommendation (e.g. "Known application"); {1} = confidence level in lower case (e.g. "high")</comment></data>
   <data name="Processes_EligibleText" xml:space="preserve"><value>Can be closed after your confirmation.</value></data>
   <data name="Processes_NotEligibleText" xml:space="preserve"><value>Vyron will not close this process.</value></data>
-  <data name="Processes_AiSummary" xml:space="preserve"><value>{0} ({1:P0} confidence, {2} risk). Purpose: {3}. {4}</value><comment>{0} = classification (e.g. "Safe to review"); {1} = confidence percentage; {2} = risk level in lower case (e.g. "low"); {3} = purpose of the process; {4} = reason given by the AI</comment></data>
+  <data name="Processes_AiSummary" xml:space="preserve"><value>{0} ({1} confidence, {2} risk). Purpose: {3}. {4}</value><comment>{0} = classification (e.g. "Safe to review"); {1} = confidence level in lower case (e.g. "high"); {2} = risk level in lower case (e.g. "low"); {3} = purpose of the process; {4} = reason given by the AI</comment></data>
+  <data name="Format_ConfidenceHigh" xml:space="preserve"><value>high</value><comment>Confidence level, shown inside a sentence</comment></data>
+  <data name="Format_ConfidenceMedium" xml:space="preserve"><value>medium</value><comment>Confidence level, shown inside a sentence</comment></data>
+  <data name="Format_ConfidenceLow" xml:space="preserve"><value>low</value><comment>Confidence level, shown inside a sentence</comment></data>
+  <data name="Processes_ReportAiButton.Content" xml:space="preserve"><value>Report a wrong explanation</value></data>
+  <data name="Processes_ReportAiButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Opens a pre-filled GitHub issue in your browser. Nothing is sent until you submit it.</value></data>
   <data name="Processes_PathUnavailable" xml:space="preserve"><value>Unavailable</value><comment>Executable path could not be read</comment></data>
   <data name="Processes_NoDescription" xml:space="preserve"><value>No description</value></data>
   <data name="Processes_StartedAgo" xml:space="preserve"><value>{0:g} ({1} ago)</value><comment>{0} = start date and time; {1} = elapsed duration (e.g. "2h 5m")</comment></data>

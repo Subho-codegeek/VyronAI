@@ -261,10 +261,15 @@
   <data name="Processes_AppExcludedMessage" xml:space="preserve"><value>{0} será excluído das recomendações. Gerencie isso em Configurações.</value></data>
   <data name="Processes_Summary" xml:space="preserve"><value>{0:N0} processos · {1} seguros para revisar · {2} requerem atenção · {3} protegidos · atualizado às {4:T}</value></data>
   <data name="Processes_PublisherUnknown" xml:space="preserve"><value>Desconhecido</value></data>
-  <data name="Processes_SourceWithConfidence" xml:space="preserve"><value>{0} · confiança de {1:P0}</value></data>
+  <data name="Processes_SourceWithConfidence" xml:space="preserve"><value>{0} · confiança {1}</value></data>
   <data name="Processes_EligibleText" xml:space="preserve"><value>Pode ser fechado após sua confirmação.</value></data>
   <data name="Processes_NotEligibleText" xml:space="preserve"><value>O Vyron não fechará este processo.</value></data>
-  <data name="Processes_AiSummary" xml:space="preserve"><value>{0} (confiança de {1:P0}, risco {2}). Finalidade: {3}. {4}</value></data>
+  <data name="Processes_AiSummary" xml:space="preserve"><value>{0} (confiança {1}, risco {2}). Finalidade: {3}. {4}</value></data>
+  <data name="Format_ConfidenceHigh" xml:space="preserve"><value>alta</value></data>
+  <data name="Format_ConfidenceMedium" xml:space="preserve"><value>média</value></data>
+  <data name="Format_ConfidenceLow" xml:space="preserve"><value>baixa</value></data>
+  <data name="Processes_ReportAiButton.Content" xml:space="preserve"><value>Relatar uma explicação incorreta</value></data>
+  <data name="Processes_ReportAiButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Abre no navegador uma issue do GitHub já preenchida. Nada é enviado até você publicá-la.</value></data>
   <data name="Processes_PathUnavailable" xml:space="preserve"><value>Indisponível</value></data>
   <data name="Processes_NoDescription" xml:space="preserve"><value>Sem descrição</value></data>
   <data name="Processes_StartedAgo" xml:space="preserve"><value>{0:g} (há {1})</value></data>

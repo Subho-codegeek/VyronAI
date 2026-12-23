@@ -36,4 +36,4 @@ The following are always protected, whatever the AI says: Windows critical proce
 
 ## Reporting
 
-Report vulnerabilities privately to the maintainers. Do not open a public issue.
+Report vulnerabilities privately to the maintainers through GitHub: [Report a vulnerability](https://github.com/Subho-codegeek/VyronAI/security/advisories/new). Do not open a public issue.

@@ -7,6 +7,7 @@ using Vyron.Core.Abstractions;
 using Vyron.Core.Models;
 using Vyron.Core.Utilities;
 using Vyron.Desktop.Services;
+using Vyron.Infrastructure.Feedback;
 using Vyron.Security;
 
 namespace Vyron.Desktop.ViewModels;
@@ -226,6 +227,16 @@ public sealed partial class ProcessesViewModel : PageViewModel
 
     [RelayCommand]
     private void CancelExplain() => _aiCts?.Cancel();
+
+    [RelayCommand]
+    private void ReportAiExplanation()
+    {
+        if (SelectedRow is { Recommendation.Ai: not null } row)
+        {
+            var version = typeof(App).Assembly.GetName().Version?.ToString(3) ?? "unknown";
+            ElevationService.OpenUrl(AiFeedbackLink.Build(row.Source, version, Vyron.AI.Prompts.PromptLibrary.Version));
+        }
+    }
 
     [RelayCommand]
     private async Task ProtectSelectedAsync() => await AddRuleAsync(ApplicationRuleKind.Protected);

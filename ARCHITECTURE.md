@@ -45,8 +45,9 @@ flowchart LR
   - Qwen3 1.7B Q4_K_M (recommended, 1.28 GB)
   - Qwen3 0.6B Q8_0 (low-memory, 0.64 GB; Q8_0 because 4-bit quantization degrades tiny models)
   - Qwen3 1.7B Q8_0 (higher quality, 1.83 GB)
-- **Prompting**: ChatML is built manually with an empty `<think></think>` block, which turns off Qwen3 thinking mode for latency. Process fields are sanitized (control tokens broken up) and labelled as data.
-- **Constrained output**: a GBNF grammar pins `id`, `process_name` and resource values to the input, and couples classification with the allowed actions. The parser then validates the schema strictly. If validation fails, the app falls back to rules for that process.
+- **Prompting**: ChatML is built manually with an empty `<think></think>` block, which turns off Qwen3 thinking mode for latency. Process fields are sanitized (control tokens broken up) and labelled as data. Each process also gets a `state` in words ("idle, no window", "using 40% CPU"), because small models misread raw numbers. The reason is asked for in the form "what it is doing now; what closing it would affect".
+- **Constrained output**: a GBNF grammar pins `id`, `process_name` and resource values to the input, and couples classification with the allowed actions. The reason cannot contain backslashes, so file paths cannot be copied into it. The parser then validates the schema strictly. If validation fails, the app falls back to rules for that process.
+- **Explanation checks**: reasons that only repeat the category definitions or the input (name, publisher, purpose, path) are replaced with a neutral note, and text cut off by the length limit is trimmed to the last sentence or word. `Evaluation/AiQualityEvaluation.cs` measures these on 31 realistic processes after every prompt or model change.
 - **Assistant**: streams tokens, builds context from live metrics and the latest scan, filters `<think>` blocks, and uses a deterministic answer when no model is installed.
 - **Model lifecycle**: download (HTTPS only, trusted hosts only, HTTP Range resume, retry with backoff, idle timeout) → SHA-256 → atomic move → llama.cpp health check (grammar-constrained JSON) → Ready. A hash mismatch marks the model Corrupt and deletes the file.
 

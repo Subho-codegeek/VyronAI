@@ -8,6 +8,17 @@
 
 Real-model tests in `Integration/LocalAiIntegrationTests.cs` run when a verified model is installed (run the app once and download one). Otherwise they skip. Set `VYRON_TEST_MODEL` to use a specific `.gguf`, `VYRON_TEST_GPU=1` to run them on Vulkan, and `VYRON_TEST_TRACE` to a file path to log model output.
 
+### AI quality evaluation
+
+`Evaluation/AiQualityEvaluation.cs` scores the local model on 31 realistic Windows processes: valid answers, agreement with the expected category, unsafe answers, reasons that only repeat the input, reasons that explain the effect of closing, and text cut off by the length limit. It takes about a minute on a GPU, so it only runs when asked:
+
+```powershell
+$env:VYRON_AI_EVAL = 1; $env:VYRON_TEST_GPU = 1; $env:VYRON_TEST_TRACE = "$env:TEMP\vyron-eval.txt"
+dotnet test --project tests/Vyron.Tests/Vyron.Tests.csproj --filter-class "*AiQualityEvaluation"
+```
+
+Run it before and after every change to a prompt, grammar or model, and include both summary lines in the pull request. When a user reports a wrong explanation, add that process to the evaluation set.
+
 UI checks: `scripts/ui-invoke.ps1` (navigate or click by accessible name), `scripts/capture-window.ps1` (screenshot) and `scripts/a11y-audit.ps1` (finds unnamed controls) drive the running app through UI Automation.
 
 Set `VYRON_DATA_DIR` to use a separate data directory, for example for testing.

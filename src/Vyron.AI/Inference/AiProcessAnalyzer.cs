@@ -37,7 +37,7 @@ public sealed class AiProcessAnalyzer : IAiProcessAnalyzer
         {
             cancellationToken.ThrowIfCancellationRequested();
             var batch = candidates.Skip(offset).Take(BatchSize).ToList();
-            var expected = batch.Select((c, i) => new ExpectedItem(offset + i, c.Process.Name)).ToList();
+            var expected = batch.Select((c, i) => new ExpectedItem(offset + i, c.Process.Name, Evidence(c))).ToList();
             var request = new InferenceRequest
             {
                 SystemPrompt = PromptLibrary.ClassificationSystemPrompt,
@@ -87,4 +87,13 @@ public sealed class AiProcessAnalyzer : IAiProcessAnalyzer
 
         return new AiBatchResult(accepted, rejected, errors, _engine.LoadedModelId ?? modelId);
     }
+
+    private static List<string> Evidence(ClassifiedProcess c) =>
+    [
+        .. new[]
+        {
+            c.Process.Name, c.Process.Publisher, c.Process.Description, c.Process.ProductName,
+            c.Safety.KnownApplication?.DisplayName, c.Safety.KnownApplication?.Purpose, Vyron.Core.Utilities.Format.AnonymizePath(c.Process.ExecutablePath),
+        }.OfType<string>(),
+    ];
 }

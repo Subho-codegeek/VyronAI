@@ -1,0 +1,44 @@
+name: AI got it wrong
+description: The local AI misjudged a process or explained it badly.
+title: "AI explanation: "
+labels: ["ai-quality"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping the local AI get better! The quickest way to file this is from Vyron itself: open **Processes**, select the process and click **Report a wrong explanation**. That fills in the fields below for you.
+
+        Please check the details before you submit and remove anything you don't want to share publicly.
+  - type: input
+    id: process
+    attributes:
+      label: Process
+      description: The executable name, for example `OneDrive.exe`.
+    validations:
+      required: true
+  - type: textarea
+    id: ai_explanation
+    attributes:
+      label: What the AI said
+      description: The classification, purpose and reason shown in the AI explanation box.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What would be right?
+      description: What does this program really do, and should it be safe to review, need attention, or be protected?
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Process details
+      description: Publisher, description, location and resource use, if you can share them.
+      render: text
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Vyron version, AI model and Windows version.
+      placeholder: Vyron 1.0.1, model qwen3-1.7b-q4_k_m, Windows 10.0.26100 X64

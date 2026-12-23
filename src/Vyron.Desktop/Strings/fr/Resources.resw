@@ -261,10 +261,15 @@
   <data name="Processes_AppExcludedMessage" xml:space="preserve"><value>{0} sera exclu des recommandations. Vous pouvez gérer cela dans Paramètres.</value></data>
   <data name="Processes_Summary" xml:space="preserve"><value>{0:N0} processus · {1} à examiner sans risque · {2} nécessitent votre attention · {3} protégés · mis à jour à {4:T}</value></data>
   <data name="Processes_PublisherUnknown" xml:space="preserve"><value>Inconnu</value></data>
-  <data name="Processes_SourceWithConfidence" xml:space="preserve"><value>{0} · confiance {1:P0}</value></data>
+  <data name="Processes_SourceWithConfidence" xml:space="preserve"><value>{0} · confiance {1}</value></data>
   <data name="Processes_EligibleText" xml:space="preserve"><value>Peut être fermé après votre confirmation.</value></data>
   <data name="Processes_NotEligibleText" xml:space="preserve"><value>Vyron ne fermera pas ce processus.</value></data>
-  <data name="Processes_AiSummary" xml:space="preserve"><value>{0} (confiance {1:P0}, risque {2}). Rôle : {3}. {4}</value></data>
+  <data name="Processes_AiSummary" xml:space="preserve"><value>{0} (confiance {1}, risque {2}). Rôle : {3}. {4}</value></data>
+  <data name="Format_ConfidenceHigh" xml:space="preserve"><value>élevée</value></data>
+  <data name="Format_ConfidenceMedium" xml:space="preserve"><value>moyenne</value></data>
+  <data name="Format_ConfidenceLow" xml:space="preserve"><value>faible</value></data>
+  <data name="Processes_ReportAiButton.Content" xml:space="preserve"><value>Signaler une explication incorrecte</value></data>
+  <data name="Processes_ReportAiButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Ouvre dans votre navigateur un ticket GitHub prérempli. Rien n'est envoyé tant que vous ne l'avez pas publié.</value></data>
   <data name="Processes_PathUnavailable" xml:space="preserve"><value>Indisponible</value></data>
   <data name="Processes_NoDescription" xml:space="preserve"><value>Aucune description</value></data>
   <data name="Processes_StartedAgo" xml:space="preserve"><value>{0:g} (il y a {1})</value></data>

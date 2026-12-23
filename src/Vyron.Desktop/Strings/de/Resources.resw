@@ -261,10 +261,15 @@
   <data name="Processes_AppExcludedMessage" xml:space="preserve"><value>{0} wird von Empfehlungen ausgeschlossen. Sie können dies in den Einstellungen verwalten.</value></data>
   <data name="Processes_Summary" xml:space="preserve"><value>{0:N0} Prozesse · {1} unbedenklich · {2} erfordern Aufmerksamkeit · {3} geschützt · aktualisiert {4:T}</value></data>
   <data name="Processes_PublisherUnknown" xml:space="preserve"><value>Unbekannt</value></data>
-  <data name="Processes_SourceWithConfidence" xml:space="preserve"><value>{0} · Konfidenz {1:P0}</value></data>
+  <data name="Processes_SourceWithConfidence" xml:space="preserve"><value>{0} · Konfidenz: {1}</value></data>
   <data name="Processes_EligibleText" xml:space="preserve"><value>Kann nach Ihrer Bestätigung geschlossen werden.</value></data>
   <data name="Processes_NotEligibleText" xml:space="preserve"><value>Vyron schließt diesen Prozess nicht.</value></data>
-  <data name="Processes_AiSummary" xml:space="preserve"><value>{0} ({1:P0} Konfidenz, Risiko {2}). Zweck: {3}. {4}</value></data>
+  <data name="Processes_AiSummary" xml:space="preserve"><value>{0} (Konfidenz: {1}, Risiko {2}). Zweck: {3}. {4}</value></data>
+  <data name="Format_ConfidenceHigh" xml:space="preserve"><value>hoch</value></data>
+  <data name="Format_ConfidenceMedium" xml:space="preserve"><value>mittel</value></data>
+  <data name="Format_ConfidenceLow" xml:space="preserve"><value>niedrig</value></data>
+  <data name="Processes_ReportAiButton.Content" xml:space="preserve"><value>Falsche Erklärung melden</value></data>
+  <data name="Processes_ReportAiButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Öffnet ein vorausgefülltes GitHub-Issue in Ihrem Browser. Es wird nichts gesendet, bevor Sie es absenden.</value></data>
   <data name="Processes_PathUnavailable" xml:space="preserve"><value>Nicht verfügbar</value></data>
   <data name="Processes_NoDescription" xml:space="preserve"><value>Keine Beschreibung</value></data>
   <data name="Processes_StartedAgo" xml:space="preserve"><value>{0:g} (vor {1})</value></data>

@@ -39,14 +39,14 @@ public sealed partial class ProcessRowViewModel : ObservableObject
 
     public string Purpose => Recommendation.Purpose;
     public string Reason => Recommendation.Reason;
-    public string SourceText => Loc.Format("Processes_SourceWithConfidence", UiFormat.SourceText(Recommendation.Source), Recommendation.Confidence);
+    public string SourceText => Loc.Format("Processes_SourceWithConfidence", UiFormat.SourceText(Recommendation.Source), UiFormat.ConfidenceText(Recommendation.Confidence));
     public string WarningsText => UiFormat.Join(Recommendation.Warnings);
     public string ProtectionText => UiFormat.Join(Recommendation.ProtectionReasons);
     public string EligibilityText => IsEligible
         ? Loc.Get("Processes_EligibleText")
         : Recommendation.IneligibilityReason ?? Loc.Get("Processes_NotEligibleText");
     public string AiText => Recommendation.Ai is { } ai
-        ? Loc.Format("Processes_AiSummary", UiFormat.ClassificationText(ai.Classification), ai.Confidence, UiFormat.RiskText(ai.RiskLevel).ToLowerInvariant(), ai.Purpose, ai.Reason)
+        ? Loc.Format("Processes_AiSummary", UiFormat.ClassificationText(ai.Classification), UiFormat.ConfidenceText(ai.Confidence), UiFormat.RiskText(ai.RiskLevel).ToLowerInvariant(), ai.Purpose, ai.Reason)
         : string.Empty;
     public string AiOverrideText => Recommendation.AiOverrideReason ?? string.Empty;
     public string PathText => Process.ExecutablePath ?? Loc.Get("Processes_PathUnavailable");

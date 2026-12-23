@@ -197,6 +197,10 @@
                                     </StackPanel>
                                     <TextBlock x:Uid="Processes_AiDisclaimer" Text="AI suggestions are advisory and are validated by the safety engine. The AI can never close a process."
                                                Style="{StaticResource CardLabelStyle}" TextWrapping="Wrap" />
+                                    <HyperlinkButton x:Uid="Processes_ReportAiButton" Content="Report a wrong explanation" Padding="0"
+                                                     Command="{x:Bind ViewModel.ReportAiExplanationCommand}"
+                                                     Visibility="{x:Bind helpers:UiFormat.VisibleIfText(ViewModel.SelectedRow.AiText), Mode=OneWay}"
+                                                     ToolTipService.ToolTip="Opens a pre-filled GitHub issue in your browser. Nothing is sent until you submit it." />
                                 </StackPanel>
                             </Border>
 

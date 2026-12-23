@@ -224,6 +224,11 @@ public sealed class PromptTests
         // Quotes are JSON-escaped (\u0022) and the backslash is escaped again for the GBNF literal.
         Assert.Contains("\\\"My \\\\u0022App\\\\u0022.exe\\\"", grammar);
         Assert.Contains("\"\\\"requires_user_confirmation\\\":\" ws \"true\"", grammar);
+        // Length limits match the parser's, and reasons cannot contain backslashes, so file paths cannot be copied into them.
+        Assert.Contains($"purpose ::= \"\\\"\" char{{1,{PromptLibrary.MaxPurposeLength}}}", grammar);
+        Assert.Contains($"reason ::= \"\\\"\" plain{{1,{PromptLibrary.MaxReasonLength}}}", grammar);
+        Assert.Contains("plain ::= [^\"\\\\\\x00-\\x1F]", grammar);
+        Assert.DoesNotContain("plain ::= [^\"\\\\\\x00-\\x1F] |", grammar);
     }
 
     [Fact]
@@ -238,6 +243,17 @@ public sealed class PromptTests
         Assert.Contains("\"cpu_percent\":1.2", message);
         Assert.Contains("%USERPROFILE%", message);
         Assert.DoesNotContain(profile.Replace("\\", "\\\\"), message, StringComparison.OrdinalIgnoreCase);
+        Assert.Contains("\"state\":\"idle, no window\"", message);
+    }
+
+    [Fact]
+    public void Classification_input_states_activity_in_words()
+    {
+        var p = Process("worker.exe", ProgramFiles(@"Acme\worker.exe"), cpu: 40, window: true);
+        var safety = Policy().Evaluate(p, Context());
+        var rec = new Vyron.Core.Rules.RuleBasedClassifier().Classify(p, safety, 15, 800);
+        var message = PromptLibrary.BuildClassificationUserMessage([new ClassifiedProcess(p, safety, rec)], 0, DateTimeOffset.Now);
+        Assert.Contains("\"state\":\"has an open window; using 40", message);
     }
 
     private static int CountOf(string text, string value)

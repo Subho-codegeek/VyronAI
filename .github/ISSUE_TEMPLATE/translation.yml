@@ -1,0 +1,43 @@
+name: Translation fix
+description: Improve a translation (native speakers very welcome).
+title: "Translation: "
+labels: ["translation", "good first issue"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Vyron's translations were machine-assisted, so corrections from native speakers are a big help. If you'd like to fix it yourself, the text lives in `src/Vyron.Desktop/Strings/<language>/Resources.resw`; see CONTRIBUTING.md.
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - हिन्दी (Hindi)
+        - Español (Spanish)
+        - Deutsch (German)
+        - Français (French)
+        - Português do Brasil (Portuguese, Brazil)
+        - 日本語 (Japanese)
+        - 简体中文 (Chinese, Simplified)
+        - English
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Where is the text?
+      placeholder: Processes page, AI explanation box
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current text
+    validations:
+      required: true
+  - type: textarea
+    id: suggested
+    attributes:
+      label: Suggested text
+    validations:
+      required: true

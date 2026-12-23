@@ -261,10 +261,15 @@
   <data name="Processes_AppExcludedMessage" xml:space="preserve"><value>{0} は推奨事項から除外されます。この設定は [設定] で管理できます。</value></data>
   <data name="Processes_Summary" xml:space="preserve"><value>{0:N0} 個のプロセス · 終了を検討可能 {1} · 要確認 {2} · 保護対象 {3} · {4:T} に更新</value></data>
   <data name="Processes_PublisherUnknown" xml:space="preserve"><value>不明</value></data>
-  <data name="Processes_SourceWithConfidence" xml:space="preserve"><value>{0} · 信頼度 {1:P0}</value></data>
+  <data name="Processes_SourceWithConfidence" xml:space="preserve"><value>{0} · 信頼度: {1}</value></data>
   <data name="Processes_EligibleText" xml:space="preserve"><value>確認後に閉じることができます。</value></data>
   <data name="Processes_NotEligibleText" xml:space="preserve"><value>Vyron はこのプロセスを閉じません。</value></data>
-  <data name="Processes_AiSummary" xml:space="preserve"><value>{0} (信頼度 {1:P0}、リスク: {2})。目的: {3}。{4}</value></data>
+  <data name="Processes_AiSummary" xml:space="preserve"><value>{0} (信頼度: {1}、リスク: {2})。目的: {3}。{4}</value></data>
+  <data name="Format_ConfidenceHigh" xml:space="preserve"><value>高</value></data>
+  <data name="Format_ConfidenceMedium" xml:space="preserve"><value>中</value></data>
+  <data name="Format_ConfidenceLow" xml:space="preserve"><value>低</value></data>
+  <data name="Processes_ReportAiButton.Content" xml:space="preserve"><value>誤った説明を報告</value></data>
+  <data name="Processes_ReportAiButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>入力済みの GitHub Issue をブラウザーで開きます。送信するまで何も送られません。</value></data>
   <data name="Processes_PathUnavailable" xml:space="preserve"><value>取得できません</value></data>
   <data name="Processes_NoDescription" xml:space="preserve"><value>説明なし</value></data>
   <data name="Processes_StartedAgo" xml:space="preserve"><value>{0:g} ({1} 前)</value></data>

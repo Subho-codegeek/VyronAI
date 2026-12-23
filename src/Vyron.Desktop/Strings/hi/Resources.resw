@@ -261,10 +261,15 @@
   <data name="Processes_AppExcludedMessage" xml:space="preserve"><value>{0} को अनुशंसाओं से बाहर रखा जाएगा। इसे सेटिंग्स में प्रबंधित करें।</value></data>
   <data name="Processes_Summary" xml:space="preserve"><value>{0:N0} प्रक्रियाएँ · {1} समीक्षा के लिए सुरक्षित · {2} पर ध्यान देना आवश्यक · {3} संरक्षित · {4:T} पर अपडेट किया गया</value></data>
   <data name="Processes_PublisherUnknown" xml:space="preserve"><value>अज्ञात</value></data>
-  <data name="Processes_SourceWithConfidence" xml:space="preserve"><value>{0} · विश्वास {1:P0}</value></data>
+  <data name="Processes_SourceWithConfidence" xml:space="preserve"><value>{0} · {1} विश्वास</value></data>
   <data name="Processes_EligibleText" xml:space="preserve"><value>आपकी पुष्टि के बाद बंद किया जा सकता है।</value></data>
   <data name="Processes_NotEligibleText" xml:space="preserve"><value>Vyron इस प्रक्रिया को बंद नहीं करेगा।</value></data>
-  <data name="Processes_AiSummary" xml:space="preserve"><value>{0} ({1:P0} विश्वास, {2} जोखिम)। उद्देश्य: {3}। {4}</value></data>
+  <data name="Processes_AiSummary" xml:space="preserve"><value>{0} ({1} विश्वास, {2} जोखिम)। उद्देश्य: {3}। {4}</value></data>
+  <data name="Format_ConfidenceHigh" xml:space="preserve"><value>उच्च</value></data>
+  <data name="Format_ConfidenceMedium" xml:space="preserve"><value>मध्यम</value></data>
+  <data name="Format_ConfidenceLow" xml:space="preserve"><value>कम</value></data>
+  <data name="Processes_ReportAiButton.Content" xml:space="preserve"><value>गलत स्पष्टीकरण की रिपोर्ट करें</value></data>
+  <data name="Processes_ReportAiButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>आपके ब्राउज़र में पहले से भरा GitHub issue खोलता है। जब तक आप उसे सबमिट नहीं करते, कुछ भी नहीं भेजा जाता।</value></data>
   <data name="Processes_PathUnavailable" xml:space="preserve"><value>अनुपलब्ध</value></data>
   <data name="Processes_NoDescription" xml:space="preserve"><value>कोई विवरण नहीं</value></data>
   <data name="Processes_StartedAgo" xml:space="preserve"><value>{0:g} ({1} पहले)</value></data>

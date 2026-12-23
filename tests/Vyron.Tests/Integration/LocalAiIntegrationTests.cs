@@ -19,9 +19,9 @@ namespace Vyron.Tests.Integration;
 /// </summary>
 public sealed class LocalAiIntegrationTests
 {
-    private static readonly bool UseGpu = Environment.GetEnvironmentVariable("VYRON_TEST_GPU") == "1";
+    internal static readonly bool UseGpu = Environment.GetEnvironmentVariable("VYRON_TEST_GPU") == "1";
 
-    private static void Trace(string line)
+    internal static void Trace(string line)
     {
         TestContext.Current.TestOutputHelper?.WriteLine(line);
         if (Environment.GetEnvironmentVariable("VYRON_TEST_TRACE") is { Length: > 0 } path)
@@ -30,7 +30,7 @@ public sealed class LocalAiIntegrationTests
         }
     }
 
-    private static string? FindModel()
+    internal static string? FindModel()
     {
         var configured = Environment.GetEnvironmentVariable("VYRON_TEST_MODEL");
         if (!string.IsNullOrEmpty(configured) && File.Exists(configured))
@@ -43,7 +43,7 @@ public sealed class LocalAiIntegrationTests
             : null;
     }
 
-    private static async Task<(LlamaInferenceEngine Engine, InMemorySettingsService Settings)> CreateEngineAsync(string modelPath)
+    internal static async Task<(LlamaInferenceEngine Engine, InMemorySettingsService Settings)> CreateEngineAsync(string modelPath)
     {
         var file = new FileInfo(modelPath);
         var repository = new InMemoryModelRepository();
@@ -68,7 +68,7 @@ public sealed class LocalAiIntegrationTests
         return (new LlamaInferenceEngine(repository, settings, metrics, NullLogger<LlamaInferenceEngine>.Instance), settings);
     }
 
-    private static ClassifiedProcess Classified(ProcessInfo p)
+    internal static ClassifiedProcess Classified(ProcessInfo p)
     {
         var safety = new SafetyPolicy(new KnowledgeBase()).Evaluate(p, Context());
         return new ClassifiedProcess(p, safety, new RuleBasedClassifier().Classify(p, safety, 15, 800));

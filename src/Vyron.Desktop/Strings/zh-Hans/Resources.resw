@@ -261,10 +261,15 @@
   <data name="Processes_AppExcludedMessage" xml:space="preserve"><value>{0} 将从建议中排除。可在“设置”中管理此项。</value></data>
   <data name="Processes_Summary" xml:space="preserve"><value>{0:N0} 个进程 · {1} 个可安全处理 · {2} 个需要注意 · {3} 个受保护 · 更新于 {4:T}</value></data>
   <data name="Processes_PublisherUnknown" xml:space="preserve"><value>未知</value></data>
-  <data name="Processes_SourceWithConfidence" xml:space="preserve"><value>{0} · 置信度 {1:P0}</value></data>
+  <data name="Processes_SourceWithConfidence" xml:space="preserve"><value>{0} · 置信度：{1}</value></data>
   <data name="Processes_EligibleText" xml:space="preserve"><value>可在你确认后关闭。</value></data>
   <data name="Processes_NotEligibleText" xml:space="preserve"><value>Vyron 不会关闭此进程。</value></data>
-  <data name="Processes_AiSummary" xml:space="preserve"><value>{0}（置信度 {1:P0}，{2}风险）。用途：{3}。{4}</value></data>
+  <data name="Processes_AiSummary" xml:space="preserve"><value>{0}（置信度：{1}，{2}风险）。用途：{3}。{4}</value></data>
+  <data name="Format_ConfidenceHigh" xml:space="preserve"><value>高</value></data>
+  <data name="Format_ConfidenceMedium" xml:space="preserve"><value>中</value></data>
+  <data name="Format_ConfidenceLow" xml:space="preserve"><value>低</value></data>
+  <data name="Processes_ReportAiButton.Content" xml:space="preserve"><value>报告错误的解释</value></data>
+  <data name="Processes_ReportAiButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>在浏览器中打开预先填写的 GitHub 问题。在你提交之前不会发送任何内容。</value></data>
   <data name="Processes_PathUnavailable" xml:space="preserve"><value>不可用</value></data>
   <data name="Processes_NoDescription" xml:space="preserve"><value>无描述</value></data>
   <data name="Processes_StartedAgo" xml:space="preserve"><value>{0:g}（{1}前）</value></data>

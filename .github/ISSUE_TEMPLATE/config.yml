@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions, ideas and feedback
+    url: https://github.com/Subho-codegeek/VyronAI/discussions
+    about: Ask a question, suggest a feature or share how Vyron works for you.
+  - name: Report a security vulnerability
+    url: https://github.com/Subho-codegeek/VyronAI/security/advisories/new
+    about: Please report security issues privately, not as a public issue.

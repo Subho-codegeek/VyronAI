@@ -1,0 +1,61 @@
+name: Bug report
+description: Something in Vyron doesn't work as expected.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened?
+      description: Describe the problem. Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open System Scan
+        2. Click Start scan
+        3. ...
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: input
+    id: version
+    attributes:
+      label: Vyron version
+      description: Shown in Settings → About.
+      placeholder: "1.0.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: architecture
+    attributes:
+      label: PC type
+      options:
+        - x64 (Intel or AMD)
+        - ARM64 (Snapdragon)
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 24H2
+  - type: dropdown
+    id: ai
+    attributes:
+      label: Local AI
+      options:
+        - Not installed (rule-based mode)
+        - Qwen3 1.7B on CPU
+        - Qwen3 1.7B on GPU
+        - Qwen3 0.6B on CPU
+        - Qwen3 0.6B on GPU
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log excerpt
+      description: Settings → Open logs folder. Paste only the relevant lines and remove anything private.
+      render: text

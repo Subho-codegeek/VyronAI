@@ -265,7 +265,13 @@ Installers, releases, signing and translations are covered in [CONTRIBUTING.md](
 
 ## Contributing
 
-Bug reports, ideas, translations and pull requests are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md), or [open an issue](https://github.com/Subho-codegeek/VyronAI/issues).
+Bug reports, ideas, translations and pull requests are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md).
+
+- **The AI got something wrong?** In **Processes**, select the process and click **Report a wrong explanation**. It opens a pre-filled GitHub issue in your browser for you to review; nothing is sent until you submit it.
+- **Found a bug?** [Open an issue](https://github.com/Subho-codegeek/VyronAI/issues/new/choose).
+- **Speak one of Vyron's languages?** Translations were machine-assisted; [fixes from native speakers](https://github.com/Subho-codegeek/VyronAI/issues/new?template=translation.yml) are very welcome.
+- **Have a Windows on ARM (Snapdragon) PC?** The ARM64 build hasn't been tested on real hardware yet. Install it and tell us how it went in [Discussions](https://github.com/Subho-codegeek/VyronAI/discussions).
+- **Questions and ideas:** [Discussions](https://github.com/Subho-codegeek/VyronAI/discussions).
 
 ## Acknowledgements
 

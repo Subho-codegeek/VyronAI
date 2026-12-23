@@ -261,10 +261,15 @@
   <data name="Processes_AppExcludedMessage" xml:space="preserve"><value>{0} se excluirá de las recomendaciones. Puedes administrarlo en Configuración.</value></data>
   <data name="Processes_Summary" xml:space="preserve"><value>{0:N0} procesos · {1} aptos para revisar · {2} requieren atención · {3} protegidos · actualizado a las {4:T}</value></data>
   <data name="Processes_PublisherUnknown" xml:space="preserve"><value>Desconocido</value></data>
-  <data name="Processes_SourceWithConfidence" xml:space="preserve"><value>{0} · confianza {1:P0}</value></data>
+  <data name="Processes_SourceWithConfidence" xml:space="preserve"><value>{0} · confianza {1}</value></data>
   <data name="Processes_EligibleText" xml:space="preserve"><value>Se puede cerrar tras tu confirmación.</value></data>
   <data name="Processes_NotEligibleText" xml:space="preserve"><value>Vyron no cerrará este proceso.</value></data>
-  <data name="Processes_AiSummary" xml:space="preserve"><value>{0} (confianza {1:P0}, riesgo {2}). Finalidad: {3}. {4}</value></data>
+  <data name="Processes_AiSummary" xml:space="preserve"><value>{0} (confianza {1}, riesgo {2}). Finalidad: {3}. {4}</value></data>
+  <data name="Format_ConfidenceHigh" xml:space="preserve"><value>alta</value></data>
+  <data name="Format_ConfidenceMedium" xml:space="preserve"><value>media</value></data>
+  <data name="Format_ConfidenceLow" xml:space="preserve"><value>baja</value></data>
+  <data name="Processes_ReportAiButton.Content" xml:space="preserve"><value>Informar de una explicación incorrecta</value></data>
+  <data name="Processes_ReportAiButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Abre en tu navegador una incidencia de GitHub ya rellenada. No se envía nada hasta que la publiques.</value></data>
   <data name="Processes_PathUnavailable" xml:space="preserve"><value>No disponible</value></data>
   <data name="Processes_NoDescription" xml:space="preserve"><value>Sin descripción</value></data>
   <data name="Processes_StartedAgo" xml:space="preserve"><value>{0:g} (hace {1})</value></data>

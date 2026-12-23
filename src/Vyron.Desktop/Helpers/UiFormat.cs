@@ -64,6 +64,14 @@ public static class UiFormat
         _ => Loc.Get("Format_RiskCritical"),
     };
 
+    // A small model's self-reported probability is not calibrated, so show a coarse level instead of a percentage.
+    public static string ConfidenceText(double confidence) => confidence switch
+    {
+        >= 0.85 => Loc.Get("Format_ConfidenceHigh"),
+        >= 0.6 => Loc.Get("Format_ConfidenceMedium"),
+        _ => Loc.Get("Format_ConfidenceLow"),
+    };
+
     public static string ActionText(RecommendedAction action) => action switch
     {
         RecommendedAction.ReviewTermination => Loc.Get("Format_ActionReviewClosing"),

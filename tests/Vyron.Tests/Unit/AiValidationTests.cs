@@ -233,4 +233,45 @@ public sealed class AiResponseParserTests
         var raw = Wrap(Item().Replace("No active user interaction detected.", longReason));
         Assert.Empty(AiResponseParser.Parse(raw, Expected, "m").Accepted);
     }
+
+    private static readonly string[] BraveEvidence =
+    [
+        "BraveCrashHandler.exe", "Brave Software, Inc.", "Brave crash reporter", "Crash reporting helper for the Brave browser",
+        @"%USERPROFILE%\AppData\Local\BraveSoftware\Update\1.3.361.155\BraveCrashHandler.exe",
+    ];
+
+    [Theory]
+    // Real Qwen3 1.7B output from v1.0: it copied the input and was cut off by the length limit.
+    [InlineData(@"BraveCrashHandler.exe, signed by Brave Software Inc., is a crash reporting helper for the Brave browser located in %USERPROFILE%\AppData\Local\BraveSoftware\Update\1.3.361.155\BraveCrashHan", true)]
+    [InlineData("BraveCrashHandler.exe, signed by Brave Software Inc., is a crash reporting helper for the Brave browser.", true)]
+    [InlineData("Crash reporting helper for the Brave browser.", true)]
+    [InlineData("Idle with no window; closing it only stops crash reports until Brave restarts.", false)]
+    [InlineData("Signed by Brave Software and idle in user AppData.", false)]
+    [InlineData("Unsigned executable in a temporary folder with no description.", false)]
+    public void Parser_detects_reasons_that_only_repeat_the_input(string reason, bool expected) =>
+        Assert.Equal(expected, AiResponseParser.RestatesEvidence(reason, "Crash reporting helper for the Brave browser", BraveEvidence));
+
+    [Fact]
+    public void Reasons_that_only_repeat_the_input_are_replaced_with_a_neutral_note()
+    {
+        var expected = new ExpectedItem(0, "BraveCrashHandler.exe", BraveEvidence);
+        var raw = Wrap(Item(name: "BraveCrashHandler.exe").Replace("No active user interaction detected.",
+            "BraveCrashHandler.exe, signed by Brave Software Inc., is a crash reporting helper for the Brave browser."));
+        Assert.Equal(AiResponseParser.NoEvidenceNote, Assert.Single(AiResponseParser.Parse(raw, [expected], "m").Accepted).Reason);
+    }
+
+    [Theory]
+    [InlineData("Idle helper.", 40, "Idle helper.")]
+    [InlineData("No window and idle", 40, "No window and idle")]
+    [InlineData("Idle with no window. Closing it only delays upd", 48, "Idle with no window.")]
+    [InlineData("No window and no recent CPU activity at al", 43, "No window and no recent CPU activity at\u2026")]
+    public void Text_cut_off_by_the_length_limit_ends_at_a_sentence_or_word(string text, int maxLength, string expected) =>
+        Assert.Equal(expected, AiResponseParser.CompleteSentence(text, maxLength, ellipsis: true));
+
+    [Fact]
+    public void Purposes_lose_their_trailing_period_because_the_ui_adds_one()
+    {
+        var raw = Wrap(Item().Replace("\"Game launcher\"", "\"Game launcher.\""));
+        Assert.Equal("Game launcher", Assert.Single(AiResponseParser.Parse(raw, Expected, "m").Accepted).Purpose);
+    }
 }

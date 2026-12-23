@@ -1,10 +1,13 @@
 using System.Text;
 using System.Text.Json;
+using System.Text.RegularExpressions;
+using Vyron.AI.Prompts;
 using Vyron.Core.Models;
 
 namespace Vyron.AI.Inference;
 
-public sealed record ExpectedItem(int Id, string ProcessName);
+/// <param name="Evidence">Process facts given to the model (name, publisher, description, path...), used to detect reasons that only repeat them.</param>
+public sealed record ExpectedItem(int Id, string ProcessName, IReadOnlyList<string>? Evidence = null);
 
 public sealed record AiParseResult(IReadOnlyList<AiAssessment> Accepted, IReadOnlyList<string> Rejections, string? RootError);
 
@@ -125,10 +128,16 @@ public static class AiResponseParser
             error = $"Missing reason for id {id}.";
             return null;
         }
-        if (CopiesCategoryDefinition(reason))
+        purpose = CompleteSentence(Clean(purpose), PromptLibrary.MaxPurposeLength, ellipsis: false).TrimEnd('.', ' ');
+        reason = Clean(reason);
+        if (CopiesCategoryDefinition(reason) || RestatesEvidence(reason, purpose, exp.Evidence))
         {
-            // Small models sometimes echo the prompt instead of explaining; that is not evidence.
-            reason = "The model did not give process-specific evidence.";
+            // Small models sometimes echo the prompt or the input instead of explaining; that is not evidence.
+            reason = NoEvidenceNote;
+        }
+        else
+        {
+            reason = CompleteSentence(reason, PromptLibrary.MaxReasonLength, ellipsis: true);
         }
         if (!item.TryGetProperty("resource_usage", out var usage) || usage.ValueKind != JsonValueKind.Object
             || !TryGetDouble(usage, "cpu_percent", out var cpu) || cpu is < 0 or > 100
@@ -164,8 +173,8 @@ public static class AiResponseParser
             ProcessName = exp.ProcessName,
             Classification = classification,
             Confidence = confidence,
-            Purpose = Clean(purpose),
-            Reason = Clean(reason),
+            Purpose = purpose,
+            Reason = reason,
             ReportedCpuPercent = cpu,
             ReportedMemoryMb = memory,
             RecommendedAction = action,
@@ -204,6 +213,74 @@ public static class AiResponseParser
 
     internal static bool CopiesCategoryDefinition(string reason) =>
         CategoryDefinitionPhrases.Any(p => reason.Contains(p, StringComparison.OrdinalIgnoreCase));
+
+    internal const string NoEvidenceNote = "The model did not give process-specific evidence.";
+
+    // Words that show the model judged the process (state, impact, risk) rather than restating its identity.
+    private static readonly string[] JudgementStems =
+    [
+        "idle", "busy", "active", "inactiv", "window", "cpu", "memory", "ram", "disk", "network", "activity", "usage", "using",
+        "close", "closing", "safe", "risk", "need", "requir", "depend", "sync", "notif", "audio", "playing", "unsigned",
+        "unknown", "unusual", "temporar", "suspicious", "restart", "reopen", "stop", "paus", "interrupt", "miss", "delay",
+        "protect", "essential", "critical", "working", "load",
+    ];
+
+    private static readonly HashSet<string> StopWords = new(StringComparer.Ordinal)
+    {
+        "the", "and", "for", "with", "from", "this", "that", "its", "are", "was", "which", "has", "have", "process", "program",
+        "application", "app", "exe", "file", "located", "signed", "folder", "part", "runs", "running", "inc", "llc", "ltd", "corp",
+    };
+
+    /// <summary>
+    /// True when a reason only repeats what the model was told (name, publisher, purpose, path) without any judgement.
+    /// </summary>
+    internal static bool RestatesEvidence(string reason, string purpose, IReadOnlyList<string>? evidence)
+    {
+        if (reason.Contains('\\'))
+        {
+            return true;
+        }
+        var words = Words(reason);
+        if (words.Any(w => JudgementStems.Any(s => w.StartsWith(s, StringComparison.Ordinal))))
+        {
+            return false;
+        }
+        var known = new HashSet<string>(Words(purpose), StringComparer.Ordinal);
+        foreach (var fact in evidence ?? [])
+        {
+            known.UnionWith(Words(fact));
+        }
+        var repeated = words.Count(known.Contains);
+        var other = words.Count(w => !known.Contains(w) && !StopWords.Contains(w));
+        return repeated >= 3 && other <= 3;
+    }
+
+    private static List<string> Words(string? text) => string.IsNullOrEmpty(text)
+        ? []
+        : WordSplitter.Split(text.ToLowerInvariant()).Where(w => w.Length >= 3).ToList();
+
+    private static readonly Regex WordSplitter = new(@"[^\p{L}\p{N}]+", RegexOptions.CultureInvariant);
+    private static readonly Regex SentenceEnd = new(@"[.!?](?=\s|$)", RegexOptions.CultureInvariant);
+
+    /// <summary>
+    /// Repairs text that the grammar's length limit cut off, so it never ends mid-word: keeps whole sentences
+    /// when that retains most of the text, otherwise cuts at the last word.
+    /// </summary>
+    internal static string CompleteSentence(string text, int maxLength, bool ellipsis)
+    {
+        if (text.Length < maxLength - 1 || text.EndsWith('.') || text.EndsWith('!') || text.EndsWith('?'))
+        {
+            return text;
+        }
+        var ends = SentenceEnd.Matches(text);
+        if (ends.Count > 0 && ends[^1].Index >= text.Length * 0.4)
+        {
+            return text[..(ends[^1].Index + 1)];
+        }
+        var space = text.LastIndexOf(' ');
+        var cut = (space > 0 ? text[..space] : text).TrimEnd(' ', ',', ';', ':', '-');
+        return ellipsis ? cut + "…" : cut;
+    }
 
     private static string Clean(string value)
     {
