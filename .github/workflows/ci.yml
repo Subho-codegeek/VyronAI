@@ -12,9 +12,9 @@ jobs:
   build-and-test:
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-dotnet@v4
+      - uses: actions/setup-dotnet@v6
         with:
           dotnet-version: '10.0.x'
 
@@ -25,7 +25,13 @@ jobs:
       # Real-model AI tests skip automatically: no model is downloaded in CI.
       - name: Test
         shell: pwsh
-        run: ./scripts/test.ps1 -Configuration Release
+        run: ./scripts/test.ps1 -Configuration Release 2>&1 | Tee-Object -FilePath "$env:RUNNER_TEMP/test-output.txt"
+
+      # Logs need a GitHub sign-in to read; annotations are public, so failures stay diagnosable.
+      - name: Report failed tests
+        if: failure()
+        shell: pwsh
+        run: ./scripts/report-test-failures.ps1 -Path "$env:RUNNER_TEMP/test-output.txt"
 
       - name: Check translations
         shell: pwsh
