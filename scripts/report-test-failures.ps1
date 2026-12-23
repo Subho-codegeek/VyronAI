@@ -17,7 +17,7 @@ if (-not (Test-Path $Path)) {
     exit 0
 }
 
-$lines = @(Get-Content $Path)
+$lines = @(Get-Content $Path | ForEach-Object { $_ -replace '\x1B\[[0-9;]*[A-Za-z]', '' })
 $reported = 0
 for ($i = 0; $i -lt $lines.Count; $i++) {
     if ($lines[$i] -match '\bfailed\s+(\S+\.\S+)\s+\(') {
